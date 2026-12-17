@@ -1,0 +1,31 @@
+{
+  "id": "req_238",
+  "type": "response",
+  "version": "v1",
+  "windowId": "aa341e51-b70c-47f1-a25c-d5fcbbc5d5ed",
+  "createdAt": "2026-11-30T22:18:54.7417528Z",
+  "ok": true,
+  "result": {
+    "passed": true,
+    "violations": []
+  },
+  "context": {
+    "projectUuid": "a1ba8a493d1114652a5a13810613b41d52348764d0f774113029ec17203cdc81",
+    "projectName": "CoinFT_LowerDisc_V3",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@a1ba8a493d1114652a5a13810613b41d52348764d0f774113029ec17203cdc81",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "a1ba8a493d1114652a5a13810613b41d52348764d0f774113029ec17203cdc81",
+    "projectName": "CoinFT_LowerDisc_V3",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@a1ba8a493d1114652a5a13810613b41d52348764d0f774113029ec17203cdc81",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 195,
+  "seqAbandoned": 0
+}

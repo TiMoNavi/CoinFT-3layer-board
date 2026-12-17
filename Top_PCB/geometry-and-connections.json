@@ -1,0 +1,73 @@
+{
+  "bounds_mm": [
+    -18.400000000000006,
+    -18.400000000000006,
+    18.400000000000006,
+    18.400000000000006
+  ],
+  "holes_mm": [
+    [
+      -15.0,
+      0.0,
+      2.2
+    ],
+    [
+      -10.5655,
+      -6.1,
+      0.84
+    ],
+    [
+      -10.5655,
+      6.1,
+      0.84
+    ],
+    [
+      -5.8928,
+      -9.144,
+      0.2997
+    ],
+    [
+      0.0,
+      -15.0,
+      2.2
+    ],
+    [
+      0.0,
+      15.0,
+      2.2
+    ],
+    [
+      15.0,
+      0.0,
+      2.2
+    ]
+  ],
+  "central_copper_difference_within_R10.4_mm2": {
+    "F.Cu": 0.0,
+    "B.Cu": 0.0
+  },
+  "terminals": {
+    "1": {
+      "original_electrode_overlap_mm2": 83.38633641214075,
+      "cross_net_overlap_mm2": 0.0,
+      "rout_to_hole_center_mm": 9.143471300976038e-06,
+      "connected_annulus_mm2": 0.38105131455454777,
+      "mask_window_coverage": {
+        "F.Mask": 0.9999999999999996,
+        "B.Mask": 0.9999999999999996
+      },
+      "paste_overlap_mm2": 0.0
+    },
+    "4": {
+      "original_electrode_overlap_mm2": 254.06042773422104,
+      "cross_net_overlap_mm2": null,
+      "rout_to_hole_center_mm": 9.14347130097955e-06,
+      "connected_annulus_mm2": 0.3810509724957476,
+      "mask_window_coverage": {
+        "F.Mask": 1.0000000000000002,
+        "B.Mask": 1.0000000000000002
+      },
+      "paste_overlap_mm2": 0.0
+    }
+  }
+}

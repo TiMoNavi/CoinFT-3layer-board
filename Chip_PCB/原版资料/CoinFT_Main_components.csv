@@ -1,0 +1,19 @@
+﻿reference,value,lcsc,source_x_mm,source_y_mm,rotation_deg,layer,basis
+FB1,74269262601 / 600ohm ferrite (BOM),C5914022,0.508,-24.3205,180,F.Cu,CPL + BOM + exact Gerber pad geometry
+C1,100nF,C1882857,-3.302,-24.257,180,F.Cu,CPL + BOM + exact Gerber pad geometry
+C2,1uF,C528974,-3.302,-23.368,180,F.Cu,CPL + BOM + exact Gerber pad geometry
+U1,CY8C4149AZI-S593,C5651929,2.54,-17.653,180,F.Cu,CPL + BOM + exact Gerber pad geometry
+C9,2.2nF,C2257602,-4.064,-16.256,180,F.Cu,CPL + BOM + exact Gerber pad geometry
+C8,2.2nF,C2257602,-4.064,-15.24,180,F.Cu,CPL + BOM + exact Gerber pad geometry
+C7,2.2nF,C2257602,-0.4064,-12.0254,180,F.Cu,CPL + BOM + exact Gerber pad geometry
+C6,2.2nF,C2257602,1.7289,-12.0015,0,F.Cu,CPL + BOM + exact Gerber pad geometry
+C5,100nF,C1882857,-3.5306,-21.889,180,F.Cu,CPL + BOM + exact Gerber pad geometry
+C4,1uF,C528974,3.175,-23.5585,0,F.Cu,CPL + BOM + exact Gerber pad geometry
+C3,100nF,C1882857,3.175,-24.4475,0,F.Cu,CPL + BOM + exact Gerber pad geometry
+CN1,532610471 (PDF identity; Gerber footprint),,0,-21.59,0,B.Cu,PDF CN1 + 4 signal pads and 2 grounded mounting pads; anchor inferred
+REC_SH0,Unknown fitted value / recovered shield link,,3.8735,-16.256,0,B.Cu,Gerber-only pads; synthetic designator; not in supplied BOM
+REC_SH1,Unknown fitted value / recovered shield link,,-0.7619999999999999,-14.420722999999999,0,B.Cu,Gerber-only pads; synthetic designator; not in supplied BOM
+REC_TP1,swd_data,,8.953499999999998,-16.1925,0,F.Cu,Gerber test pad; synthetic designator
+REC_TP2,swd_clk,,8.953499999999998,-18.7325,0,F.Cu,Gerber test pad; synthetic designator
+REC_TP3,XRES,,8.953499999999998,-21.2725,0,F.Cu,Gerber test pad; synthetic designator
+REC_TP4,S,,8.953499999999998,-23.8125,0,F.Cu,Gerber test pad; synthetic designator

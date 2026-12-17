@@ -1,0 +1,64 @@
+{
+  "id": "req_316",
+  "type": "response",
+  "version": "v1",
+  "windowId": "d360c007-2841-4750-a98c-145421ffb468",
+  "createdAt": "2026-11-28T20:59:32.1683746Z",
+  "ok": true,
+  "result": {
+    "artifactId": "art_d0d44a1c-5ec6-467e-a8cf-4344ffff040d",
+    "artifactPath": "D:\\PCB\\coinft\\.easyeda\\artifacts\\20261129-045932-pcb_gerber-d0d44a1c",
+    "colorSilkscreen": false,
+    "digitalFormat": {
+      "decimalNumber": 5,
+      "integerNumber": 4
+    },
+    "exportContext": {
+      "documentType": "pcb",
+      "documentUuid": "52caa9452ee66dee",
+      "pageVisibility": "hidden",
+      "projectName": "CoinFT_Top_v3",
+      "projectUuid": "797de39d7b46072d3e81f54cf7d0d7af91698e8903bdaa2f1b0addbf6e5f96d6",
+      "tabId": "52caa9452ee66dee@797de39d7b46072d3e81f54cf7d0d7af91698e8903bdaa2f1b0addbf6e5f96d6"
+    },
+    "fileName": "CoinFT_Top_v3",
+    "fileSha256": "8c8e8f41ef8b70401f6f282e896f867a8125f2ac7f55e52a82a45ed24b1bc298",
+    "fileType": "zip",
+    "size": 65652,
+    "unit": "mm"
+  },
+  "context": {
+    "projectUuid": "797de39d7b46072d3e81f54cf7d0d7af91698e8903bdaa2f1b0addbf6e5f96d6",
+    "projectName": "CoinFT_Top_v3",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@797de39d7b46072d3e81f54cf7d0d7af91698e8903bdaa2f1b0addbf6e5f96d6",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "797de39d7b46072d3e81f54cf7d0d7af91698e8903bdaa2f1b0addbf6e5f96d6",
+    "projectName": "CoinFT_Top_v3",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@797de39d7b46072d3e81f54cf7d0d7af91698e8903bdaa2f1b0addbf6e5f96d6",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "artifacts": [
+    {
+      "id": "art_d0d44a1c-5ec6-467e-a8cf-4344ffff040d",
+      "kind": "pcb_gerber",
+      "path": "D:\\PCB\\coinft\\.easyeda\\artifacts\\20261129-045932-pcb_gerber-d0d44a1c",
+      "fileName": "CoinFT_Top_v3",
+      "mimeType": "application/zip",
+      "size": 65652,
+      "sha256": "8c8e8f41ef8b70401f6f282e896f867a8125f2ac7f55e52a82a45ed24b1bc298"
+    }
+  ],
+  "staleRisk": "PCB was mutated by pcb.fill.create since the last reload — pcb.export.gerber (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable",
+  "seq": 331,
+  "seqAbandoned": 1,
+  "abandonedIds": [
+    "req_193"
+  ]
+}

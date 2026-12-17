@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "scope": "recovered source to persisted native import; not independent proof of original circuit identity",
+  "pads_expected": 82,
+  "pads_read": 82,
+  "all_pad_nets_preserved": true,
+  "max_pad_getter_position_error_mm": 0.0016197394852408096,
+  "max_pad_getter_size_error_mm": 0.001016000000000128,
+  "pad_getter_tolerance_reason": "host getter rounds to 0.1 mil; precise physical geometry is checked independently from native Gerber export",
+  "cpl_checks": [
+    {
+      "reference": "FB1",
+      "position_error_mm": 5.687116766346677e-15,
+      "source_rotation": 180,
+      "native_rotation": 180,
+      "passed": true
+    },
+    {
+      "reference": "C1",
+      "position_error_mm": 1.897149936107019e-14,
+      "source_rotation": 180,
+      "native_rotation": 180,
+      "passed": true
+    },
+    {
+      "reference": "C2",
+      "position_error_mm": 7.549516567451064e-15,
+      "source_rotation": 180,
+      "native_rotation": 180,
+      "passed": true
+    },
+    {
+      "reference": "U1",
+      "position_error_mm": 9.441466109136565e-15,
+      "source_rotation": 180,
+      "native_rotation": 180,
+      "passed": true
+    },
+    {
+      "reference": "C9",
+      "position_error_mm": 1.5888218580782548e-14,
+      "source_rotation": 180,
+      "native_rotation": 180,
+      "passed": true
+    },
+    {
+      "reference": "C8",
+      "position_error_mm": 8.881784197001252e-15,
+      "source_rotation": 180,
+      "native_rotation": 180,
+      "passed": true
+    },
+    {
+      "reference": "C7",
+      "position_error_mm": 7.304727555988313e-15,
+      "source_rotation": 180,
+      "native_rotation": 180,
+      "passed": true
+    },
+    {
+      "reference": "C6",
+      "position_error_mm": 1.9751987784483027e-14,
+      "source_rotation": 0,
+      "native_rotation": 0,
+      "passed": true
+    },
+    {
+      "reference": "C5",
+      "position_error_mm": 7.549516567451064e-15,
+      "source_rotation": 180,
+      "native_rotation": 180,
+      "passed": true
+    },
+    {
+      "reference": "C4",
+      "position_error_mm": 4.440892098500626e-15,
+      "source_rotation": 0,
+      "native_rotation": 0,
+      "passed": true
+    },
+    {
+      "reference": "C3",
+      "position_error_mm": 1.7962296908674955e-14,
+      "source_rotation": 0,
+      "native_rotation": 0,
+      "passed": true
+    }
+  ],
+  "errors": []
+}

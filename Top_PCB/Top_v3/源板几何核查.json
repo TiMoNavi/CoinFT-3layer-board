@@ -1,0 +1,32 @@
+{
+  "main_diameter_mm": 21.34,
+  "envelope_mm": 33.2,
+  "mount_pcd_mm": 30.0,
+  "ear_width_mm": 3.2,
+  "lower_bcu_trace_mm": 0.9564521340334963,
+  "upper_bcu_pad_overlap_mm2": 0.15448894475012637,
+  "terminals_mm": {
+    "001": [
+      -9.961303150725142,
+      -3.8237860216483535
+    ],
+    "004": [
+      -9.24049105837996,
+      5.334999999999999
+    ]
+  },
+  "incoming_vias": 0,
+  "original_via_mm": [
+    -5.8928,
+    -9.144
+  ],
+  "silicone_overhang_mm": 1.1300000000000008,
+  "lower_lead_to_004_mm": 0.2796627277374472,
+  "min_bcu_spacing_mm": 0.1523999999999983,
+  "central_R9_copper_differences_mm2": {
+    "1": 0.0,
+    "4": 0.0
+  },
+  "source_file": "CoinFT_Top_v3.kicad_pcb",
+  "verification": "offline geometry and editable source reparse"
+}

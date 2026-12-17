@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="30mm" height="30mm" viewBox="-15 -15 30 30">
+  <title>下感应盘 V3 · 九个 L4 焊盘 · 1∶1</title>
+  <desc>与芯片板板框 SVG 共用板心和画幅。感应面透视 L4，北排五点在上，4P 方向向右。背面直视时保持五点在上并左右镜像。只含九个真实焊盘轮廓。</desc>
+  <rect id="J5-1-LU1" x="-1.28" y="-10.1" width="0.36" height="1.1" fill="#99541c">
+    <title>J5.1  LU1</title>
+  </rect>
+  <rect id="J5-2-LU2" x="-0.73" y="-10.1" width="0.36" height="1.1" fill="#99541c">
+    <title>J5.2  LU2</title>
+  </rect>
+  <rect id="J5-3-SH0" x="-0.18" y="-10.1" width="0.36" height="1.1" fill="#237965">
+    <title>J5.3  SH0</title>
+  </rect>
+  <rect id="J5-4-RU2" x="0.37" y="-10.1" width="0.36" height="1.1" fill="#99541c">
+    <title>J5.4  RU2</title>
+  </rect>
+  <rect id="J5-5-RU1" x="0.92" y="-10.1" width="0.36" height="1.1" fill="#99541c">
+    <title>J5.5  RU1</title>
+  </rect>
+  <rect id="J4-1-LD2" x="-1.005" y="9" width="0.36" height="1.1" fill="#99541c">
+    <title>J4.1  LD2</title>
+  </rect>
+  <rect id="J4-2-LD1" x="-0.455" y="9" width="0.36" height="1.1" fill="#99541c">
+    <title>J4.2  LD1</title>
+  </rect>
+  <rect id="J4-3-RD1" x="0.095" y="9" width="0.36" height="1.1" fill="#99541c">
+    <title>J4.3  RD1</title>
+  </rect>
+  <rect id="J4-4-RD2" x="0.645" y="9" width="0.36" height="1.1" fill="#99541c">
+    <title>J4.4  RD2</title>
+  </rect>
+</svg>

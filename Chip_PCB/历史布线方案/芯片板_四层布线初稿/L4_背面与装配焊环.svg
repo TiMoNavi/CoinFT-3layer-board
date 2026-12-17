@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="940" viewBox="0 0 1420 940" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>CoinFT 芯片板 L4 背面与装配焊环</title>
+  <desc>离线铜层评审图。所有主图从上感应盘向基座投影，北侧五指在上，右侧为 4P。铜线中心、线宽、孔及焊盘与设计数据同尺度。</desc>
+  <style>.netkey{cursor:pointer}.netkey:focus{outline:1px solid #496658}.copper-net{transition:opacity .1s} .muted{opacity:.09}.selected text{font-weight:800;text-decoration:underline}</style>
+  <rect width="1420" height="940" fill="#fff" />
+  <text x="46" y="52" font-size="19" fill="#29675a" font-weight="650" text-anchor="start">CoinFT  /  芯片板</text>
+  <text x="47" y="101" font-size="37" fill="#182b32" font-weight="700" text-anchor="start">L4   背面与装配焊环</text>
+  <text x="48" y="138" font-size="17" fill="#4e6368" font-weight="400" text-anchor="start">面向 Middle V3 的板背与四耳装配焊环。主图统一从上感应盘向基座投影，右为 +X，下为 +Y。</text>
+  <text x="1370" y="66" font-size="17" fill="#4e6368" font-weight="500" text-anchor="end">四层 PCB  ·  离线评审稿</text>
+  <line x1="45" y1="161" x2="1375" y2="161" stroke="#182b32" stroke-width="1.4" />
+  <line x1="821" y1="183" x2="821" y2="819" stroke="#d2dedc" stroke-width="1" />
+  <g id="layer-copper" transform="translate(409 492) scale(24.0)">
+    <path d="M 10.668 0 A 10.668 10.668 0 0 1 8.8238770 5.9954499 L 10.9021736 8.0737464 A 2 2 0 0 1 8.0737464 10.9021736 L 5.9954499 8.8238770 A 10.668 10.668 0 0 1 2.1000000 10.4592650 L 2.1000000 8.2200000 A 0.5 0.5 0 0 0 1.6000000 7.7200000 L -1.6000000 7.7200000 A 0.5 0.5 0 0 0 -2.1000000 8.2200000 L -2.1000000 10.4592650 A 10.668 10.668 0 0 1 -5.9954499 8.8238770 L -8.0737464 10.9021736 A 2 2 0 0 1 -10.9021736 8.0737464 L -8.8238770 5.9954499 A 10.668 10.668 0 0 1 -10.5574437 1.5318637 A 0.42 0.42 0 0 0 -10.6452306 0.6966272 A 10.668 10.668 0 0 1 -10.6452306 -0.6966272 A 0.42 0.42 0 0 0 -10.5574437 -1.5318637 A 10.668 10.668 0 0 1 -8.8238770 -5.9954499 L -10.9021736 -8.0737464 A 2 2 0 0 1 -8.0737464 -10.9021736 L -5.9954499 -8.8238770 A 10.668 10.668 0 0 1 -2.1000000 -10.4592650 L -2.1000000 -8.2200000 A 0.5 0.5 0 0 0 -1.6000000 -7.7200000 L 1.6000000 -7.7200000 A 0.5 0.5 0 0 0 2.1000000 -8.2200000 L 2.1000000 -10.4592650 A 10.668 10.668 0 0 1 5.9954499 -8.8238770 L 8.0737464 -10.9021736 A 2 2 0 0 1 10.9021736 -8.0737464 L 8.8238770 -5.9954499 A 10.668 10.668 0 0 1 10.668 0 Z" fill="#f4f7f1" stroke="#45625a" stroke-width="0.075" />
+    <g data-net="sh0" class="copper-net">
+      <circle cx="-0.7" cy="-5.4" r="0.225" fill="#a4b4ac">
+        <title>sh0 · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-0.7" cy="-5.4" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="-3.1" cy="0.5" r="0.225" fill="#a4b4ac">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-3.1" cy="0.5" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="-3.2" cy="2.3" r="0.225" fill="#a4b4ac">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-3.2" cy="2.3" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="-2.1" cy="1" r="0.225" fill="#a4b4ac">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-2.1" cy="1" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="swd_clk" class="copper-net">
+      <circle cx="-6" cy="-1.2" r="0.225" fill="#a4b4ac">
+        <title>swd_clk · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-6" cy="-1.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="swd_clk" class="copper-net">
+      <circle cx="-3.1" cy="-1.2" r="0.225" fill="#a4b4ac">
+        <title>swd_clk · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-3.1" cy="-1.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="S" class="copper-net">
+      <circle cx="-7.3" cy="3.7" r="0.225" fill="#a4b4ac">
+        <title>S · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-7.3" cy="3.7" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="S" class="copper-net">
+      <circle cx="-2.3" cy="-3.2" r="0.225" fill="#a4b4ac">
+        <title>S · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-2.3" cy="-3.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="sh1" class="copper-net">
+      <circle cx="-9.7" cy="1" r="0.225" fill="#a4b4ac">
+        <title>sh1 · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-9.7" cy="1" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="sh1" class="copper-net">
+      <circle cx="3.2" cy="0.7" r="0.225" fill="#a4b4ac">
+        <title>sh1 · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="3.2" cy="0.7" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="RX" class="copper-net">
+      <circle cx="5.4" cy="-1.8" r="0.225" fill="#a4b4ac">
+        <title>RX · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="5.4" cy="-1.8" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="RX" class="copper-net">
+      <circle cx="0.32" cy="-2.78" r="0.225" fill="#a4b4ac">
+        <title>RX · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="0.32" cy="-2.78" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="9" cy="-0.2" r="0.225" fill="#a4b4ac">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="9" cy="-0.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="6.3" cy="-0.2" r="0.225" fill="#a4b4ac">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="6.3" cy="-0.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="-6" cy="-3" r="0.225" fill="#a4b4ac">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-6" cy="-3" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="-2.8" cy="-0.1" r="0.225" fill="#a4b4ac">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-2.8" cy="-0.1" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7" cy="0.5" r="0.225" fill="#a4b4ac">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7" cy="0.5" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="1.8" cy="-5.3" r="0.225" fill="#a4b4ac">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="1.8" cy="-5.3" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7.8" cy="-1.2" r="0.225" fill="#a4b4ac">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7.8" cy="-1.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="-6.1" cy="-0.42" r="0.225" fill="#a4b4ac">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-6.1" cy="-0.42" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7" cy="1.4" r="0.225" fill="#a4b4ac">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7" cy="1.4" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7" cy="2.4" r="0.225" fill="#a4b4ac">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7" cy="2.4" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="2.2" cy="-5.7" r="0.225" fill="#a4b4ac">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="2.2" cy="-5.7" r="0.1" fill="#f5f9f5" />
+    </g>
+    <circle cx="9.48796" cy="9.48796" r="1.8" fill="#b99e65" />
+    <circle cx="9.48796" cy="9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <circle cx="-9.48796" cy="9.48796" r="1.8" fill="#b99e65" />
+    <circle cx="-9.48796" cy="9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <circle cx="-9.48796" cy="-9.48796" r="1.8" fill="#b99e65" />
+    <circle cx="-9.48796" cy="-9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <circle cx="9.48796" cy="-9.48796" r="1.8" fill="#b99e65" />
+    <circle cx="9.48796" cy="-9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <path d="M 10.668 0 A 10.668 10.668 0 0 1 8.8238770 5.9954499 L 10.9021736 8.0737464 A 2 2 0 0 1 8.0737464 10.9021736 L 5.9954499 8.8238770 A 10.668 10.668 0 0 1 2.1000000 10.4592650 L 2.1000000 8.2200000 A 0.5 0.5 0 0 0 1.6000000 7.7200000 L -1.6000000 7.7200000 A 0.5 0.5 0 0 0 -2.1000000 8.2200000 L -2.1000000 10.4592650 A 10.668 10.668 0 0 1 -5.9954499 8.8238770 L -8.0737464 10.9021736 A 2 2 0 0 1 -10.9021736 8.0737464 L -8.8238770 5.9954499 A 10.668 10.668 0 0 1 -10.5574437 1.5318637 A 0.42 0.42 0 0 0 -10.6452306 0.6966272 A 10.668 10.668 0 0 1 -10.6452306 -0.6966272 A 0.42 0.42 0 0 0 -10.5574437 -1.5318637 A 10.668 10.668 0 0 1 -8.8238770 -5.9954499 L -10.9021736 -8.0737464 A 2 2 0 0 1 -8.0737464 -10.9021736 L -5.9954499 -8.8238770 A 10.668 10.668 0 0 1 -2.1000000 -10.4592650 L -2.1000000 -8.2200000 A 0.5 0.5 0 0 0 -1.6000000 -7.7200000 L 1.6000000 -7.7200000 A 0.5 0.5 0 0 0 2.1000000 -8.2200000 L 2.1000000 -10.4592650 A 10.668 10.668 0 0 1 5.9954499 -8.8238770 L 8.0737464 -10.9021736 A 2 2 0 0 1 10.9021736 -8.0737464 L 8.8238770 -5.9954499 A 10.668 10.668 0 0 1 10.668 0 Z" fill="none" stroke="#34534d" stroke-width="0.062" />
+  </g>
+  <text x="409" y="200" font-size="15" fill="#4e6368" font-weight="600" text-anchor="middle">北  ·  J5</text>
+  <text x="409" y="800" font-size="15" fill="#4e6368" font-weight="600" text-anchor="middle">南  ·  J4</text>
+  <text x="860" y="211" font-size="23" fill="#182b32" font-weight="700" text-anchor="start">背面朝向 Middle V3</text>
+  <text x="860" y="273" font-size="18" fill="#182b32" font-weight="680" text-anchor="start">四耳装配焊环</text>
+  <text x="860" y="299" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">四个 Ø3.30 mm 安装孔，机械环外径 Ø3.60 mm。</text>
+  <text x="860" y="322" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">两片刚板名义间隙 0.50 mm。</text>
+  <text x="860" y="406" font-size="18" fill="#182b32" font-weight="680" text-anchor="start">背面铜层</text>
+  <text x="860" y="432" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">灰点为计划盖油的普通过孔。</text>
+  <text x="860" y="455" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">本层无独立电气走线、测试点或贴装器件。</text>
+  <text x="860" y="548" font-size="18" fill="#182b32" font-weight="680" text-anchor="start">装配前从器件面烧录</text>
+  <text x="860" y="574" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">正面 D、C、R、S 方焊盘按原版铜面与开窗制作。</text>
+  <text x="860" y="597" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">用正面 4P 的 1 脚取 GND，2 脚取 +5V 目标电压参考。</text>
+  <text x="860" y="620" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">四点实排及翻面后的接触方向见 L1 图。</text>
+  <line x1="45" y1="818" x2="1375" y2="818" stroke="#182b32" stroke-width="1" />
+  <text x="47" y="917" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">原板 U1 / 48-TQFP  ·  主圆 Ø21.336 mm  ·  45° 四耳  ·  孔心半径 13.418 mm</text>
+  <text x="1370" y="917" font-size="15" fill="#4e6368" font-weight="500" text-anchor="end">23 个直通过孔  ·  焊盘 Ø0.45 / 孔 Ø0.20 mm</text>
+  <script>(function(){
+      const s=document.documentElement, fpc=new Set(['LU1','LU2','RU2','RU1','LD2','LD1','RD1','RD2','sh0']);
+      let active='';
+      function select(n){
+        active=n===active?'':n;
+        for(const e of s.querySelectorAll('.copper-net')){
+          const keep=active==='FPC9'?fpc.has(e.dataset.net):e.dataset.net===active;
+          e.classList.toggle('muted',Boolean(active)&amp;&amp;!keep);
+        }
+        for(const e of s.querySelectorAll('.netkey')){
+          const selected=Boolean(active)&amp;&amp;e.dataset.net===active;
+          e.classList.toggle('selected',selected);e.setAttribute('aria-pressed',String(selected));
+        }
+      }
+      for(const e of s.querySelectorAll('.netkey')){
+        e.addEventListener('click',()=&gt;select(e.dataset.net));
+        e.addEventListener('keydown',a=&gt;{if(a.key==='Enter'||a.key===' '){a.preventDefault();select(e.dataset.net);}});
+      }
+      s.addEventListener('keydown',a=&gt;{if(a.key==='Escape'&amp;&amp;active)select(active);});
+    })();</script>
+</svg>

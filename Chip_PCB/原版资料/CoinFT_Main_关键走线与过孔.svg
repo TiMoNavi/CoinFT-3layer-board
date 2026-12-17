@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1450" viewBox="0 0 2200 1450" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>CoinFT Main 关键走线与过孔定位</title><desc>顶视、非镜像。依据现场回读，仅绘制实际板框、八条L2引线、十六个感应过孔及SH0/SH1四个关键孔。辅助分析，不是Gerber。</desc>
+<rect width="2200" height="1450" fill="#f3f6fa"/>
+<text x="45.00" y="60.00" font-size="36" fill="#263244" text-anchor="start" font-weight="bold">CoinFT Main｜关键走线与过孔定位</text>
+<text x="45.00" y="100.00" font-size="22" fill="#263244" text-anchor="start" font-weight="normal">顶视 · 底层不镜像 · 坐标单位 mm · 辅助分析图，不是 Gerber / 制造文件</text>
+<text x="2155.00" y="60.00" font-size="19" fill="#536174" text-anchor="end" font-weight="normal">2026-11-08</text>
+<rect x="40" y="140" width="1040" height="1050" rx="14" fill="white" stroke="#cbd4df"/>
+<text x="62.00" y="180.00" font-size="25" fill="#263244" text-anchor="start" font-weight="bold">A｜整板定位</text>
+<text x="62.00" y="212.00" font-size="17" fill="#59677a" text-anchor="start" font-weight="normal">L2 / In1.Cu 八路感应长线；圆盘端孔在此标注</text>
+<rect x="1120" y="140" width="1040" height="720" rx="14" fill="white" stroke="#cbd4df"/>
+<text x="1142.00" y="180.00" font-size="25" fill="#263244" text-anchor="start" font-weight="bold">B｜颈部与 MCU 端放大</text>
+<text x="1142.00" y="212.00" font-size="17" fill="#59677a" text-anchor="start" font-weight="normal">显示同一真实几何；孔号与 A 图、报告一致</text>
+<rect x="1120" y="885" width="1040" height="305" rx="14" fill="white" stroke="#cbd4df"/>
+<text x="1142.00" y="925.00" font-size="25" fill="#263244" text-anchor="start" font-weight="bold">网络与 MCU 引脚</text>
+<text x="1142.00" y="957.00" font-size="17" fill="#59677a" text-anchor="start" font-weight="normal">长度为 L2 引线中心线，不包含顶层梳状感应电极</text>
+<defs><clipPath id="clip-overview"><rect x="67" y="235" width="985" height="880"/></clipPath></defs><g clip-path="url(#clip-overview)">
+<path d="M 732.918,725.064 L 735.039,730.239 L 736.333,735.680 L 736.767,741.258 L 736.767,994.999 L 452.457,994.999 L 452.457,809.719 L 509.607,757.785 L 509.607,731.309 L 508.181,729.901 L 491.402,724.350 L 475.203,717.287 L 459.722,708.760 L 445.092,698.848 L 431.435,687.637 L 418.867,675.211 L 407.496,661.687 L 397.415,647.170 L 348.138,666.423 L 341.417,668.325 L 334.454,668.887 L 327.514,668.097 L 320.857,665.984 L 314.735,662.624 L 309.377,658.143 L 304.983,652.712 L 301.723,646.535 L 299.711,639.846 L 299.035,632.892 L 299.753,625.751 L 301.869,618.893 L 305.308,612.592 L 309.925,607.097 L 315.544,602.625 L 321.936,599.361 L 371.213,580.108 L 369.343,567.874 L 306.345,567.874 L 301.074,568.395 L 296.013,569.931 L 291.345,572.427 L 287.253,575.783 L 283.892,579.875 L 281.401,584.543 L 279.860,589.609 L 279.343,594.876 L 279.343,733.796 L 234.542,733.796 L 234.542,628.233 L 237.176,627.973 L 239.709,627.205 L 242.040,625.956 L 244.089,624.278 L 245.766,622.230 L 247.015,619.899 L 247.783,617.366 L 248.043,614.732 L 247.783,612.099 L 247.015,609.566 L 245.766,607.230 L 244.089,605.186 L 242.040,603.508 L 239.709,602.260 L 237.176,601.492 L 234.542,601.231 L 234.542,573.799 L 240.161,573.246 L 245.561,571.609 L 250.540,568.948 L 254.906,565.364 L 258.486,561.002 L 261.151,556.023 L 262.788,550.619 L 263.341,545.000 L 262.788,539.381 L 261.151,533.977 L 258.486,528.998 L 254.906,524.636 L 250.540,521.052 L 245.561,518.391 L 240.161,516.754 L 234.542,516.201 L 234.542,488.769 L 237.176,488.508 L 239.709,487.740 L 242.040,486.492 L 244.089,484.814 L 245.766,482.771 L 247.015,480.434 L 247.783,477.901 L 248.043,475.268 L 247.783,472.634 L 247.015,470.102 L 245.766,467.770 L 244.089,465.722 L 242.040,464.044 L 239.709,462.795 L 237.176,462.027 L 234.542,461.767 L 234.542,311.403 L 279.343,356.204 L 279.343,495.124 L 279.860,500.391 L 281.401,505.457 L 283.892,510.125 L 287.253,514.217 L 291.345,517.573 L 296.013,520.069 L 301.074,521.605 L 306.345,522.126 L 369.343,522.126 L 372.333,504.323 L 376.983,486.881 L 383.246,469.955 L 391.074,453.688 L 400.396,438.230 L 411.127,423.719 L 423.169,410.272 L 436.423,398.024 L 450.770,387.069 L 466.087,377.509 L 449.321,327.332 L 447.931,321.704 L 447.465,315.925 L 448.096,309.199 L 449.975,302.707 L 453.038,296.686 L 457.167,291.336 L 462.223,286.856 L 468.030,283.399 L 474.376,281.090 L 481.046,280.007 L 487.799,280.185 L 494.401,281.625 L 500.614,284.273 L 506.229,288.035 L 511.038,292.776 L 514.874,298.336 L 517.608,304.517 L 534.374,354.695 L 552.548,353.122 L 570.785,353.278 L 588.927,355.166 L 606.808,358.769 L 624.264,364.049 L 641.144,370.962 L 657.292,379.448 L 672.558,389.424 L 686.814,400.808 L 699.921,413.491 L 711.768,427.358 L 722.247,442.290 L 771.460,422.873 L 778.244,420.939 L 785.281,420.367 L 792.290,421.177 L 799.006,423.339 L 805.174,426.768 L 810.555,431.340 L 814.939,436.868 L 818.158,443.150 L 820.092,449.934 L 820.663,456.971 L 819.854,463.980 L 817.692,470.696 L 814.263,476.863 L 809.691,482.245 L 804.163,486.629 L 797.881,489.848 L 748.668,509.265 L 750.657,522.126 L 813.655,522.126 L 818.926,521.605 L 823.987,520.069 L 828.655,517.573 L 832.747,514.217 L 836.108,510.125 L 838.599,505.457 L 840.140,500.391 L 840.657,495.124 L 840.657,356.204 L 885.458,311.403 L 885.458,461.767 L 882.824,462.027 L 880.291,462.795 L 877.960,464.044 L 875.911,465.722 L 874.234,467.770 L 872.985,470.102 L 872.217,472.634 L 871.957,475.268 L 872.217,477.901 L 872.985,480.434 L 874.234,482.771 L 875.911,484.814 L 877.960,486.492 L 880.291,487.740 L 882.824,488.508 L 885.458,488.769 L 885.458,516.201 L 879.839,516.754 L 874.439,518.391 L 869.460,521.052 L 865.094,524.636 L 861.514,528.998 L 858.849,533.977 L 857.212,539.381 L 856.659,545.000 L 857.212,550.619 L 858.849,556.023 L 861.514,561.002 L 865.094,565.364 L 869.460,568.948 L 874.439,571.609 L 879.839,573.246 L 885.458,573.799 L 885.458,601.231 L 882.824,601.492 L 880.291,602.260 L 877.960,603.508 L 875.911,605.186 L 874.234,607.230 L 872.985,609.566 L 872.217,612.099 L 871.957,614.732 L 872.217,617.366 L 872.985,619.899 L 874.234,622.230 L 875.911,624.278 L 877.960,625.956 L 880.291,627.205 L 882.824,627.973 L 885.458,628.233 L 885.458,733.796 L 840.657,733.796 L 840.657,594.876 L 840.140,589.609 L 838.599,584.543 L 836.108,579.875 L 832.747,575.783 L 828.655,572.427 L 823.987,569.931 L 818.926,568.395 L 813.655,567.874 L 750.657,567.874 L 747.767,585.202 L 743.310,602.191 L 737.316,618.705 L 729.836,634.602 L 720.939,649.745 L 710.693,664.014 L 699.190,677.286 L 730.024,720.277 Z" fill="#fafafa" stroke="#8090a3" stroke-width="2"/>
+<g data-net="RD1" fill="none" stroke="#d32f2f" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie541" d="M 625.165,737.198 L 656.126,768.164" stroke-width="3.200"/>
+<path data-primitive="ie542" d="M 625.165,737.198 L 625.165,719.211" stroke-width="3.200"/>
+<path data-primitive="ie543" d="M 614.402,708.449 L 625.165,719.211" stroke-width="3.200"/>
+<path data-primitive="ie544" d="M 656.126,801.055 L 656.126,768.164" stroke-width="3.200"/>
+</g>
+<g data-net="RD2" fill="none" stroke="#ef6c00" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie510" d="M 633.152,735.364 L 633.152,701.591" stroke-width="3.200"/>
+<path data-primitive="ie545" d="M 633.152,735.364 L 667.328,769.535" stroke-width="3.200"/>
+<path data-primitive="ie547" d="M 667.328,812.357 L 667.328,769.535" stroke-width="3.200"/>
+</g>
+<g data-net="RU1" fill="none" stroke="#8e24aa" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie512" d="M 592.077,733.581 L 610.219,751.723" stroke-width="3.200"/>
+<path data-primitive="ie513" d="M 580.670,543.496 L 592.077,554.903" stroke-width="3.200"/>
+<path data-primitive="ie514" d="M 592.077,733.581 L 592.077,554.903" stroke-width="3.200"/>
+<path data-primitive="ie515" d="M 580.670,543.496 L 580.670,524.591" stroke-width="3.200"/>
+<path data-primitive="ie529" d="M 610.219,814.519 L 610.219,751.723" stroke-width="3.200"/>
+<path data-primitive="ie537" d="M 564.499,508.424 L 580.670,524.591" stroke-width="3.200"/>
+</g>
+<g data-net="RU2" fill="none" stroke="#566278" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie511" d="M 590.175,540.428 L 601.148,551.401" stroke-width="3.200"/>
+<path data-primitive="ie538" d="M 601.148,728.008 L 601.148,551.401" stroke-width="3.200"/>
+<path data-primitive="ie539" d="M 601.148,728.008 L 619.221,746.081" stroke-width="3.200"/>
+<path data-primitive="ie540" d="M 619.221,800.657 L 619.221,746.081" stroke-width="3.200"/>
+</g>
+<g data-net="LU1" fill="none" stroke="#1565c0" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie520" d="M 541.712,540.428 L 571.430,570.146" stroke-width="3.200"/>
+<path data-primitive="ie521" d="M 571.430,804.379 L 571.430,570.146" stroke-width="3.200"/>
+<path data-primitive="ie522" d="M 558.916,816.892 L 571.430,804.379" stroke-width="3.200"/>
+<path data-primitive="ie536" d="M 558.916,853.610 L 558.916,816.892" stroke-width="3.200"/>
+</g>
+<g data-net="LU2" fill="none" stroke="#00838f" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie516" d="M 580.286,808.978 L 580.286,564.824" stroke-width="3.200"/>
+<path data-primitive="ie517" d="M 552.685,537.218 L 552.685,526.255" stroke-width="3.200"/>
+<path data-primitive="ie518" d="M 552.685,537.218 L 580.286,564.824" stroke-width="3.200"/>
+<path data-primitive="ie519" d="M 571.430,817.834 L 580.286,808.978" stroke-width="3.200"/>
+<path data-primitive="ie525" d="M 571.430,853.610 L 571.430,817.834" stroke-width="3.200"/>
+</g>
+<g data-net="LD1" fill="none" stroke="#2e7d32" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie530" d="M 508.794,814.519 L 516.566,806.747" stroke-width="3.200"/>
+<path data-primitive="ie531" d="M 516.566,806.747 L 535.997,806.747" stroke-width="3.200"/>
+<path data-primitive="ie532" d="M 535.997,806.747 L 541.712,801.032" stroke-width="3.200"/>
+<path data-primitive="ie533" d="M 541.712,801.032 L 541.712,716.811" stroke-width="3.200"/>
+<path data-primitive="ie534" d="M 508.794,867.253 L 508.794,814.519" stroke-width="3.200"/>
+<path data-primitive="ie535" d="M 471.989,647.088 L 541.712,716.811" stroke-width="3.200"/>
+<path data-primitive="ie546" d="M 471.989,647.088 L 471.989,550.715" stroke-width="3.200"/>
+</g>
+<g data-net="LD2" fill="none" stroke="#8c5a20" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie523" d="M 547.363,857.588 L 548.031,858.255" stroke-width="3.200"/>
+<path data-primitive="ie524" d="M 547.363,857.588 L 547.363,805.078" stroke-width="3.200"/>
+<path data-primitive="ie526" d="M 547.363,805.078 L 553.613,798.828" stroke-width="3.200"/>
+<path data-primitive="ie527" d="M 553.613,798.828 L 553.613,719.294" stroke-width="3.200"/>
+</g>
+<circle data-via="ie95" cx="571.430" cy="853.610" r="3.400" fill="white" stroke="#00838f" stroke-width="2.6"/>
+<circle data-via="ie96" cx="558.912" cy="853.619" r="3.400" fill="white" stroke="#1565c0" stroke-width="2.6"/>
+<circle data-via="ie97" cx="548.031" cy="858.255" r="3.400" fill="white" stroke="#8c5a20" stroke-width="2.6"/>
+<circle data-via="ie98" cx="508.794" cy="867.253" r="3.400" fill="white" stroke="#2e7d32" stroke-width="2.6"/>
+<circle data-via="ie99" cx="592.077" cy="814.519" r="3.400" fill="white" stroke="#222222" stroke-width="2.6"/>
+<circle data-via="ie100" cx="610.219" cy="814.519" r="3.400" fill="white" stroke="#8e24aa" stroke-width="2.6"/>
+<circle data-via="ie101" cx="601.148" cy="803.318" r="3.400" fill="white" stroke="#c2185b" stroke-width="2.6"/>
+<circle data-via="ie102" cx="619.221" cy="800.657" r="3.400" fill="white" stroke="#566278" stroke-width="2.6"/>
+<circle data-via="ie105" cx="656.126" cy="801.055" r="3.400" fill="white" stroke="#d32f2f" stroke-width="2.6"/>
+<circle data-via="ie106" cx="667.328" cy="812.357" r="3.400" fill="white" stroke="#ef6c00" stroke-width="2.6"/>
+<circle data-via="ie112" cx="588.621" cy="748.532" r="3.400" fill="white" stroke="#c2185b" stroke-width="2.6"/>
+<circle data-via="ie113" cx="553.613" cy="719.294" r="3.400" fill="white" stroke="#8c5a20" stroke-width="2.6"/>
+<circle data-via="ie114" cx="523.424" cy="730.166" r="3.400" fill="white" stroke="#c2185b" stroke-width="2.6"/>
+<circle data-via="ie115" cx="614.402" cy="708.449" r="3.400" fill="white" stroke="#d32f2f" stroke-width="2.6"/>
+<circle data-via="ie116" cx="633.152" cy="701.591" r="3.400" fill="white" stroke="#ef6c00" stroke-width="2.6"/>
+<circle data-via="ie117" cx="590.175" cy="540.428" r="3.400" fill="white" stroke="#566278" stroke-width="2.6"/>
+<circle data-via="ie118" cx="541.712" cy="540.428" r="3.400" fill="white" stroke="#1565c0" stroke-width="2.6"/>
+<circle data-via="ie119" cx="552.685" cy="526.255" r="3.400" fill="white" stroke="#00838f" stroke-width="2.6"/>
+<circle data-via="ie120" cx="564.499" cy="508.424" r="3.400" fill="white" stroke="#8e24aa" stroke-width="2.6"/>
+<circle data-via="ie121" cx="471.989" cy="550.715" r="3.400" fill="white" stroke="#2e7d32" stroke-width="2.6"/>
+</g>
+<polyline points="552.68,526.25 233.00,526.25 215.00,526.25" fill="none" stroke="#00838f" stroke-width="1.2" opacity=".8"/>
+<text x="75.00" y="532.25" font-size="19" fill="#00838f" text-anchor="start" font-weight="bold">ie119  LU2</text>
+<polyline points="541.71,540.43 233.00,560.25 215.00,560.25" fill="none" stroke="#1565c0" stroke-width="1.2" opacity=".8"/>
+<text x="75.00" y="566.25" font-size="19" fill="#1565c0" text-anchor="start" font-weight="bold">ie118  LU1</text>
+<polyline points="471.99,550.71 233.00,594.25 215.00,594.25" fill="none" stroke="#2e7d32" stroke-width="1.2" opacity=".8"/>
+<text x="75.00" y="600.25" font-size="19" fill="#2e7d32" text-anchor="start" font-weight="bold">ie121  LD1</text>
+<polyline points="553.61,719.29 233.00,719.29 215.00,719.29" fill="none" stroke="#8c5a20" stroke-width="1.2" opacity=".8"/>
+<text x="75.00" y="725.29" font-size="19" fill="#8c5a20" text-anchor="start" font-weight="bold">ie113  LD2</text>
+<polyline points="523.42,730.17 233.00,753.29 215.00,753.29" fill="none" stroke="#c2185b" stroke-width="1.2" opacity=".8"/>
+<text x="75.00" y="759.29" font-size="19" fill="#c2185b" text-anchor="start" font-weight="bold">ie114  SH0</text>
+<polyline points="564.50,508.42 887.00,508.42 905.00,508.42" fill="none" stroke="#8e24aa" stroke-width="1.2" opacity=".8"/>
+<text x="1045.00" y="514.42" font-size="19" fill="#8e24aa" text-anchor="end" font-weight="bold">ie120  RU1</text>
+<polyline points="590.18,540.43 887.00,542.42 905.00,542.42" fill="none" stroke="#566278" stroke-width="1.2" opacity=".8"/>
+<text x="1045.00" y="548.42" font-size="19" fill="#566278" text-anchor="end" font-weight="bold">ie117  RU2</text>
+<polyline points="633.15,701.59 887.00,701.59 905.00,701.59" fill="none" stroke="#ef6c00" stroke-width="1.2" opacity=".8"/>
+<text x="1045.00" y="707.59" font-size="19" fill="#ef6c00" text-anchor="end" font-weight="bold">ie116  RD2</text>
+<polyline points="614.40,708.45 887.00,735.59 905.00,735.59" fill="none" stroke="#d32f2f" stroke-width="1.2" opacity=".8"/>
+<text x="1045.00" y="741.59" font-size="19" fill="#d32f2f" text-anchor="end" font-weight="bold">ie115  RD1</text>
+<polyline points="588.62,748.53 887.00,769.59 905.00,769.59" fill="none" stroke="#c2185b" stroke-width="1.2" opacity=".8"/>
+<text x="1045.00" y="775.59" font-size="19" fill="#c2185b" text-anchor="end" font-weight="bold">ie112  SH0</text>
+<text x="560.00" y="395.00" font-size="23" fill="#536174" text-anchor="middle" font-weight="normal">感应圆盘区</text>
+<text x="560.00" y="1030.00" font-size="20" fill="#536174" text-anchor="middle" font-weight="normal">MCU / 接口端</text>
+<text x="560.00" y="1058.00" font-size="18" fill="#536174" text-anchor="middle" font-weight="normal">孔号见右侧 B 图</text>
+<path d="M 90,1130 h180 M 90,1123 v14 M 270,1123 v14" fill="none" stroke="#3d4c60" stroke-width="2"/>
+<text x="180.00" y="1160.00" font-size="18" fill="#263244" text-anchor="middle" font-weight="normal">10 mm</text>
+<text x="1045.00" y="1160.00" font-size="16" fill="#59677a" text-anchor="end" font-weight="normal">定位孔环适度放大，非焊盘外径</text>
+<defs><clipPath id="clip-detail"><rect x="1140" y="235" width="1000" height="590"/></clipPath></defs><g clip-path="url(#clip-detail)">
+<path d="M 2036.507,310.166 L 2042.046,323.680 L 2045.425,337.886 L 2046.559,352.451 L 2046.559,1014.998 L 1304.194,1014.998 L 1304.194,531.210 L 1453.419,395.606 L 1453.419,326.474 L 1449.695,322.797 L 1405.882,308.304 L 1363.586,289.860 L 1323.164,267.595 L 1284.962,241.714 L 1249.303,212.442 L 1216.486,179.994 L 1186.796,144.682 L 1160.473,106.779 L 1031.805,157.049 L 1014.256,162.016 L 996.075,163.484 L 977.953,161.419 L 960.571,155.903 L 944.586,147.129 L 930.595,135.430 L 919.122,121.247 L 910.610,105.119 L 905.358,87.654 L 903.591,69.496 L 905.465,50.849 L 910.992,32.942 L 919.970,16.491 L 932.027,2.142 L 946.699,-9.533 L 963.388,-18.057 L 1092.056,-68.328 L 1087.173,-100.274 L 922.680,-100.274 L 908.915,-98.913 L 895.700,-94.902 L 883.511,-88.384 L 872.827,-79.621 L 864.052,-68.937 L 857.546,-56.748 L 853.523,-43.521 L 852.174,-29.768 L 852.174,332.968 L 735.194,332.968 L 735.194,57.331 L 742.070,56.651 L 748.683,54.645 L 754.772,51.386 L 760.120,47.005 L 764.501,41.657 L 767.760,35.568 L 769.766,28.955 L 770.446,22.078 L 769.766,15.202 L 767.760,8.588 L 764.501,2.488 L 760.120,-2.848 L 754.772,-7.229 L 748.683,-10.488 L 742.070,-12.494 L 735.194,-13.175 L 735.194,-84.803 L 749.865,-86.247 L 763.964,-90.521 L 776.965,-97.469 L 788.365,-106.828 L 797.713,-118.217 L 804.673,-131.217 L 808.946,-145.328 L 810.391,-160.000 L 808.946,-174.672 L 804.673,-188.782 L 797.713,-201.783 L 788.365,-213.172 L 776.965,-222.531 L 763.964,-229.479 L 749.865,-233.753 L 735.194,-235.197 L 735.194,-306.825 L 742.070,-307.506 L 748.683,-309.511 L 754.772,-312.771 L 760.120,-317.152 L 764.501,-322.488 L 767.760,-328.588 L 769.766,-335.202 L 770.446,-342.078 L 769.766,-348.955 L 767.760,-355.568 L 764.501,-361.657 L 760.120,-367.005 L 754.772,-371.386 L 748.683,-374.645 L 742.070,-376.651 L 735.194,-377.331 L 735.194,-769.948 L 852.174,-652.968 L 852.174,-290.232 L 853.523,-276.479 L 857.546,-263.252 L 864.052,-251.063 L 872.827,-240.379 L 883.511,-231.616 L 895.700,-225.098 L 908.915,-221.087 L 922.680,-219.726 L 1087.173,-219.726 L 1094.981,-266.212 L 1107.122,-311.756 L 1123.477,-355.950 L 1143.915,-398.426 L 1168.256,-438.788 L 1196.275,-476.679 L 1227.720,-511.789 L 1262.328,-543.771 L 1299.789,-572.374 L 1339.782,-597.337 L 1296.005,-728.356 L 1292.376,-743.052 L 1291.158,-758.142 L 1292.806,-775.702 L 1297.712,-792.654 L 1305.711,-808.377 L 1316.491,-822.344 L 1329.694,-834.043 L 1344.855,-843.068 L 1361.425,-849.097 L 1378.843,-851.926 L 1396.475,-851.461 L 1413.714,-847.700 L 1429.937,-840.788 L 1444.597,-830.963 L 1457.156,-818.584 L 1467.172,-804.067 L 1474.311,-787.927 L 1518.088,-656.907 L 1565.541,-661.014 L 1613.162,-660.608 L 1660.532,-655.678 L 1707.221,-646.271 L 1752.801,-632.482 L 1796.876,-614.432 L 1839.041,-592.275 L 1878.902,-566.226 L 1916.124,-536.501 L 1950.351,-503.385 L 1981.282,-467.177 L 2008.644,-428.187 L 2137.144,-478.888 L 2154.860,-483.938 L 2173.233,-485.430 L 2191.534,-483.317 L 2209.071,-477.670 L 2225.175,-468.717 L 2239.226,-456.779 L 2250.675,-442.346 L 2259.079,-425.943 L 2264.129,-408.227 L 2265.621,-389.854 L 2263.508,-371.553 L 2257.862,-354.016 L 2248.908,-337.912 L 2236.970,-323.861 L 2222.537,-312.412 L 2206.134,-304.008 L 2077.634,-253.307 L 2082.827,-219.726 L 2247.320,-219.726 L 2261.085,-221.087 L 2274.300,-225.098 L 2286.489,-231.616 L 2297.173,-240.379 L 2305.948,-251.063 L 2312.454,-263.252 L 2316.477,-276.479 L 2317.826,-290.232 L 2317.826,-652.968 L 2434.807,-769.948 L 2434.807,-377.331 L 2427.930,-376.651 L 2421.317,-374.645 L 2415.228,-371.386 L 2409.880,-367.005 L 2405.499,-361.657 L 2402.240,-355.568 L 2400.234,-348.955 L 2399.554,-342.078 L 2400.234,-335.202 L 2402.240,-328.588 L 2405.499,-322.488 L 2409.880,-317.152 L 2415.228,-312.771 L 2421.317,-309.511 L 2427.930,-307.506 L 2434.807,-306.825 L 2434.807,-235.197 L 2420.135,-233.753 L 2406.036,-229.479 L 2393.035,-222.531 L 2381.635,-213.172 L 2372.287,-201.783 L 2365.327,-188.782 L 2361.054,-174.672 L 2359.609,-160.000 L 2361.054,-145.328 L 2365.327,-131.217 L 2372.287,-118.217 L 2381.635,-106.828 L 2393.035,-97.469 L 2406.036,-90.521 L 2420.135,-86.247 L 2434.807,-84.803 L 2434.807,-13.175 L 2427.930,-12.494 L 2421.317,-10.488 L 2415.228,-7.229 L 2409.880,-2.848 L 2405.499,2.488 L 2402.240,8.588 L 2400.234,15.202 L 2399.554,22.078 L 2400.234,28.955 L 2402.240,35.568 L 2405.499,41.657 L 2409.880,47.005 L 2415.228,51.386 L 2421.317,54.645 L 2427.930,56.651 L 2434.807,57.331 L 2434.807,332.968 L 2317.826,332.968 L 2317.826,-29.768 L 2316.477,-43.521 L 2312.454,-56.748 L 2305.948,-68.937 L 2297.173,-79.621 L 2286.489,-88.384 L 2274.300,-94.902 L 2261.085,-98.913 L 2247.320,-100.274 L 2082.827,-100.274 L 2075.282,-55.029 L 2063.642,-10.668 L 2047.991,32.453 L 2028.461,73.961 L 2005.230,113.500 L 1978.477,150.758 L 1948.441,185.414 L 2028.950,297.667 Z" fill="#fafafa" stroke="#8090a3" stroke-width="2"/>
+<g data-net="RD1" fill="none" stroke="#d32f2f" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie541" d="M 1755.152,341.850 L 1835.996,422.706" stroke-width="8.357"/>
+<path data-primitive="ie542" d="M 1755.152,341.850 L 1755.152,294.886" stroke-width="8.357"/>
+<path data-primitive="ie543" d="M 1727.050,266.783 L 1755.152,294.886" stroke-width="8.357"/>
+<path data-primitive="ie544" d="M 1835.996,508.588 L 1835.996,422.706" stroke-width="8.357"/>
+</g>
+<g data-net="RD2" fill="none" stroke="#ef6c00" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie510" d="M 1776.008,337.063 L 1776.008,248.877" stroke-width="8.357"/>
+<path data-primitive="ie545" d="M 1776.008,337.063 L 1865.245,426.287" stroke-width="8.357"/>
+<path data-primitive="ie547" d="M 1865.245,538.098 L 1865.245,426.287" stroke-width="8.357"/>
+</g>
+<g data-net="RU1" fill="none" stroke="#8e24aa" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie512" d="M 1668.757,332.407 L 1716.127,379.777" stroke-width="8.357"/>
+<path data-primitive="ie513" d="M 1638.972,-163.928 L 1668.757,-134.142" stroke-width="8.357"/>
+<path data-primitive="ie514" d="M 1668.757,332.407 L 1668.757,-134.142" stroke-width="8.357"/>
+<path data-primitive="ie515" d="M 1638.972,-163.928 L 1638.972,-213.291" stroke-width="8.357"/>
+<path data-primitive="ie529" d="M 1716.127,543.745 L 1716.127,379.777" stroke-width="8.357"/>
+<path data-primitive="ie537" d="M 1596.747,-255.504 L 1638.972,-213.291" stroke-width="8.357"/>
+</g>
+<g data-net="RU2" fill="none" stroke="#566278" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie511" d="M 1663.791,-171.938 L 1692.442,-143.287" stroke-width="8.357"/>
+<path data-primitive="ie538" d="M 1692.442,317.854 L 1692.442,-143.287" stroke-width="8.357"/>
+<path data-primitive="ie539" d="M 1692.442,317.854 L 1739.633,365.045" stroke-width="8.357"/>
+<path data-primitive="ie540" d="M 1739.633,507.549 L 1739.633,365.045" stroke-width="8.357"/>
+</g>
+<g data-net="LU1" fill="none" stroke="#1565c0" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie520" d="M 1537.248,-171.938 L 1614.845,-94.341" stroke-width="8.357"/>
+<path data-primitive="ie521" d="M 1614.845,517.267 L 1614.845,-94.341" stroke-width="8.357"/>
+<path data-primitive="ie522" d="M 1582.171,549.941 L 1614.845,517.267" stroke-width="8.357"/>
+<path data-primitive="ie536" d="M 1582.171,645.815 L 1582.171,549.941" stroke-width="8.357"/>
+</g>
+<g data-net="LU2" fill="none" stroke="#00838f" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie516" d="M 1637.969,529.276 L 1637.969,-108.237" stroke-width="8.357"/>
+<path data-primitive="ie517" d="M 1565.899,-180.318 L 1565.899,-208.946" stroke-width="8.357"/>
+<path data-primitive="ie518" d="M 1565.899,-180.318 L 1637.969,-108.237" stroke-width="8.357"/>
+<path data-primitive="ie519" d="M 1614.845,552.400 L 1637.969,529.276" stroke-width="8.357"/>
+<path data-primitive="ie525" d="M 1614.845,645.815 L 1614.845,552.400" stroke-width="8.357"/>
+</g>
+<g data-net="LD1" fill="none" stroke="#2e7d32" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie530" d="M 1451.294,543.745 L 1471.589,523.450" stroke-width="8.357"/>
+<path data-primitive="ie531" d="M 1471.589,523.450 L 1522.326,523.450" stroke-width="8.357"/>
+<path data-primitive="ie532" d="M 1522.326,523.450 L 1537.248,508.528" stroke-width="8.357"/>
+<path data-primitive="ie533" d="M 1537.248,508.528 L 1537.248,288.618" stroke-width="8.357"/>
+<path data-primitive="ie534" d="M 1451.294,681.438 L 1451.294,543.745" stroke-width="8.357"/>
+<path data-primitive="ie535" d="M 1355.194,106.564 L 1537.248,288.618" stroke-width="8.357"/>
+<path data-primitive="ie546" d="M 1355.194,106.564 L 1355.194,-145.077" stroke-width="8.357"/>
+</g>
+<g data-net="LD2" fill="none" stroke="#8c5a20" stroke-linecap="round" stroke-linejoin="round">
+<path data-primitive="ie523" d="M 1552.003,656.201 L 1553.746,657.944" stroke-width="8.357"/>
+<path data-primitive="ie524" d="M 1552.003,656.201 L 1552.003,519.093" stroke-width="8.357"/>
+<path data-primitive="ie526" d="M 1552.003,519.093 L 1568.323,502.774" stroke-width="8.357"/>
+<path data-primitive="ie527" d="M 1568.323,502.774 L 1568.323,295.100" stroke-width="8.357"/>
+</g>
+<circle data-via="ie95" cx="1614.845" cy="645.815" r="4.656" fill="white" stroke="#00838f" stroke-width="2.6"/>
+<circle data-via="ie96" cx="1582.159" cy="645.839" r="4.656" fill="white" stroke="#1565c0" stroke-width="2.6"/>
+<circle data-via="ie97" cx="1553.746" cy="657.944" r="4.656" fill="white" stroke="#8c5a20" stroke-width="2.6"/>
+<circle data-via="ie98" cx="1451.294" cy="681.438" r="4.656" fill="white" stroke="#2e7d32" stroke-width="2.6"/>
+<circle data-via="ie99" cx="1668.757" cy="543.745" r="4.656" fill="white" stroke="#222222" stroke-width="2.6"/>
+<circle data-via="ie100" cx="1716.127" cy="543.745" r="4.656" fill="white" stroke="#8e24aa" stroke-width="2.6"/>
+<circle data-via="ie101" cx="1692.442" cy="514.497" r="4.656" fill="white" stroke="#c2185b" stroke-width="2.6"/>
+<circle data-via="ie102" cx="1739.633" cy="507.549" r="4.656" fill="white" stroke="#566278" stroke-width="2.6"/>
+<circle data-via="ie105" cx="1835.996" cy="508.588" r="4.656" fill="white" stroke="#d32f2f" stroke-width="2.6"/>
+<circle data-via="ie106" cx="1865.245" cy="538.098" r="4.656" fill="white" stroke="#ef6c00" stroke-width="2.6"/>
+<circle data-via="ie112" cx="1659.732" cy="371.444" r="4.656" fill="white" stroke="#c2185b" stroke-width="2.6"/>
+<circle data-via="ie113" cx="1568.323" cy="295.100" r="4.656" fill="white" stroke="#8c5a20" stroke-width="2.6"/>
+<circle data-via="ie114" cx="1489.496" cy="323.489" r="4.656" fill="white" stroke="#c2185b" stroke-width="2.6"/>
+<circle data-via="ie115" cx="1727.050" cy="266.783" r="4.656" fill="white" stroke="#d32f2f" stroke-width="2.6"/>
+<circle data-via="ie116" cx="1776.008" cy="248.876" r="4.656" fill="white" stroke="#ef6c00" stroke-width="2.6"/>
+<circle data-via="ie117" cx="1663.791" cy="-171.938" r="4.656" fill="white" stroke="#566278" stroke-width="2.6"/>
+<circle data-via="ie118" cx="1537.248" cy="-171.938" r="4.656" fill="white" stroke="#1565c0" stroke-width="2.6"/>
+<circle data-via="ie119" cx="1565.899" cy="-208.946" r="4.656" fill="white" stroke="#00838f" stroke-width="2.6"/>
+<circle data-via="ie120" cx="1596.747" cy="-255.504" r="4.656" fill="white" stroke="#8e24aa" stroke-width="2.6"/>
+<circle data-via="ie121" cx="1355.193" cy="-145.078" r="4.656" fill="white" stroke="#2e7d32" stroke-width="2.6"/>
+</g>
+<polyline points="1568.32,295.10 1298.00,295.10 1280.00,295.10" fill="none" stroke="#8c5a20" stroke-width="1.2" opacity=".8"/>
+<text x="1140.00" y="301.10" font-size="19" fill="#8c5a20" text-anchor="start" font-weight="bold">ie113  LD2</text>
+<polyline points="1489.50,323.49 1298.00,335.10 1280.00,335.10" fill="none" stroke="#c2185b" stroke-width="1.2" opacity=".8"/>
+<text x="1140.00" y="341.10" font-size="19" fill="#c2185b" text-anchor="start" font-weight="bold">ie114  SH0</text>
+<polyline points="1659.73,371.44 1298.00,375.10 1280.00,375.10" fill="none" stroke="#c2185b" stroke-width="1.2" opacity=".8"/>
+<text x="1140.00" y="381.10" font-size="19" fill="#c2185b" text-anchor="start" font-weight="bold">ie112  SH0</text>
+<polyline points="1692.44,514.50 1298.00,514.50 1280.00,514.50" fill="none" stroke="#c2185b" stroke-width="1.2" opacity=".8"/>
+<text x="1140.00" y="520.50" font-size="19" fill="#c2185b" text-anchor="start" font-weight="bold">ie101  SH0</text>
+<polyline points="1668.76,543.75 1298.00,554.50 1280.00,554.50" fill="none" stroke="#222222" stroke-width="1.2" opacity=".8"/>
+<text x="1140.00" y="560.50" font-size="19" fill="#222222" text-anchor="start" font-weight="bold">ie99  SH1</text>
+<polyline points="1614.84,645.81 1298.00,645.81 1280.00,645.81" fill="none" stroke="#00838f" stroke-width="1.2" opacity=".8"/>
+<text x="1140.00" y="651.81" font-size="19" fill="#00838f" text-anchor="start" font-weight="bold">ie95  LU2</text>
+<polyline points="1582.16,645.84 1298.00,685.81 1280.00,685.81" fill="none" stroke="#1565c0" stroke-width="1.2" opacity=".8"/>
+<text x="1140.00" y="691.81" font-size="19" fill="#1565c0" text-anchor="start" font-weight="bold">ie96  LU1</text>
+<polyline points="1553.75,657.94 1298.00,725.81 1280.00,725.81" fill="none" stroke="#8c5a20" stroke-width="1.2" opacity=".8"/>
+<text x="1140.00" y="731.81" font-size="19" fill="#8c5a20" text-anchor="start" font-weight="bold">ie97  LD2</text>
+<polyline points="1451.29,681.44 1298.00,765.81 1280.00,765.81" fill="none" stroke="#2e7d32" stroke-width="1.2" opacity=".8"/>
+<text x="1140.00" y="771.81" font-size="19" fill="#2e7d32" text-anchor="start" font-weight="bold">ie98  LD1</text>
+<polyline points="1776.01,248.88 1982.00,250.00 2000.00,250.00" fill="none" stroke="#ef6c00" stroke-width="1.2" opacity=".8"/>
+<text x="2140.00" y="256.00" font-size="19" fill="#ef6c00" text-anchor="end" font-weight="bold">ie116  RD2</text>
+<polyline points="1727.05,266.78 1982.00,290.00 2000.00,290.00" fill="none" stroke="#d32f2f" stroke-width="1.2" opacity=".8"/>
+<text x="2140.00" y="296.00" font-size="19" fill="#d32f2f" text-anchor="end" font-weight="bold">ie115  RD1</text>
+<polyline points="1739.63,507.55 1982.00,507.55 2000.00,507.55" fill="none" stroke="#566278" stroke-width="1.2" opacity=".8"/>
+<text x="2140.00" y="513.55" font-size="19" fill="#566278" text-anchor="end" font-weight="bold">ie102  RU2</text>
+<polyline points="1836.00,508.59 1982.00,547.55 2000.00,547.55" fill="none" stroke="#d32f2f" stroke-width="1.2" opacity=".8"/>
+<text x="2140.00" y="553.55" font-size="19" fill="#d32f2f" text-anchor="end" font-weight="bold">ie105  RD1</text>
+<polyline points="1865.24,538.10 1982.00,587.55 2000.00,587.55" fill="none" stroke="#ef6c00" stroke-width="1.2" opacity=".8"/>
+<text x="2140.00" y="593.55" font-size="19" fill="#ef6c00" text-anchor="end" font-weight="bold">ie106  RD2</text>
+<polyline points="1716.13,543.75 1982.00,627.55 2000.00,627.55" fill="none" stroke="#8e24aa" stroke-width="1.2" opacity=".8"/>
+<text x="2140.00" y="633.55" font-size="19" fill="#8e24aa" text-anchor="end" font-weight="bold">ie100  RU1</text>
+<path d="M 1145,996 h36" stroke="#d32f2f" stroke-width="5"/>
+<text x="1193.00" y="1002.00" font-size="18" fill="#d32f2f" text-anchor="start" font-weight="bold">RD1   U1.13 / P3.1</text>
+<text x="1595.00" y="1002.00" font-size="18" fill="#263244" text-anchor="end" font-weight="normal">6.105 mm</text>
+<path d="M 1145,1042 h36" stroke="#ef6c00" stroke-width="5"/>
+<text x="1193.00" y="1048.00" font-size="18" fill="#ef6c00" text-anchor="start" font-weight="bold">RD2   U1.12 / P3.0</text>
+<text x="1595.00" y="1048.00" font-size="18" fill="#263244" text-anchor="end" font-weight="normal">6.940 mm</text>
+<path d="M 1145,1088 h36" stroke="#8e24aa" stroke-width="5"/>
+<text x="1193.00" y="1094.00" font-size="18" fill="#8e24aa" text-anchor="start" font-weight="bold">RU1   U1.18 / P3.5</text>
+<text x="1595.00" y="1094.00" font-size="18" fill="#263244" text-anchor="end" font-weight="normal">18.057 mm</text>
+<path d="M 1145,1134 h36" stroke="#566278" stroke-width="5"/>
+<text x="1193.00" y="1140.00" font-size="18" fill="#566278" text-anchor="start" font-weight="bold">RU2   U1.17 / P3.4</text>
+<text x="1595.00" y="1140.00" font-size="18" fill="#263244" text-anchor="end" font-weight="normal">15.126 mm</text>
+<path d="M 1660,996 h36" stroke="#1565c0" stroke-width="5"/>
+<text x="1708.00" y="1002.00" font-size="18" fill="#1565c0" text-anchor="start" font-weight="bold">LU1   U1.29 / P0.1</text>
+<text x="2110.00" y="1002.00" font-size="18" fill="#263244" text-anchor="end" font-weight="normal">18.371 mm</text>
+<path d="M 1660,1042 h36" stroke="#00838f" stroke-width="5"/>
+<text x="1708.00" y="1048.00" font-size="18" fill="#00838f" text-anchor="start" font-weight="bold">LU2   U1.28 / P0.0</text>
+<text x="2110.00" y="1048.00" font-size="18" fill="#263244" text-anchor="end" font-weight="normal">19.025 mm</text>
+<path d="M 1660,1088 h36" stroke="#2e7d32" stroke-width="5"/>
+<text x="1708.00" y="1094.00" font-size="18" fill="#2e7d32" text-anchor="start" font-weight="bold">LD1   U1.31 / P0.3</text>
+<text x="2110.00" y="1094.00" font-size="18" fill="#263244" text-anchor="end" font-weight="normal">20.580 mm</text>
+<path d="M 1660,1134 h36" stroke="#8c5a20" stroke-width="5"/>
+<text x="1708.00" y="1140.00" font-size="18" fill="#8c5a20" text-anchor="start" font-weight="bold">LD2   U1.30 / P0.2</text>
+<text x="2110.00" y="1140.00" font-size="18" fill="#263244" text-anchor="end" font-weight="normal">7.879 mm</text>
+<text x="45.00" y="1245.00" font-size="24" fill="#263244" text-anchor="start" font-weight="bold">读图要点</text>
+<text x="45.00" y="1285.00" font-size="21" fill="#263244" text-anchor="start" font-weight="normal">八路信号：U1 顶层焊盘 → MCU 端孔 → L2 长引线 → 圆盘端孔 → L1 梳状电极。</text>
+<text x="45.00" y="1322.00" font-size="21" fill="#263244" text-anchor="start" font-weight="normal">SH0：ie101 接 L1/L2/L4；经 ie112、ie114 接入 L3。SH1：ie99 接至背面 SH1 飞线焊盘。</text>
+<text x="45.00" y="1359.00" font-size="19" fill="#59677a" text-anchor="start" font-weight="normal">本图仅显示指定走线和关键孔；未绘制的铜层、器件、其他过孔不表示不存在。</text>
+<text x="45.00" y="1396.00" font-size="18" fill="#59677a" text-anchor="start" font-weight="normal">来源：CoinFT_Main_readback.json · PCB 文档 52caa9452ee66dee · 完整铜层请参阅四层独立 SVG。</text>
+</svg>

@@ -1,0 +1,352 @@
+{
+  "passed": false,
+  "total": 4,
+  "counts": {
+    "Clearance Error": 4
+  },
+  "violations": [
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Track",
+      "ruleName": "copperThickness1oz",
+      "net": "RECOVERED_NET_001",
+      "x": 4346.92,
+      "y": -4073.01,
+      "layer": "Bottom Layer",
+      "objs": [
+        "ie111",
+        "ie0"
+      ],
+      "message": ": e0 to (RECOVERED_NET_001): e0 distance is 0mil, should be \u003e= 11.8mil",
+      "globalIndex": "err1"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Copper Region(Filled) to Copper Region(Filled)",
+      "ruleName": "copperThickness1oz",
+      "net": "RECOVERED_NET_004",
+      "x": 3601.01,
+      "y": -4117.01,
+      "layer": "Bottom Layer",
+      "objs": [
+        "copper1",
+        "copper0"
+      ],
+      "message": "(RECOVERED_NET_004): e1e1 to (RECOVERED_NET_001): e0e0 distance is 6mil, should be \u003e= 10mil",
+      "globalIndex": "err0"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Copper Region(Filled)",
+      "ruleName": "copperThickness1oz",
+      "net": "RECOVERED_NET_004",
+      "x": 4345.31,
+      "y": -3796.15,
+      "layer": "Bottom Layer",
+      "objs": [
+        "copper1",
+        "ie111"
+      ],
+      "message": "(RECOVERED_NET_004): e1e1 to : e0 distance is 0mil, should be \u003e= 10mil",
+      "globalIndex": "err2"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Copper Region(Filled)",
+      "ruleName": "copperThickness1oz",
+      "net": "RECOVERED_NET_004",
+      "x": 4345.31,
+      "y": -3796.15,
+      "layer": "Top Layer",
+      "objs": [
+        "copper2",
+        "ie111"
+      ],
+      "message": "(RECOVERED_NET_004): e2e2 to : e0 distance is 0mil, should be \u003e= 10mil",
+      "globalIndex": "err3"
+    }
+  ],
+  "nativeResult": {
+    "passed": false,
+    "violations": [
+      {
+        "count": 4,
+        "list": [
+          {
+            "count": 1,
+            "list": [
+              {
+                "errorObjType": "Copper Region(Filled) to Copper Region(Filled)",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 1,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err0",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "minDistance": 0.5999999999999659,
+                    "name": "copperThickness1oz",
+                    "obj1": "copper1",
+                    "obj1Suffix": "(RECOVERED_NET_004): e1e1",
+                    "obj1Type": "Copper Region(Filled)",
+                    "obj2": "copper0",
+                    "obj2Suffix": "(RECOVERED_NET_001): e0e0",
+                    "obj2Type": "Copper Region(Filled)",
+                    "position": {
+                      "x": 360.10078999999996,
+                      "y": -411.70079
+                    }
+                  },
+                  "param": {
+                    "minDistance": "6mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 10mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err0",
+                "layer": "Bottom Layer",
+                "obj1": {
+                  "suffix": "(RECOVERED_NET_004): e1e1",
+                  "typeName": "Copper Region(Filled)"
+                },
+                "obj2": {
+                  "suffix": "(RECOVERED_NET_001): e0e0",
+                  "typeName": "Copper Region(Filled)"
+                },
+                "objs": [
+                  "copper1",
+                  "copper0"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Copper Region(Filled) to Copper Region(Filled)",
+                "pos": {
+                  "x": 360.10078999999996,
+                  "y": -411.70079
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              }
+            ],
+            "name": "Copper Region(Filled) to Copper Region(Filled)",
+            "title": [
+              "Copper Region(Filled)",
+              "to",
+              "Copper Region(Filled)",
+              "(1)"
+            ],
+            "visible": true
+          },
+          {
+            "count": 1,
+            "list": [
+              {
+                "errorObjType": "Board Outline to Track",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 1.1800000000000002,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err1",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "minDistance": 0,
+                    "name": "copperThickness1oz",
+                    "obj1": "ie111",
+                    "obj1Suffix": ": e0",
+                    "obj1Type": "Board Outline",
+                    "obj2": "ie0",
+                    "obj2Suffix": "(RECOVERED_NET_001): e0",
+                    "obj2Type": "Track",
+                    "position": {
+                      "x": 434.6924682546896,
+                      "y": -407.30078740157484
+                    }
+                  },
+                  "param": {
+                    "minDistance": "0mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 11.8mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err1",
+                "layer": "Bottom Layer",
+                "obj1": {
+                  "suffix": ": e0",
+                  "typeName": "Board Outline"
+                },
+                "obj2": {
+                  "suffix": "(RECOVERED_NET_001): e0",
+                  "typeName": "Track"
+                },
+                "objs": [
+                  "ie111",
+                  "ie0"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Track",
+                "pos": {
+                  "x": 434.6924682546896,
+                  "y": -407.30078740157484
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              }
+            ],
+            "name": "Board Outline to Track",
+            "title": [
+              "Board Outline",
+              "to",
+              "Track",
+              "(1)"
+            ],
+            "visible": true
+          },
+          {
+            "count": 2,
+            "list": [
+              {
+                "errorObjType": "Board Outline to Copper Region(Filled)",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 1,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err2",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "minDistance": 0,
+                    "name": "copperThickness1oz",
+                    "obj1": "copper1",
+                    "obj1Suffix": "(RECOVERED_NET_004): e1e1",
+                    "obj1Type": "Copper Region(Filled)",
+                    "obj2": "ie111",
+                    "obj2Suffix": ": e0",
+                    "obj2Type": "Board Outline",
+                    "position": {
+                      "x": 434.5313149215296,
+                      "y": -379.61505486190345
+                    }
+                  },
+                  "param": {
+                    "minDistance": "0mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 10mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err2",
+                "layer": "Bottom Layer",
+                "obj1": {
+                  "suffix": "(RECOVERED_NET_004): e1e1",
+                  "typeName": "Copper Region(Filled)"
+                },
+                "obj2": {
+                  "suffix": ": e0",
+                  "typeName": "Board Outline"
+                },
+                "objs": [
+                  "copper1",
+                  "ie111"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Copper Region(Filled)",
+                "pos": {
+                  "x": 434.5313149215296,
+                  "y": -379.61505486190345
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              },
+              {
+                "errorObjType": "Board Outline to Copper Region(Filled)",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 1,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err3",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "minDistance": 0,
+                    "name": "copperThickness1oz",
+                    "obj1": "copper2",
+                    "obj1Suffix": "(RECOVERED_NET_004): e2e2",
+                    "obj1Type": "Copper Region(Filled)",
+                    "obj2": "ie111",
+                    "obj2Suffix": ": e0",
+                    "obj2Type": "Board Outline",
+                    "position": {
+                      "x": 434.5313149214969,
+                      "y": -379.61505486180494
+                    }
+                  },
+                  "param": {
+                    "minDistance": "0mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 10mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err3",
+                "layer": "Top Layer",
+                "obj1": {
+                  "suffix": "(RECOVERED_NET_004): e2e2",
+                  "typeName": "Copper Region(Filled)"
+                },
+                "obj2": {
+                  "suffix": ": e0",
+                  "typeName": "Board Outline"
+                },
+                "objs": [
+                  "copper2",
+                  "ie111"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Copper Region(Filled)",
+                "pos": {
+                  "x": 434.5313149214969,
+                  "y": -379.61505486180494
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              }
+            ],
+            "name": "Board Outline to Copper Region(Filled)",
+            "title": [
+              "Board Outline",
+              "to",
+              "Copper Region(Filled)",
+              "(2)"
+            ],
+            "visible": true
+          }
+        ],
+        "name": "Clearance Error",
+        "title": [
+          "Clearance Error",
+          "(4)"
+        ],
+        "visible": true
+      }
+    ]
+  }
+}

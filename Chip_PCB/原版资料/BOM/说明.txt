@@ -1,0 +1,5 @@
+下载文件(点击即可下载)
+我的BOM文件:CFT_V2_BOM_PCBA_with_J1_connector.xlsx
+贴片清单明细:BOM_12741459A_Y2.xls
+匹配后的BOM (可用于匹配):BOM_PASTER_12741459A_Y2.xls
+我的坐标文件:CFT_V2_CPLrevised_with J1_connector.xlsx

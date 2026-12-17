@@ -1,0 +1,322 @@
+{
+  "availability": {
+    "components": "available",
+    "copper": "available",
+    "layers": "available",
+    "outline": "available",
+    "routedLines": "available",
+    "rules": "available",
+    "silk": "available"
+  },
+  "bytes": 2056558,
+  "capture": {
+    "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+    "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+    "projectName": "CoinFT_Top_v2",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+    "startedAt": "2026-11-28T19:01:06.8956452Z",
+    "completedAt": "2026-11-28T19:01:07.519639Z",
+    "consistency": "sequential-response-boundaries",
+    "identityVerified": true,
+    "requests": [
+      {
+        "action": "pcb.components.list",
+        "requestId": "req_20",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:06.8956452Z",
+        "completedAt": "2026-11-28T19:01:06.9164128Z",
+        "responseCreatedAt": "2026-11-28T19:01:06.9114998Z",
+        "resultSha256": "d656ce3b1d015348a2f4598999467729727bbfa5522c0a3c3b427cc2816ff95a",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 13,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.outline.get",
+        "requestId": "req_21",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:06.916916Z",
+        "completedAt": "2026-11-28T19:01:06.9299657Z",
+        "responseCreatedAt": "2026-11-28T19:01:06.9278507Z",
+        "resultSha256": "eca7e3a9f245f6f78ee0e407969418c607ed08ac8c5e2ec7e997448088a5b5a1",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 14,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_22",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:06.9299657Z",
+        "completedAt": "2026-11-28T19:01:06.9486119Z",
+        "responseCreatedAt": "2026-11-28T19:01:06.9398924Z",
+        "resultSha256": "c679c7c673926c31595b2029b152c7c648259a941e4e1372f57d1bbc7211c382",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 15,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.silk.list",
+        "requestId": "req_23",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:06.9506588Z",
+        "completedAt": "2026-11-28T19:01:06.955552Z",
+        "responseCreatedAt": "2026-11-28T19:01:06.9550497Z",
+        "resultSha256": "41086f2ea9acf5f682bcd7a39527138e5e5380c71d99826cb58bcb30877ea2fc",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 16,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.drc.rules",
+        "requestId": "req_24",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:06.9560643Z",
+        "completedAt": "2026-11-28T19:01:06.9644879Z",
+        "responseCreatedAt": "2026-11-28T19:01:06.962956Z",
+        "resultSha256": "daabbe309593c7dcbda9ba854d1c7c573274c894ad56ec6a08c15a504c204464",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 17,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.layers.list",
+        "requestId": "req_25",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:06.9655256Z",
+        "completedAt": "2026-11-28T19:01:07.0688856Z",
+        "responseCreatedAt": "2026-11-28T19:01:07.0619541Z",
+        "resultSha256": "9ae4278beb2694b9e126f8465404fb68a23312243998a4789c3a11edff1b13e7",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 18,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_26",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:07.0700117Z",
+        "completedAt": "2026-11-28T19:01:07.1040465Z",
+        "responseCreatedAt": "2026-11-28T19:01:07.0956578Z",
+        "resultSha256": "c679c7c673926c31595b2029b152c7c648259a941e4e1372f57d1bbc7211c382",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 19,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.via.list",
+        "requestId": "req_27",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:07.1055933Z",
+        "completedAt": "2026-11-28T19:01:07.1837093Z",
+        "responseCreatedAt": "2026-11-28T19:01:07.1826854Z",
+        "resultSha256": "b6e9d6e02110b047f3a7855730b110474fdb3e25f67a6228ce7947b971df2732",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 20,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.pour.list",
+        "requestId": "req_28",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:07.1837093Z",
+        "completedAt": "2026-11-28T19:01:07.3099045Z",
+        "responseCreatedAt": "2026-11-28T19:01:07.2693405Z",
+        "resultSha256": "fbd52ccf9b19754c67991dbed3b4d401b8082403d8faf86ccc829a9b948ebac9",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 21,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.poured.list",
+        "requestId": "req_29",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:07.3134389Z",
+        "completedAt": "2026-11-28T19:01:07.4421722Z",
+        "responseCreatedAt": "2026-11-28T19:01:07.3835502Z",
+        "resultSha256": "94e5e33a30fc5b2fca92488df2982a313ae93f62dc72b4d23a075d2fac0bb175",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 22,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.region.list",
+        "requestId": "req_30",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:07.445759Z",
+        "completedAt": "2026-11-28T19:01:07.4559619Z",
+        "responseCreatedAt": "2026-11-28T19:01:07.4554597Z",
+        "resultSha256": "f858a9032a00adb1e2dfffb8d72dc83cfa3c090279c9dbf7324ce67aa2452a78",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 23,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.fill.list",
+        "requestId": "req_31",
+        "windowId": "74282f16-8838-46a8-9b5e-eee185d210b3",
+        "startedAt": "2026-11-28T19:01:07.4559619Z",
+        "completedAt": "2026-11-28T19:01:07.519639Z",
+        "responseCreatedAt": "2026-11-28T19:01:07.4966441Z",
+        "resultSha256": "e1fc27039c1dbb2d521da7b6382b68c15726419aac2cf55b54612d4af1a7a93c",
+        "context": {
+          "projectUuid": "435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb",
+          "projectName": "CoinFT_Top_v2",
+          "documentUuid": "52caa9452ee66dee",
+          "documentType": "pcb",
+          "tabId": "52caa9452ee66dee@435cdda187bca4931b973190ff43d46761c1ea8855b6aca466815679dd8b53fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 24,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      }
+    ]
+  },
+  "capturedAt": "2026-11-28T19:01:06.8956452Z",
+  "kind": "pcb-dump-file",
+  "partial": [
+    "no components on the board"
+  ],
+  "sha256": "292d5d9163434a4bc6a43e0bb7c4cf448255effd016e21f39c78b7874228a3df",
+  "snapshot": "baseline-live.json",
+  "version": 1
+}

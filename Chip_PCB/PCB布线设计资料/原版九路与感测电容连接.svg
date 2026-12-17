@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="910" viewBox="0 0 1240 910" lang="zh-CN" role="img" aria-labelledby="title desc">
+  <title id="title">原版 CoinFT 的八路电极、SH0 与四颗感测电容</title>
+  <desc id="desc">八路电极直接连接 U1。左半盘四路由 MSC1 测量，使用 C8 和 C9。右半盘四路由 MSC0 测量，使用 C6 和 C7。SH0 另由 U1 第 19 脚送到屏蔽铜。最左列 J4 和 J5 仅用于对照现在的 Middle V3 接口。</desc>
+  <defs>
+    <style>
+      text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172f36}
+      .title{font-size:33px;font-weight:700}.sub{font-size:17px;fill:#445d64}
+      .head{font-size:17px;font-weight:700}.pin{font-family:Consolas,"Microsoft YaHei",monospace;font-size:18px}
+      .name{font-size:20px;font-weight:700}.note{font-size:15px;fill:#476069}
+      .wire{fill:none;stroke:currentColor;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}
+      .pad{fill:white;stroke:currentColor;stroke-width:2.3}.body{font-size:19px;font-weight:650}
+      .ref{font-family:Consolas,"Microsoft YaHei",monospace;fill:#4c646e;font-size:16px}
+    </style>
+    <g id="electrode-pin"><circle class="pad" cx="263" cy="0" r="4"/><path class="wire" d="M268 0H399"/><circle cx="399" cy="0" r="3.5" fill="currentColor"/></g>
+    <g id="capacitor-branch">
+      <circle cx="840" cy="0" r="3.5" fill="currentColor"/>
+      <path class="wire" d="M840 0H992 M992 -11V11 M1000 -11V11 M1000 0H1127V11 M1114 11H1140 M1118 16H1136 M1122 21H1132"/>
+      <text x="1154" y="16" class="ref">GND</text>
+    </g>
+  </defs>
+  <rect width="1240" height="910" fill="white"/>
+  <text x="45" y="44" class="head" fill="#3a6864">CoinFT　原版主板</text>
+  <text x="45" y="93" class="title">八路电极、SH0 与 C6～C9 怎么接</text>
+  <text x="45" y="130" class="sub">实线表示板上铜网。U1 框内按芯片的两套 CAPSENSE 感测模块分组，脚号采用原板 TQFP-48 编号。</text>
+  <path d="M45 154H1195" stroke="#4b676b"/>
+  <text x="46" y="190" class="head">现 FPC 对照</text>
+  <text x="177" y="190" class="head">原板铜网</text>
+  <text x="399" y="190" class="head">U1　CY8C4149AZI-S593</text>
+  <text x="912" y="190" class="head">外接调制电容（CMOD）</text>
+  <rect x="399" y="207" width="441" height="513" fill="#f6f9fa" stroke="#536c72" stroke-width="1.6"/>
+  <rect x="400" y="208" width="439" height="220" fill="#eef7f4"/>
+  <rect x="400" y="429" width="439" height="290" fill="#f0f4fa"/>
+  <path d="M399 429H840" stroke="#829298"/>
+  <text x="422" y="240" class="body">MSC1　测左半盘的四个电极</text>
+  <text x="422" y="461" class="body">MSC0　测右半盘的四个电极，并驱动 SH0</text>
+  <g color="#217566">
+    <g transform="translate(0 276)" data-net="LU1" data-pin="29" data-port="P0.1"><text x="48" y="6" class="ref">J5.1</text><text x="179" y="6" class="name">LU1</text><use href="#electrode-pin"/><text x="422" y="6" class="pin">29　P0.1</text></g>
+    <g transform="translate(0 318)" data-net="LU2" data-pin="28" data-port="P0.0"><text x="48" y="6" class="ref">J5.2</text><text x="179" y="6" class="name">LU2</text><use href="#electrode-pin"/><text x="422" y="6" class="pin">28　P0.0</text></g>
+    <g transform="translate(0 360)" data-net="LD2" data-pin="30" data-port="P0.2"><text x="48" y="6" class="ref">J4.1</text><text x="179" y="6" class="name">LD2</text><use href="#electrode-pin"/><text x="422" y="6" class="pin">30　P0.2</text></g>
+    <g transform="translate(0 402)" data-net="LD1" data-pin="31" data-port="P0.3"><text x="48" y="6" class="ref">J4.2</text><text x="179" y="6" class="name">LD1</text><use href="#electrode-pin"/><text x="422" y="6" class="pin">31　P0.3</text></g>
+    <g transform="translate(0 290)" data-cap="C8" data-pin="26" data-port="P7.0"><text x="624" y="6" class="pin">CMOD1　26　P7.0</text><use href="#capacitor-branch"/><text x="996" y="-20" class="head" text-anchor="middle">C8　2.2 nF</text></g>
+    <g transform="translate(0 378)" data-cap="C9" data-pin="27" data-port="P7.1"><text x="624" y="6" class="pin">CMOD2　27　P7.1</text><use href="#capacitor-branch"/><text x="996" y="-20" class="head" text-anchor="middle">C9　2.2 nF</text></g>
+  </g>
+  <g color="#2f64a0">
+    <g transform="translate(0 497)" data-net="RU2" data-pin="17" data-port="P3.4"><text x="48" y="6" class="ref">J5.4</text><text x="179" y="6" class="name">RU2</text><use href="#electrode-pin"/><text x="422" y="6" class="pin">17　P3.4</text></g>
+    <g transform="translate(0 539)" data-net="RU1" data-pin="18" data-port="P3.5"><text x="48" y="6" class="ref">J5.5</text><text x="179" y="6" class="name">RU1</text><use href="#electrode-pin"/><text x="422" y="6" class="pin">18　P3.5</text></g>
+    <g transform="translate(0 581)" data-net="RD1" data-pin="13" data-port="P3.1"><text x="48" y="6" class="ref">J4.3</text><text x="179" y="6" class="name">RD1</text><use href="#electrode-pin"/><text x="422" y="6" class="pin">13　P3.1</text></g>
+    <g transform="translate(0 623)" data-net="RD2" data-pin="12" data-port="P3.0"><text x="48" y="6" class="ref">J4.4</text><text x="179" y="6" class="name">RD2</text><use href="#electrode-pin"/><text x="422" y="6" class="pin">12　P3.0</text></g>
+    <g transform="translate(0 513)" data-cap="C6" data-pin="22" data-port="P4.0"><text x="624" y="6" class="pin">CMOD1　22　P4.0</text><use href="#capacitor-branch"/><text x="996" y="-20" class="head" text-anchor="middle">C6　2.2 nF</text></g>
+    <g transform="translate(0 601)" data-cap="C7" data-pin="23" data-port="P4.1"><text x="624" y="6" class="pin">CMOD2　23　P4.1</text><use href="#capacitor-branch"/><text x="996" y="-20" class="head" text-anchor="middle">C7　2.2 nF</text></g>
+  </g>
+  <g transform="translate(0 684)" color="#755096" data-net="sh0" data-pin="19" data-port="P3.6">
+    <text x="48" y="6" class="ref">J5.3</text><text x="179" y="6" class="name">SH0</text><use href="#electrode-pin"/>
+    <text x="422" y="6" class="pin">19　P3.6</text><text x="624" y="6" class="note">主动屏蔽输出</text>
+    <path class="wire" d="M304 0V48"/><circle cx="304" cy="0" r="3.7" fill="currentColor"/>
+    <text x="176" y="74" class="note">原板屏蔽铜、护环及 REC_SH0.1</text>
+  </g>
+  <path d="M45 785H1195" stroke="#a9b9b8"/>
+  <text x="45" y="816" class="sub">读图示例：LU1 电极沿铜线直达 U1 第 29 脚；测它的 MSC1 另经第 26、27 脚分别接 C8、C9。</text>
+  <text x="45" y="847" class="note">J5、J4 是当前 Middle V3 的编号，便于逐线对照。C6～C9 的 1 脚接图中对应 U1 脚，2 脚各接系统地。</text>
+  <text x="45" y="878" class="note">依据：原版主板 Gerber 焊盘网表、生产 BOM、PSoC 4100S Max 器件资料与原固件引脚表。</text>
+</svg>

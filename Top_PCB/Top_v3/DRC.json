@@ -1,0 +1,434 @@
+{
+  "passed": false,
+  "total": 5,
+  "counts": {
+    "Clearance Error": 4,
+    "Physical Error": 1
+  },
+  "violations": [
+    {
+      "rule": "Clearance Error",
+      "objType": "Copper Region(Filled) to Fill Region",
+      "ruleName": "copperThickness1oz",
+      "net": "RECOVERED_NET_001",
+      "x": 3585.01,
+      "y": -4057.06,
+      "layer": "Bottom Layer",
+      "objs": [
+        "copper0",
+        "5c7b955fcce23802"
+      ],
+      "message": "(RECOVERED_NET_001): e0e0 to (RECOVERED_NET_004): e110 distance is 6mil, should be \u003e= 10mil",
+      "globalIndex": "err19"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Track",
+      "ruleName": "copperThickness1oz",
+      "net": "RECOVERED_NET_001",
+      "x": 3544.86,
+      "y": -4087.53,
+      "layer": "Bottom Layer",
+      "objs": [
+        "e4691dfe61bf3fc3",
+        "ie0"
+      ],
+      "message": ": e1 to (RECOVERED_NET_001): e0 distance is 0mil, should be \u003e= 11.8mil",
+      "globalIndex": "err20"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Fill Region",
+      "ruleName": "copperThickness1oz",
+      "net": "RECOVERED_NET_004",
+      "x": 3667.84,
+      "y": -4252.9,
+      "layer": "Top Layer",
+      "objs": [
+        "e4691dfe61bf3fc3",
+        "6e431c602e805182"
+      ],
+      "message": ": e1 to (RECOVERED_NET_004): e109 distance is 9.9mil, should be \u003e= 11.8mil",
+      "globalIndex": "err21"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Fill Region",
+      "ruleName": "copperThickness1oz",
+      "net": "RECOVERED_NET_004",
+      "x": 3770.85,
+      "y": -4317.32,
+      "layer": "Bottom Layer",
+      "objs": [
+        "e4691dfe61bf3fc3",
+        "5c7b955fcce23802"
+      ],
+      "message": ": e1 to (RECOVERED_NET_004): e110 distance is 10mil, should be \u003e= 11.8mil",
+      "globalIndex": "err22"
+    },
+    {
+      "rule": "Physical Error",
+      "objType": "Via Size",
+      "ruleName": "viaSize",
+      "net": "RECOVERED_NET_004",
+      "x": 3705.01,
+      "y": -4297.01,
+      "objs": [
+        "ie19"
+      ],
+      "message": "The inner diameter of the via hole of (RECOVERED_NET_004): e6 is 11.8mil, which should be 19.7mil ~ 393.7mil",
+      "globalIndex": "err18"
+    }
+  ],
+  "nativeResult": {
+    "passed": false,
+    "violations": [
+      {
+        "count": 4,
+        "list": [
+          {
+            "count": 1,
+            "list": [
+              {
+                "errorObjType": "Copper Region(Filled) to Fill Region",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 1,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err19",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "minDistance": 0.6000000000000227,
+                    "name": "copperThickness1oz",
+                    "obj1": "copper0",
+                    "obj1Suffix": "(RECOVERED_NET_001): e0e0",
+                    "obj1Type": "Copper Region(Filled)",
+                    "obj2": "5c7b955fcce23802",
+                    "obj2Suffix": "(RECOVERED_NET_004): e110",
+                    "obj2Type": "Fill Region",
+                    "position": {
+                      "x": 358.50079,
+                      "y": -405.70626000000004
+                    }
+                  },
+                  "param": {
+                    "minDistance": "6mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 10mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err19",
+                "layer": "Bottom Layer",
+                "obj1": {
+                  "suffix": "(RECOVERED_NET_001): e0e0",
+                  "typeName": "Copper Region(Filled)"
+                },
+                "obj2": {
+                  "suffix": "(RECOVERED_NET_004): e110",
+                  "typeName": "Fill Region"
+                },
+                "objs": [
+                  "copper0",
+                  "5c7b955fcce23802"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Copper Region(Filled) to Fill Region",
+                "pos": {
+                  "x": 358.50079,
+                  "y": -405.70626000000004
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              }
+            ],
+            "name": "Copper Region(Filled) to Fill Region",
+            "title": [
+              "Copper Region(Filled)",
+              "to",
+              "Fill Region",
+              "(1)"
+            ],
+            "visible": true
+          },
+          {
+            "count": 1,
+            "list": [
+              {
+                "errorObjType": "Board Outline to Track",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 1.1800000000000002,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err20",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "minDistance": 0,
+                    "name": "copperThickness1oz",
+                    "obj1": "e4691dfe61bf3fc3",
+                    "obj1Suffix": ": e1",
+                    "obj1Type": "Board Outline",
+                    "obj2": "ie0",
+                    "obj2Suffix": "(RECOVERED_NET_001): e0",
+                    "obj2Type": "Track",
+                    "position": {
+                      "x": 354.4856551989001,
+                      "y": -408.75304570370645
+                    }
+                  },
+                  "param": {
+                    "minDistance": "0mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 11.8mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err20",
+                "layer": "Bottom Layer",
+                "obj1": {
+                  "suffix": ": e1",
+                  "typeName": "Board Outline"
+                },
+                "obj2": {
+                  "suffix": "(RECOVERED_NET_001): e0",
+                  "typeName": "Track"
+                },
+                "objs": [
+                  "e4691dfe61bf3fc3",
+                  "ie0"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Track",
+                "pos": {
+                  "x": 354.4856551989001,
+                  "y": -408.75304570370645
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              }
+            ],
+            "name": "Board Outline to Track",
+            "title": [
+              "Board Outline",
+              "to",
+              "Track",
+              "(1)"
+            ],
+            "visible": true
+          },
+          {
+            "count": 2,
+            "list": [
+              {
+                "errorObjType": "Board Outline to Fill Region",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 1.1800000000000002,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err21",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "minDistance": 0.9904021797060887,
+                    "name": "copperThickness1oz",
+                    "obj1": "e4691dfe61bf3fc3",
+                    "obj1Suffix": ": e1",
+                    "obj1Type": "Board Outline",
+                    "obj2": "6e431c602e805182",
+                    "obj2Suffix": "(RECOVERED_NET_004): e109",
+                    "obj2Type": "Fill Region",
+                    "position": {
+                      "x": 366.78361342847074,
+                      "y": -425.29044440636653
+                    }
+                  },
+                  "param": {
+                    "minDistance": "9.9mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 11.8mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err21",
+                "layer": "Top Layer",
+                "obj1": {
+                  "suffix": ": e1",
+                  "typeName": "Board Outline"
+                },
+                "obj2": {
+                  "suffix": "(RECOVERED_NET_004): e109",
+                  "typeName": "Fill Region"
+                },
+                "objs": [
+                  "e4691dfe61bf3fc3",
+                  "6e431c602e805182"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Fill Region",
+                "pos": {
+                  "x": 366.78361342847074,
+                  "y": -425.29044440636653
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              },
+              {
+                "errorObjType": "Board Outline to Fill Region",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 1.1800000000000002,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err22",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "minDistance": 0.9967683715556953,
+                    "name": "copperThickness1oz",
+                    "obj1": "e4691dfe61bf3fc3",
+                    "obj1Suffix": ": e1",
+                    "obj1Type": "Board Outline",
+                    "obj2": "5c7b955fcce23802",
+                    "obj2Suffix": "(RECOVERED_NET_004): e110",
+                    "obj2Type": "Fill Region",
+                    "position": {
+                      "x": 377.08533691668435,
+                      "y": -431.7319561777575
+                    }
+                  },
+                  "param": {
+                    "minDistance": "10mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 11.8mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err22",
+                "layer": "Bottom Layer",
+                "obj1": {
+                  "suffix": ": e1",
+                  "typeName": "Board Outline"
+                },
+                "obj2": {
+                  "suffix": "(RECOVERED_NET_004): e110",
+                  "typeName": "Fill Region"
+                },
+                "objs": [
+                  "e4691dfe61bf3fc3",
+                  "5c7b955fcce23802"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Fill Region",
+                "pos": {
+                  "x": 377.08533691668435,
+                  "y": -431.7319561777575
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              }
+            ],
+            "name": "Board Outline to Fill Region",
+            "title": [
+              "Board Outline",
+              "to",
+              "Fill Region",
+              "(2)"
+            ],
+            "visible": true
+          }
+        ],
+        "name": "Clearance Error",
+        "title": [
+          "Clearance Error",
+          "(4)"
+        ],
+        "visible": true
+      },
+      {
+        "count": 1,
+        "list": [
+          {
+            "count": 1,
+            "list": [
+              {
+                "errorObjType": "Via Size",
+                "errorType": "Physical Error",
+                "explanation": {
+                  "errData": {
+                    "globalIndex": "err18",
+                    "isBlind": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "maxRadius": 19.685,
+                    "minRadius": 0.985,
+                    "name": "viaSize",
+                    "obj1": "ie19",
+                    "position": {
+                      "x": 370.500787,
+                      "y": -429.70078700000005
+                    },
+                    "radius": 0.5900000000000001,
+                    "violationType": 2
+                  },
+                  "param": {
+                    "diameter": "11.8mil",
+                    "obj1": "object 1",
+                    "outerOrInner": "inner",
+                    "shouldBe": "19.7mil ~ 393.7mil",
+                    "type": "RadiusError"
+                  },
+                  "str": "The inner diameter of the via hole of {obj1} is {diameter}, which should be {shouldBe}"
+                },
+                "globalIndex": "err18",
+                "obj1": {
+                  "suffix": "(RECOVERED_NET_004): e6",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "ie19"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Via Diameter",
+                "pos": {
+                  "x": 370.500787,
+                  "y": -429.70078700000005
+                },
+                "ruleName": "viaSize",
+                "visible": true
+              }
+            ],
+            "name": "Via Diameter",
+            "title": [
+              "Via Diameter",
+              "(1)"
+            ],
+            "visible": true
+          }
+        ],
+        "name": "Physical Error",
+        "title": [
+          "Physical Error",
+          "(1)"
+        ],
+        "visible": true
+      }
+    ]
+  }
+}

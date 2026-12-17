@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "windowId": "aa341e51-b70c-47f1-a25c-d5fcbbc5d5ed",
+  "target": "52caa9452ee66dee",
+  "documentType": "pcb",
+  "saved": true,
+  "closed": true,
+  "reloaded": "52caa9452ee66dee",
+  "activeRestored": "52caa9452ee66dee",
+  "startedAt": "2026-11-30T23:16:28.2668743Z",
+  "completedAt": "2026-11-30T23:16:32.963831Z",
+  "timeSource": "cli-host-observation",
+  "targetContext": {
+    "projectUuid": "dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb",
+    "projectName": "CoinFT_Top_v6",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb"
+  },
+  "finalContext": {
+    "projectUuid": "dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb",
+    "projectName": "CoinFT_Top_v6",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb"
+  },
+  "readiness": {
+    "ready": true,
+    "scope": "component-inventory-readiness",
+    "active": {
+      "projectUuid": "dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb",
+      "projectName": "CoinFT_Top_v6",
+      "documentUuid": "52caa9452ee66dee",
+      "documentType": "pcb",
+      "tabId": "52caa9452ee66dee@dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb"
+    },
+    "componentCount": 0,
+    "componentSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "samples": 3,
+    "stableSamples": 3,
+    "requestIds": [
+      "req_297",
+      "req_298",
+      "req_299",
+      "req_300",
+      "req_301",
+      "req_302",
+      "req_303"
+    ],
+    "observedAt": "2026-11-30T23:16:32.963831Z"
+  },
+  "steps": [
+    {
+      "stage": "inspect",
+      "action": "document.current",
+      "startedAt": "2026-11-30T23:16:28.2668743Z",
+      "completedAt": "2026-11-30T23:16:28.2704777Z",
+      "requestId": "req_292",
+      "responseCreatedAt": "2026-11-30T23:16:28.2699748Z",
+      "context": {
+        "projectUuid": "dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb",
+        "projectName": "CoinFT_Top_v6",
+        "documentUuid": "52caa9452ee66dee",
+        "documentType": "pcb",
+        "tabId": "52caa9452ee66dee@dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb"
+      },
+      "ok": true
+    },
+    {
+      "stage": "save",
+      "action": "pcb.save",
+      "startedAt": "2026-11-30T23:16:28.2704777Z",
+      "completedAt": "2026-11-30T23:16:28.3085445Z",
+      "requestId": "req_293",
+      "responseCreatedAt": "2026-11-30T23:16:28.3080395Z",
+      "context": {
+        "projectUuid": "dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb",
+        "projectName": "CoinFT_Top_v6",
+        "documentUuid": "52caa9452ee66dee",
+        "documentType": "pcb",
+        "tabId": "52caa9452ee66dee@dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb"
+      },
+      "ok": true
+    },
+    {
+      "stage": "close",
+      "action": "document.close",
+      "startedAt": "2026-11-30T23:16:28.3085445Z",
+      "completedAt": "2026-11-30T23:16:28.4644381Z",
+      "requestId": "req_294",
+      "responseCreatedAt": "2026-11-30T23:16:28.4634173Z",
+      "context": {
+        "projectUuid": "dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb",
+        "projectName": "CoinFT_Top_v6"
+      },
+      "ok": true
+    },
+    {
+      "stage": "close-settle",
+      "action": "document.current",
+      "startedAt": "2026-11-30T23:16:28.4644381Z",
+      "completedAt": "2026-11-30T23:16:28.5014413Z",
+      "requestId": "req_295",
+      "responseCreatedAt": "2026-11-30T23:16:28.5009376Z",
+      "ok": false,
+      "error": "document.current failed: No active document."
+    },
+    {
+      "stage": "reopen",
+      "action": "document.open",
+      "startedAt": "2026-11-30T23:16:28.5014413Z",
+      "completedAt": "2026-11-30T23:16:31.784139Z",
+      "requestId": "req_296",
+      "responseCreatedAt": "2026-11-30T23:16:31.783635Z",
+      "context": {
+        "projectUuid": "dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb",
+        "projectName": "CoinFT_Top_v6",
+        "documentUuid": "52caa9452ee66dee",
+        "documentType": "pcb",
+        "tabId": "52caa9452ee66dee@dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb"
+      },
+      "ok": true
+    },
+    {
+      "stage": "ready",
+      "startedAt": "2026-11-30T23:16:31.784139Z",
+      "completedAt": "2026-11-30T23:16:32.963831Z",
+      "context": {
+        "projectUuid": "dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb",
+        "projectName": "CoinFT_Top_v6",
+        "documentUuid": "52caa9452ee66dee",
+        "documentType": "pcb",
+        "tabId": "52caa9452ee66dee@dbc607fb9845bcc9df35f7bbbc4a20db6e0e1add0e3cf4e034b26371eb379afb"
+      },
+      "ok": true
+    }
+  ]
+}

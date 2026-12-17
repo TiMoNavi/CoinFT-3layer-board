@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1230" viewBox="0 0 1440 1230" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>CoinFT 芯片板与下感应盘 FPC 连接</title>
+  <desc>B 版默认法兰装配与 Middle V3 的九点接口对照。含芯片板投影图、同面针序、FPC 剖面及每路对应的 U1 引脚。</desc>
+  <rect x="0" y="0" width="1440" height="1230" fill="#fff" />
+  <text x="54" y="47" fill="#196e60" font-size="19" font-weight="700" text-anchor="start">CoinFT   /   三层板方案 B</text>
+  <text x="53" y="101" fill="#172c35" font-size="43" font-weight="700" text-anchor="start">芯片板外形与下感应盘 FPC 连接</text>
+  <text x="55" y="140" fill="#4a6068" font-size="19" font-weight="400" text-anchor="start">从上感应盘向基座俯视，北排五点在上，4P 出口在右。所有尺寸单位为 mm。</text>
+  <line x1="54" y1="164" x2="1386" y2="164" stroke="#172c35" stroke-width="1.8" />
+  <line x1="690" y1="190" x2="690" y2="1143" stroke="#c7d2d4" stroke-width="1" />
+  <text x="54" y="206" fill="#172c35" font-size="26" font-weight="700" text-anchor="start">芯片板外形与焊盘投影</text>
+  <text x="54" y="237" fill="#4a6068" font-size="17" font-weight="400" text-anchor="start">B 默认法兰方案  ·  板厚 0.80  ·  主圆 Ø24.40</text>
+  <g transform="translate(340 458) scale(14)">
+    <path d="M 12.2 0 A 12.2 12.2 0 0 1 10.00940352 6.97508718 C 10.88926099 7.33109291 11.79377027 7.55112958 12.72792206 8.48528137 A 3 3 0 0 1 8.48528137 12.72792206 C 7.55112958 11.79377027 7.33109291 10.88926099 6.97508718 10.00940352 A 12.2 12.2 0 0 1 2.1 12.01790331 L 2.1 8.22 A 0.5 0.5 0 0 0 1.6 7.72 L -1.6 7.72 A 0.5 0.5 0 0 0 -2.1 8.22 L -2.1 12.01790331 A 12.2 12.2 0 0 1 -6.97508718 10.00940352 C -7.33109291 10.88926099 -7.55112958 11.79377027 -8.48528137 12.72792206 A 3 3 0 0 1 -12.72792206 8.48528137 C -11.79377027 7.55112958 -10.88926099 7.33109291 -10.00940352 6.97508718 A 12.2 12.2 0 0 1 -12.08208177 1.69212887 A 0.42 0.42 0 0 0 -12.16987267 0.85685425 A 12.2 12.2 0 0 1 -12.16987267 -0.85685425 A 0.42 0.42 0 0 0 -12.08208177 -1.69212887 A 12.2 12.2 0 0 1 -10.00940352 -6.97508718 C -10.88926099 -7.33109291 -11.79377027 -7.55112958 -12.72792206 -8.48528137 A 3 3 0 0 1 -8.48528137 -12.72792206 C -7.55112958 -11.79377027 -7.33109291 -10.88926099 -6.97508718 -10.00940352 A 12.2 12.2 0 0 1 -2.1 -12.01790331 L -2.1 -8.22 A 0.5 0.5 0 0 0 -1.6 -7.72 L 1.6 -7.72 A 0.5 0.5 0 0 0 2.1 -8.22 L 2.1 -12.01790331 A 12.2 12.2 0 0 1 6.97508718 -10.00940352 C 7.33109291 -10.88926099 7.55112958 -11.79377027 8.48528137 -12.72792206 A 3 3 0 0 1 12.72792206 -8.48528137 C 11.79377027 -7.55112958 10.88926099 -7.33109291 10.00940352 -6.97508718 A 12.2 12.2 0 0 1 12.2 0 Z" fill="#e3f1ec" stroke="#196e60" stroke-width="0.1" />
+    <circle cx="10.60660172" cy="10.60660172" r="2.35" fill="#e5c596" />
+    <circle cx="10.60660172" cy="10.60660172" r="1.65" fill="#fff" stroke="#196e60" stroke-width="0.065" />
+    <circle cx="-10.60660172" cy="10.60660172" r="2.35" fill="#e5c596" />
+    <circle cx="-10.60660172" cy="10.60660172" r="1.65" fill="#fff" stroke="#196e60" stroke-width="0.065" />
+    <circle cx="-10.60660172" cy="-10.60660172" r="2.35" fill="#e5c596" />
+    <circle cx="-10.60660172" cy="-10.60660172" r="1.65" fill="#fff" stroke="#196e60" stroke-width="0.065" />
+    <circle cx="10.60660172" cy="-10.60660172" r="2.35" fill="#e5c596" />
+    <circle cx="10.60660172" cy="-10.60660172" r="1.65" fill="#fff" stroke="#196e60" stroke-width="0.065" />
+    <line x1="9.16795879" y1="-9.48795879" x2="9.80795879" y2="-9.48795879" stroke="#734797" stroke-width="0.09" />
+    <line x1="9.48795879" y1="-9.80795879" x2="9.48795879" y2="-9.16795879" stroke="#734797" stroke-width="0.09" />
+    <line x1="-9.80795879" y1="-9.48795879" x2="-9.16795879" y2="-9.48795879" stroke="#734797" stroke-width="0.09" />
+    <line x1="-9.48795879" y1="-9.80795879" x2="-9.48795879" y2="-9.16795879" stroke="#734797" stroke-width="0.09" />
+    <line x1="-9.80795879" y1="9.48795879" x2="-9.16795879" y2="9.48795879" stroke="#734797" stroke-width="0.09" />
+    <line x1="-9.48795879" y1="9.16795879" x2="-9.48795879" y2="9.80795879" stroke="#734797" stroke-width="0.09" />
+    <line x1="9.16795879" y1="9.48795879" x2="9.80795879" y2="9.48795879" stroke="#734797" stroke-width="0.09" />
+    <line x1="9.48795879" y1="9.16795879" x2="9.48795879" y2="9.80795879" stroke="#734797" stroke-width="0.09" />
+    <rect x="-4.5" y="-4.5" width="9" height="9" fill="none" stroke="#6c848a" stroke-dasharray=".25 .18" stroke-width="0.06" />
+    <rect x="-3.5" y="-3.5" width="7" height="7" fill="#42615d" />
+    <rect x="9.24" y="-2.1" width="2" height="4.2" fill="#bdcdd3" stroke="#3c5965" stroke-width="0.085" />
+    <rect x="-1.65" y="-11.48487864" width="3.3" height="4.82487864" fill="#fae2b8" stroke="#b77939" stroke-width="0.06" />
+    <rect x="-1.17" y="-11.18487864" width="0.14" height="4.22487864" fill="#c6944d" />
+    <rect x="-1.28" y="-7.46" width="0.36" height="1.2" fill="#ae651f" />
+    <rect x="-1.28" y="-11.78487864" width="0.36" height="1.1" fill="#ae651f" />
+    <rect x="-0.62" y="-11.18487864" width="0.14" height="4.22487864" fill="#c6944d" />
+    <rect x="-0.73" y="-7.46" width="0.36" height="1.2" fill="#ae651f" />
+    <rect x="-0.73" y="-11.78487864" width="0.36" height="1.1" fill="#ae651f" />
+    <rect x="-0.07" y="-11.18487864" width="0.14" height="4.22487864" fill="#c6944d" />
+    <rect x="-0.18" y="-7.46" width="0.36" height="1.2" fill="#ae651f" />
+    <rect x="-0.18" y="-11.78487864" width="0.36" height="1.1" fill="#ae651f" />
+    <rect x="0.48" y="-11.18487864" width="0.14" height="4.22487864" fill="#c6944d" />
+    <rect x="0.37" y="-7.46" width="0.36" height="1.2" fill="#ae651f" />
+    <rect x="0.37" y="-11.78487864" width="0.36" height="1.1" fill="#ae651f" />
+    <rect x="1.03" y="-11.18487864" width="0.14" height="4.22487864" fill="#c6944d" />
+    <rect x="0.92" y="-7.46" width="0.36" height="1.2" fill="#ae651f" />
+    <rect x="0.92" y="-11.78487864" width="0.36" height="1.1" fill="#ae651f" />
+    <rect x="-1.65" y="6.66" width="3.3" height="4.82487864" fill="#fae2b8" stroke="#b77939" stroke-width="0.06" />
+    <rect x="-1.17" y="6.96" width="0.14" height="4.22487864" fill="#c6944d" />
+    <rect x="-1.28" y="6.26" width="0.36" height="1.2" fill="#ae651f" />
+    <rect x="-1.28" y="10.68487864" width="0.36" height="1.1" fill="#ae651f" />
+    <rect x="-0.62" y="6.96" width="0.14" height="4.22487864" fill="#c6944d" />
+    <rect x="-0.73" y="6.26" width="0.36" height="1.2" fill="#ae651f" />
+    <rect x="-0.73" y="10.68487864" width="0.36" height="1.1" fill="#ae651f" />
+    <rect x="-0.07" y="6.96" width="0.14" height="4.22487864" fill="#c6944d" />
+    <rect x="-0.18" y="6.26" width="0.36" height="1.2" fill="#ae651f" />
+    <rect x="-0.18" y="10.68487864" width="0.36" height="1.1" fill="#ae651f" />
+    <rect x="0.48" y="6.96" width="0.14" height="4.22487864" fill="#c6944d" />
+    <rect x="0.37" y="6.26" width="0.36" height="1.2" fill="#ae651f" />
+    <rect x="0.37" y="10.68487864" width="0.36" height="1.1" fill="#ae651f" />
+    <rect x="1.03" y="6.96" width="0.14" height="4.22487864" fill="#c6944d" />
+    <rect x="0.92" y="6.26" width="0.36" height="1.2" fill="#ae651f" />
+    <rect x="0.92" y="10.68487864" width="0.36" height="1.1" fill="#ae651f" />
+    <rect id="J5-1-LU1" x="-1.28" y="-10.1" width="0.36" height="1.1" fill="#734797">
+      <title>J5.1  LU1</title>
+    </rect>
+    <rect id="J5-2-LU2" x="-0.73" y="-10.1" width="0.36" height="1.1" fill="#734797">
+      <title>J5.2  LU2</title>
+    </rect>
+    <rect id="J5-3-SH0" x="-0.18" y="-10.1" width="0.36" height="1.1" fill="#734797">
+      <title>J5.3  SH0</title>
+    </rect>
+    <rect id="J5-4-RU2" x="0.37" y="-10.1" width="0.36" height="1.1" fill="#734797">
+      <title>J5.4  RU2</title>
+    </rect>
+    <rect id="J5-5-RU1" x="0.92" y="-10.1" width="0.36" height="1.1" fill="#734797">
+      <title>J5.5  RU1</title>
+    </rect>
+    <rect id="J4-1-LD2" x="-1.005" y="9" width="0.36" height="1.1" fill="#734797">
+      <title>J4.1  LD2</title>
+    </rect>
+    <rect id="J4-2-LD1" x="-0.455" y="9" width="0.36" height="1.1" fill="#734797">
+      <title>J4.2  LD1</title>
+    </rect>
+    <rect id="J4-3-RD1" x="0.095" y="9" width="0.36" height="1.1" fill="#734797">
+      <title>J4.3  RD1</title>
+    </rect>
+    <rect id="J4-4-RD2" x="0.645" y="9" width="0.36" height="1.1" fill="#734797">
+      <title>J4.4  RD2</title>
+    </rect>
+  </g>
+  <text x="340" y="456" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">PSoC</text>
+  <text x="340" y="480" fill="#fff" font-size="15" font-weight="400" text-anchor="middle">U1</text>
+  <text x="340" y="279" fill="#4a6068" font-size="15" font-weight="700" text-anchor="middle">北 FPC</text>
+  <text x="340" y="649" fill="#4a6068" font-size="15" font-weight="700" text-anchor="middle">南 FPC</text>
+  <line x1="499" y1="458" x2="558" y2="458" stroke="#4a6068" stroke-width="1.2" />
+  <text x="566" y="454" fill="#172c35" font-size="17" font-weight="700" text-anchor="start">4P 出口</text>
+  <text x="566" y="478" fill="#4a6068" font-size="15" font-weight="400" text-anchor="start">JST XSR</text>
+  <path d="M 171 440 L 152 421 H 130" fill="none" stroke="#4a6068" stroke-width="1" />
+  <text x="124" y="425" fill="#4a6068" font-size="16" font-weight="700" text-anchor="end">GND</text>
+  <path d="M 171 476 L 152 495 H 130" fill="none" stroke="#4a6068" stroke-width="1" />
+  <text x="124" y="500" fill="#4a6068" font-size="16" font-weight="700" text-anchor="end">SH1</text>
+  <text x="58" y="531" fill="#4a6068" font-size="15" font-weight="400" text-anchor="start">侧焊半孔</text>
+  <text x="58" y="554" fill="#4a6068" font-size="15" font-weight="400" text-anchor="start">2 × Ø0.84</text>
+  <rect x="56" y="678" width="15" height="10" fill="#ae651f" />
+  <text x="81" y="690" fill="#4a6068" font-size="16" font-weight="400" text-anchor="start">B 模型焊盘</text>
+  <rect x="204" y="678" width="15" height="10" fill="#734797" />
+  <text x="229" y="690" fill="#4a6068" font-size="16" font-weight="400" text-anchor="start">V3 焊盘</text>
+  <text x="339" y="690" fill="#734797" font-size="21" font-weight="700" text-anchor="start">＋</text>
+  <text x="365" y="690" fill="#4a6068" font-size="16" font-weight="400" text-anchor="start">V3 固定耳中心</text>
+  <text x="54" y="724" fill="#172c35" font-size="17" font-weight="400" text-anchor="start">B 四耳孔 Ø3.30，焊环 Ø4.70；南北槽宽 4.20，槽根 R0.50。</text>
+  <text x="54" y="751" fill="#734797" font-size="16" font-weight="400" text-anchor="start">B 孔位分度圆 Ø30.000；V3 为 Ø26.836。每耳径向错开 1.582。</text>
+  <text x="724" y="206" fill="#172c35" font-size="26" font-weight="700" text-anchor="start">同一俯视方向下的针序</text>
+  <text x="724" y="237" fill="#4a6068" font-size="17" font-weight="400" text-anchor="start">每排从左到右。翻到基座侧施焊，保持北排在上，左右镜像。</text>
+  <text x="724" y="279" fill="#172c35" font-size="20" font-weight="700" text-anchor="start">北排  /  五指侧</text>
+  <text x="725" y="325" fill="#172c35" font-size="17" font-weight="700" text-anchor="start">B · 两端</text>
+  <rect x="850" y="296" width="90" height="40" fill="#f6eadb" />
+  <text x="895" y="323" fill="#a05a19" font-size="18" font-weight="700" text-anchor="middle">LU1</text>
+  <rect x="951" y="296" width="90" height="40" fill="#f6eadb" />
+  <text x="996" y="323" fill="#a05a19" font-size="18" font-weight="700" text-anchor="middle">LU2</text>
+  <rect x="1052" y="296" width="90" height="40" fill="#f6eadb" />
+  <text x="1097" y="323" fill="#a05a19" font-size="18" font-weight="700" text-anchor="middle">RU1</text>
+  <rect x="1153" y="296" width="90" height="40" fill="#f6eadb" />
+  <text x="1198" y="323" fill="#a05a19" font-size="18" font-weight="700" text-anchor="middle">RU2</text>
+  <rect x="1254" y="296" width="90" height="40" fill="#f6eadb" />
+  <text x="1299" y="323" fill="#a05a19" font-size="18" font-weight="700" text-anchor="middle">SH0</text>
+  <text x="725" y="373" fill="#172c35" font-size="17" font-weight="700" text-anchor="start">V3 · J5</text>
+  <rect x="850" y="344" width="90" height="40" fill="#f0eaf4" />
+  <text x="895" y="371" fill="#734797" font-size="18" font-weight="700" text-anchor="middle">LU1</text>
+  <rect x="951" y="344" width="90" height="40" fill="#f0eaf4" />
+  <text x="996" y="371" fill="#734797" font-size="18" font-weight="700" text-anchor="middle">LU2</text>
+  <rect x="1052" y="344" width="90" height="40" fill="#f0eaf4" />
+  <text x="1097" y="371" fill="#734797" font-size="18" font-weight="700" text-anchor="middle">SH0</text>
+  <rect x="1153" y="344" width="90" height="40" fill="#f0eaf4" />
+  <text x="1198" y="371" fill="#734797" font-size="18" font-weight="700" text-anchor="middle">RU2</text>
+  <rect x="1254" y="344" width="90" height="40" fill="#f0eaf4" />
+  <text x="1299" y="371" fill="#734797" font-size="18" font-weight="700" text-anchor="middle">RU1</text>
+  <text x="724" y="427" fill="#172c35" font-size="20" font-weight="700" text-anchor="start">南排  /  四指或五指</text>
+  <text x="725" y="473" fill="#172c35" font-size="17" font-weight="700" text-anchor="start">B · 两端</text>
+  <rect x="850" y="444" width="90" height="40" fill="#f6eadb" />
+  <text x="895" y="471" fill="#a05a19" font-size="18" font-weight="700" text-anchor="middle">LD1</text>
+  <rect x="951" y="444" width="90" height="40" fill="#f6eadb" />
+  <text x="996" y="471" fill="#a05a19" font-size="18" font-weight="700" text-anchor="middle">LD2</text>
+  <rect x="1052" y="444" width="90" height="40" fill="#f6eadb" />
+  <text x="1097" y="471" fill="#a05a19" font-size="18" font-weight="700" text-anchor="middle">RD1</text>
+  <rect x="1153" y="444" width="90" height="40" fill="#f6eadb" />
+  <text x="1198" y="471" fill="#a05a19" font-size="18" font-weight="700" text-anchor="middle">RD2</text>
+  <rect x="1254" y="444" width="90" height="40" fill="#f6eadb" />
+  <text x="1299" y="471" fill="#a05a19" font-size="18" font-weight="700" text-anchor="middle">GND</text>
+  <text x="725" y="521" fill="#172c35" font-size="17" font-weight="700" text-anchor="start">V3 · J4</text>
+  <rect x="900.5" y="492" width="90" height="40" fill="#f0eaf4" />
+  <text x="945.5" y="519" fill="#734797" font-size="18" font-weight="700" text-anchor="middle">LD2</text>
+  <rect x="1001.5" y="492" width="90" height="40" fill="#f0eaf4" />
+  <text x="1046.5" y="519" fill="#734797" font-size="18" font-weight="700" text-anchor="middle">LD1</text>
+  <rect x="1102.5" y="492" width="90" height="40" fill="#f0eaf4" />
+  <text x="1147.5" y="519" fill="#734797" font-size="18" font-weight="700" text-anchor="middle">RD1</text>
+  <rect x="1203.5" y="492" width="90" height="40" fill="#f0eaf4" />
+  <text x="1248.5" y="519" fill="#734797" font-size="18" font-weight="700" text-anchor="middle">RD2</text>
+  <text x="724" y="572" fill="#172c35" font-size="18" font-weight="400" text-anchor="start">两版节距均为 0.55。V3 南排四点以板心线对称，</text>
+  <text x="724" y="601" fill="#172c35" font-size="18" font-weight="400" text-anchor="start">相对五指排错开半个节距（0.275）。南排没有 GND 焊点。</text>
+  <line x1="724" y1="630" x2="1386" y2="630" stroke="#c7d2d4" stroke-width="1" />
+  <text x="724" y="665" fill="#172c35" font-size="19" font-weight="700" text-anchor="start">V3 背面施焊顺序</text>
+  <text x="724" y="701" fill="#734797" font-size="18" font-weight="400" text-anchor="start">北排    RU1   ·   RU2   ·   SH0   ·   LU2   ·   LU1</text>
+  <text x="724" y="733" fill="#734797" font-size="18" font-weight="400" text-anchor="start">南排    RD2   ·   RD1   ·   LD1   ·   LD2</text>
+  <line x1="54" y1="777" x2="1386" y2="777" stroke="#172c35" stroke-width="1.2" />
+  <text x="54" y="817" fill="#172c35" font-size="25" font-weight="700" text-anchor="start">FPC 跨接截面</text>
+  <text x="54" y="847" fill="#4a6068" font-size="16" font-weight="400" text-anchor="start">沿北排或南排向外剖开，软板的同一面在两端露铜搭焊。</text>
+  <rect x="65" y="946" width="177.6" height="64" fill="#c0dbd0" />
+  <rect x="65" y="866" width="536" height="40" fill="#dce8e8" />
+  <text x="73" y="892" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">下感应盘（局部）</text>
+  <text x="75.4" y="986.8" fill="#172c35" font-size="17" font-weight="700" text-anchor="start">芯片板</text>
+  <rect x="125.8" y="1010" width="96" height="3.4" fill="#ad6c25" />
+  <rect x="479.79029103" y="906" width="88" height="3.4" fill="#ad6c25" />
+  <line x1="345" y1="904" x2="433" y2="904" stroke="#734797" stroke-width="4" />
+  <path d="M 157.8 1017 L 160.21243932 1017 L 162.62487864 1017 L 165.03731796 1017 L 167.44975728 1017 L 169.86219659 1017 L 172.27463591 1017 L 174.68707523 1017 L 177.09951455 1017 L 179.51195387 1017 L 181.92439319 1017 L 184.33683251 1017 L 186.74927183 1017 L 189.16171115 1017 L 191.57415047 1017 L 193.98658978 1017 L 196.3990291 1017 L 198.81146842 1017 L 201.22390774 1017 L 203.63634706 1017 L 206.04878638 1017 L 208.4612257 1017 L 210.87366502 1017 L 213.28610434 1017 L 215.69854366 1017 L 218.11098297 1017 L 220.52342229 1017 L 222.93586161 1017 L 225.34830093 1017 L 227.76074025 1017 L 230.17317957 1017 L 232.58561889 1017 L 234.99805821 1017 L 237.41049753 1017 L 239.82293684 1017 L 242.23537616 1017 L 244.64781548 1017 L 247.0602548 1017 L 249.47269412 1017 L 251.88513344 1017 L 254.29757276 1016.99903289 L 256.71001208 1016.96691693 L 259.1224514 1016.88929397 L 261.53489072 1016.76608105 L 263.94733003 1016.5971461 L 266.35976935 1016.38230722 L 268.77220867 1016.12133168 L 271.18464799 1015.81393462 L 273.59708731 1015.45977753 L 276.00952663 1015.0584663 L 278.42196595 1014.60954897 L 280.83440527 1014.11251309 L 283.24684459 1013.56678267 L 285.6592839 1012.97171463 L 288.07172322 1012.32659481 L 290.48416254 1011.63063328 L 292.89660186 1010.88295912 L 295.30904118 1010.08261436 L 297.7214805 1009.22854715 L 300.13391982 1008.3196039 L 302.54635914 1007.35452028 L 304.95879846 1006.33191101 L 307.37123778 1005.25025799 L 309.78367709 1004.10789677 L 312.19611641 1002.90300079 L 314.60855573 1001.63356316 L 317.02099505 1000.29737546 L 319.43343437 998.89200286 L 321.84587369 997.41475487 L 324.25831301 995.86265076 L 326.67075233 994.23237836 L 329.08319165 992.52024467 L 331.49563097 990.72211622 L 333.90807028 988.83334651 L 336.3205096 986.84868673 L 338.73294892 984.76217514 L 341.14538824 982.5669982 L 343.55782756 980.25531432 L 345.97026688 977.81802691 L 348.3827062 975.24448787 L 350.79514552 972.52210334 L 353.20758484 969.63579898 L 355.62002415 966.56727842 L 358.03246347 963.35114598 L 360.44490279 960.28758562 L 362.85734211 957.40572141 L 365.26978143 954.68735165 L 367.68222075 952.11747422 L 370.09466007 949.6835514 L 372.50709939 947.37497954 L 374.91953871 945.18269781 L 377.33197803 943.09889369 L 379.74441734 941.11677766 L 382.15685666 939.23040794 L 384.56929598 937.43455256 L 386.9817353 935.72457926 L 389.39417462 934.09636679 L 391.80661394 932.54623267 L 394.21905326 931.07087385 L 396.63149258 929.66731757 L 399.0439319 928.33288034 L 401.45637121 927.06513353 L 403.86881053 925.86187417 L 406.28124985 924.72110032 L 408.69368917 923.64098979 L 411.10612849 922.61988209 L 413.51856781 921.65626271 L 415.93100713 920.74874963 L 418.34344645 919.89608151 L 420.75588577 919.09710748 L 423.16832509 918.35077819 L 425.5807644 917.65613802 L 427.99320372 917.0123182 L 430.40564304 916.41853082 L 432.81808236 915.8740636 L 435.23052168 915.37827525 L 437.642961 914.93059145 L 440.05540032 914.53050135 L 442.46783964 914.17755452 L 444.88027896 913.8713583 L 447.29271828 913.61157558 L 449.70515759 913.39792289 L 452.11759691 913.2301688 L 454.53003623 913.10813271 L 456.94247555 913.03168382 L 459.35491487 913.00074044 L 461.76735419 913 L 464.17979351 913 L 466.59223283 913 L 469.00467215 913 L 471.41711146 913 L 473.82955078 913 L 476.2419901 913 L 478.65442942 913 L 481.06686874 913 L 483.47930806 913 L 485.89174738 913 L 488.3041867 913 L 490.71662602 913 L 493.12906534 913 L 495.54150465 913 L 497.95394397 913 L 500.36638329 913 L 502.77882261 913 L 505.19126193 913 L 507.60370125 913 L 510.01614057 913 L 512.42857989 913 L 514.84101921 913 L 517.25345852 913 L 519.66589784 913 L 522.07833716 913 L 524.49077648 913 L 526.9032158 913 L 529.31565512 913 L 531.72809444 913 L 534.14053376 913 L 536.55297308 913 L 538.9654124 913 L 541.37785171 913 L 543.79029103 913" fill="none" stroke="#d4974d" stroke-width="8.8" />
+  <text x="55" y="1048" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">B 默认净距 0.50，焊面高差 1.30。双弯各 53.576°，中心线 R1.60。</text>
+  <text x="55" y="1077" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">模型展开 5.24 × 3.30 × 0.11。刚板焊盘宽 0.36，软指宽 0.32。</text>
+  <text x="55" y="1106" fill="#734797" font-size="16" font-weight="400" text-anchor="start">下盘焊盘中心距板心：B 为 11.235，V3 为 9.550，相差 1.685。</text>
+  <text x="724" y="817" fill="#172c35" font-size="25" font-weight="700" text-anchor="start">九个焊点对应的原版 U1 引脚</text>
+  <text x="725" y="855" fill="#4a6068" font-size="16" font-weight="700" text-anchor="start">V3 焊盘</text>
+  <text x="864" y="855" fill="#4a6068" font-size="16" font-weight="700" text-anchor="start">网络</text>
+  <text x="1007" y="855" fill="#4a6068" font-size="16" font-weight="700" text-anchor="start">PSoC 引脚</text>
+  <text x="1165" y="855" fill="#4a6068" font-size="16" font-weight="700" text-anchor="start">B 同网位置¹</text>
+  <text x="725" y="884" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">J5.1</text>
+  <text x="864" y="884" fill="#196e60" font-size="16" font-weight="700" text-anchor="start">LU1</text>
+  <text x="1007" y="884" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">U1.29</text>
+  <text x="1165" y="884" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">北 1</text>
+  <text x="725" y="910" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">J5.2</text>
+  <text x="864" y="910" fill="#196e60" font-size="16" font-weight="700" text-anchor="start">LU2</text>
+  <text x="1007" y="910" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">U1.28</text>
+  <text x="1165" y="910" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">北 2</text>
+  <text x="725" y="936" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">J5.3</text>
+  <text x="864" y="936" fill="#196e60" font-size="16" font-weight="700" text-anchor="start">SH0</text>
+  <text x="1007" y="936" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">U1.19</text>
+  <text x="1165" y="936" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">北 5</text>
+  <text x="725" y="962" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">J5.4</text>
+  <text x="864" y="962" fill="#196e60" font-size="16" font-weight="700" text-anchor="start">RU2</text>
+  <text x="1007" y="962" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">U1.17</text>
+  <text x="1165" y="962" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">北 4</text>
+  <text x="725" y="988" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">J5.5</text>
+  <text x="864" y="988" fill="#196e60" font-size="16" font-weight="700" text-anchor="start">RU1</text>
+  <text x="1007" y="988" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">U1.18</text>
+  <text x="1165" y="988" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">北 3</text>
+  <line x1="724" y1="995" x2="1376" y2="995" stroke="#c7d2d4" stroke-width="1" />
+  <text x="725" y="1014" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">J4.1</text>
+  <text x="864" y="1014" fill="#196e60" font-size="16" font-weight="700" text-anchor="start">LD2</text>
+  <text x="1007" y="1014" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">U1.30</text>
+  <text x="1165" y="1014" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">南 2</text>
+  <text x="725" y="1040" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">J4.2</text>
+  <text x="864" y="1040" fill="#196e60" font-size="16" font-weight="700" text-anchor="start">LD1</text>
+  <text x="1007" y="1040" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">U1.31</text>
+  <text x="1165" y="1040" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">南 1</text>
+  <text x="725" y="1066" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">J4.3</text>
+  <text x="864" y="1066" fill="#196e60" font-size="16" font-weight="700" text-anchor="start">RD1</text>
+  <text x="1007" y="1066" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">U1.13</text>
+  <text x="1165" y="1066" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">南 3</text>
+  <text x="725" y="1092" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">J4.4</text>
+  <text x="864" y="1092" fill="#196e60" font-size="16" font-weight="700" text-anchor="start">RD2</text>
+  <text x="1007" y="1092" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">U1.12</text>
+  <text x="1165" y="1092" fill="#172c35" font-size="16" font-weight="400" text-anchor="start">南 4</text>
+  <text x="724" y="1125" fill="#4a6068" font-size="15" font-weight="400" text-anchor="start">¹ B 同网位置按装配俯视从左数，用于核对跨版本的电气对应。</text>
+  <line x1="54" y1="1150" x2="1386" y2="1150" stroke="#172c35" stroke-width="1.2" />
+  <text x="54" y="1182" fill="#172c35" font-size="18" font-weight="700" text-anchor="start">与 V3 配套时，芯片端按 J5 五路、J4 四路同网接出。SH0 接 U1.19；上盘 GND 飞线另接系统地。</text>
+  <text x="54" y="1210" fill="#4a6068" font-size="16" font-weight="400" text-anchor="start">现有 B 模型的两条五芯软板需重新匹配 V3 的焊盘位置和固定耳。此图给出装配参考与网络对应，软板展开尺寸待重新设计。</text>
+</svg>

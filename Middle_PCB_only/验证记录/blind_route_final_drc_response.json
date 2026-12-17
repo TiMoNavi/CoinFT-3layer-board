@@ -1,0 +1,150 @@
+{
+  "passed": false,
+  "total": 2,
+  "counts": {
+    "Connection Error": 2
+  },
+  "violations": [
+    {
+      "rule": "Connection Error",
+      "objType": "Fill Region",
+      "ruleName": "Common",
+      "net": "sh0",
+      "x": 3937.01,
+      "y": -3530.57,
+      "objs": [
+        "9fecf823e4ecdf11"
+      ],
+      "message": "(sh0): e223 is disconnected from other objects of the same network",
+      "globalIndex": "err0"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "Fill Region",
+      "ruleName": "Common",
+      "net": "sh0",
+      "x": 3937.01,
+      "y": -3937.01,
+      "objs": [
+        "5a95e5955b1e52e9"
+      ],
+      "message": "(sh0): e226 is disconnected from other objects of the same network",
+      "globalIndex": "err1"
+    }
+  ],
+  "nativeResult": {
+    "passed": false,
+    "violations": [
+      {
+        "count": 2,
+        "list": [
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "Fill Region",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err0",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "sh0",
+                    "obj1": "9fecf823e4ecdf11",
+                    "obj1Suffix": "(sh0): e223",
+                    "obj1Type": "Fill Region",
+                    "position": {
+                      "x": 393.70079,
+                      "y": -353.057
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err0",
+                "isFree": false,
+                "net": "sh0",
+                "obj1": {
+                  "suffix": "(sh0): e223",
+                  "typeName": "Fill Region"
+                },
+                "objs": [
+                  "9fecf823e4ecdf11"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|sh0",
+                "pos": {
+                  "x": 393.70079,
+                  "y": -353.057
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "Fill Region",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err1",
+                    "isFree": false,
+                    "layerIds": [
+                      15
+                    ],
+                    "name": "Common",
+                    "net": "sh0",
+                    "obj1": "5a95e5955b1e52e9",
+                    "obj1Suffix": "(sh0): e226",
+                    "obj1Type": "Fill Region",
+                    "position": {
+                      "x": 393.70079,
+                      "y": -393.70079
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err1",
+                "isFree": false,
+                "net": "sh0",
+                "obj1": {
+                  "suffix": "(sh0): e226",
+                  "typeName": "Fill Region"
+                },
+                "objs": [
+                  "5a95e5955b1e52e9"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|sh0",
+                "pos": {
+                  "x": 393.70079,
+                  "y": -393.70079
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "sh0",
+            "title": "sh0 (2)",
+            "visible": true
+          }
+        ],
+        "name": "Connection Error",
+        "title": [
+          "Connection Error",
+          "(2)"
+        ],
+        "visible": true
+      }
+    ]
+  }
+}

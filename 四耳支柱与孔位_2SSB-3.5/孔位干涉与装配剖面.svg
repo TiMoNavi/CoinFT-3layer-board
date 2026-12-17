@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="645" viewBox="0 0 1050 645">
+<title>2SSB-3.5 四耳支柱装配及芯片板孔径核对</title>
+<style>text{font-family:'Microsoft YaHei',sans-serif;fill:#203c43;font-size:17px}.h{font-size:24px;font-weight:bold}.r{fill:#bb2935}.s{font-size:15px}</style>
+<rect width="1050" height="645" fill="#fff"/>
+<text x="36" y="48" class="h">四耳装配定案　Mac Eight 2SSB-3.5 × 4</text>
+<text x="36" y="80">尺寸单位 mm　｜　芯片板孔径对比（从柱脚端看）</text>
+<g transform="translate(160 197)"><circle r="87" fill="#deeadf"/><circle r="78" fill="#bbb087"/><circle r="65.25" fill="#bd303b"/><circle r="58.725" fill="#e9cb8a"/><circle r="36" fill="#fff"/></g>
+<text x="274" y="156" class="h r">旧试排孔 Ø2.70</text><text x="274" y="193">红环内边＝孔壁</text><text x="274" y="222">红环外边＝柱身 Ø3.00</text><text x="274" y="251" class="r">每侧侵入板材 0.15</text>
+<g transform="translate(644 197)"><circle r="87" fill="#deeadf"/><circle r="78.3" fill="#bbb087"/><circle r="71.775" fill="#fff" stroke="#4b696e"/><circle r="65.25" fill="#e9cb8a" stroke="#866939"/><circle r="36" fill="#fff"/></g>
+<text x="747" y="156" class="h">采用孔 Ø3.30</text><text x="747" y="193">白环＝柱身与孔壁间隙</text><text x="747" y="222">居中时每侧 0.15</text><text x="747" y="251">Ø3.60 焊盘单边铜宽 0.15</text>
+<path d="M36 307H1014" stroke="#becbc8"/><text x="36" y="344" class="h">装配剖面　法兰两面各搭一块板</text>
+<!-- 40 drawing units per mm. Middle top y=379; base y=567. -->
+<g stroke="#344b50"><path d="M95 379h36v48H95z M219 379h340v48H219z" fill="#acd2bd"/>
+<path d="M95 447h14v32H95z M241 447h318v32H241z" fill="#a7c7df"/>
+<path d="M95 427h46v140h-26V447H95z M209 427h46v20h-20v120h-26z" fill="#e9cb8a"/>
+<rect x="410" y="479" width="145" height="58" fill="#c4b8cd"/>
+<path d="M65 567H595" stroke-width="3"/><path d="M532 537h40m-7 0v30m-10 0h17" fill="none"/></g>
+<text x="276" y="409">Middle 1.20　螺钉过孔 Ø2.20*</text><text x="273" y="470">芯片板 0.80　柱身过孔 Ø3.30</text>
+<text x="427" y="515">卧式 4P</text><text x="280" y="555">平底座</text>
+<text x="620" y="398">M2×0.4 内牙　法兰 Ø4.00 × 0.50</text><text x="620" y="438">柱身 Ø3.00　总长 3.50（含法兰）</text>
+<text x="620" y="478">板背净高　3.50 − 0.50 − 0.80 = 2.20</text><text x="620" y="518">4P 安装高　1.45</text><text x="620" y="558" font-weight="bold">接口至平底座　余 0.75</text>
+<text x="36" y="617" class="s">* Middle V3 现有成品孔 Ø2.00，拟放大至 Ø2.20。四耳同轴；图为名义尺寸，螺纹示意，未计焊层和公差。</text>
+</svg>

@@ -1,0 +1,1209 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="940" viewBox="0 0 1420 940" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>CoinFT 芯片板 L1 器件与焊接面</title>
+  <desc>离线铜层评审图。所有主图从上感应盘向基座投影，北侧五指在上，右侧为 4P。铜线中心、线宽、孔及焊盘与设计数据同尺度。</desc>
+  <style>.netkey{cursor:pointer}.netkey:focus{outline:1px solid #496658}.copper-net{transition:opacity .1s} .muted{opacity:.09}.selected text{font-weight:800;text-decoration:underline}</style>
+  <rect width="1420" height="940" fill="#fff" />
+  <text x="46" y="52" font-size="19" fill="#29675a" font-weight="650" text-anchor="start">CoinFT  /  芯片板</text>
+  <text x="47" y="101" font-size="37" fill="#182b32" font-weight="700" text-anchor="start">L1   器件与焊接面</text>
+  <text x="48" y="138" font-size="17" fill="#4e6368" font-weight="400" text-anchor="start">器件、四个烧录焊点、4P、两片 FPC 和上盘侧焊端。主图统一从上感应盘向基座投影，右为 +X，下为 +Y。</text>
+  <text x="1370" y="66" font-size="17" fill="#4e6368" font-weight="500" text-anchor="end">四层 PCB  ·  离线评审稿</text>
+  <g data-net="FPC9" tabindex="0" role="button" aria-label="突出 FPC 九线" class="netkey">
+    <rect x="1183" y="97" width="187" height="40" rx="4" fill="#edf5f0" stroke="#849d90" />
+    <text x="1276" y="123" font-size="17" fill="#245648" font-weight="650" text-anchor="middle">突出 FPC 九线</text>
+  </g>
+  <line x1="45" y1="161" x2="1375" y2="161" stroke="#182b32" stroke-width="1.4" />
+  <line x1="821" y1="183" x2="821" y2="819" stroke="#d2dedc" stroke-width="1" />
+  <g id="layer-copper" transform="translate(409 492) scale(24.0)">
+    <path d="M 10.668 0 A 10.668 10.668 0 0 1 8.8238770 5.9954499 L 10.9021736 8.0737464 A 2 2 0 0 1 8.0737464 10.9021736 L 5.9954499 8.8238770 A 10.668 10.668 0 0 1 2.1000000 10.4592650 L 2.1000000 8.2200000 A 0.5 0.5 0 0 0 1.6000000 7.7200000 L -1.6000000 7.7200000 A 0.5 0.5 0 0 0 -2.1000000 8.2200000 L -2.1000000 10.4592650 A 10.668 10.668 0 0 1 -5.9954499 8.8238770 L -8.0737464 10.9021736 A 2 2 0 0 1 -10.9021736 8.0737464 L -8.8238770 5.9954499 A 10.668 10.668 0 0 1 -10.5574437 1.5318637 A 0.42 0.42 0 0 0 -10.6452306 0.6966272 A 10.668 10.668 0 0 1 -10.6452306 -0.6966272 A 0.42 0.42 0 0 0 -10.5574437 -1.5318637 A 10.668 10.668 0 0 1 -8.8238770 -5.9954499 L -10.9021736 -8.0737464 A 2 2 0 0 1 -8.0737464 -10.9021736 L -5.9954499 -8.8238770 A 10.668 10.668 0 0 1 -2.1000000 -10.4592650 L -2.1000000 -8.2200000 A 0.5 0.5 0 0 0 -1.6000000 -7.7200000 L 1.6000000 -7.7200000 A 0.5 0.5 0 0 0 2.1000000 -8.2200000 L 2.1000000 -10.4592650 A 10.668 10.668 0 0 1 5.9954499 -8.8238770 L 8.0737464 -10.9021736 A 2 2 0 0 1 10.9021736 -8.0737464 L 8.8238770 -5.9954499 A 10.668 10.668 0 0 1 10.668 0 Z" fill="#f4f7f1" stroke="#45625a" stroke-width="0.075" />
+    <g data-net="LU1" class="copper-net">
+      <path d="M-1.2 -6.3 L-1.7 -5.8 L-1.7 -5" fill="none" stroke="#0c7770" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>LU1  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="LU2" class="copper-net">
+      <path d="M-0.5 -6.3 L-1.2 -5.6 L-1.2 -5" fill="none" stroke="#40978a" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>LU2  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="sh0" class="copper-net">
+      <path d="M-0.1 -6.3 L-0.1 -6.1 L-0.7 -5.5 L-0.7 -5" fill="none" stroke="#755397" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>sh0  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="RU2" class="copper-net">
+      <path d="M0.5 -6.3 L0.7 -6.1 L0.7 -5" fill="none" stroke="#4a7eb4" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>RU2  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="RU1" class="copper-net">
+      <path d="M1.2 -6.3 L1.2 -5" fill="none" stroke="#205696" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>RU1  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="LD2" class="copper-net">
+      <path d="M-0.8 6.3 L-0.8 5" fill="none" stroke="#c3762e" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>LD2  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="LD1" class="copper-net">
+      <path d="M-0.3 6.3 L-0.3 5" fill="none" stroke="#96511e" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>LD1  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="RD1" class="copper-net">
+      <path d="M0.2 6.3 L0.2 5" fill="none" stroke="#8b4e83" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>RD1  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="RD2" class="copper-net">
+      <path d="M0.8 6.3 L0.8 5" fill="none" stroke="#af6b99" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>RD2  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M4.92 1.28 L5.07 1.28 L5.52 0.83" fill="none" stroke="#b34132" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>+5V  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M-5.5 1.8 L-5 1.8" fill="none" stroke="#b34132" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>+5V  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="VDDA" class="copper-net">
+      <path d="M-5.5 1.3 L-5 1.3" fill="none" stroke="#ac610c" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>VDDA  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-3.5 0.7 L-3.3 0.7 L-3.1 0.5" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-3.5 2.3 L-3.2 2.3" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M-3.5 1.7 L-2.8 1.7 L-2.1 1" fill="none" stroke="#b34132" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>+5V  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="CAP_P4_0" class="copper-net">
+      <path d="M5.5 1.7 L5 1.7" fill="none" stroke="#467643" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>CAP_P4_0  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="CAP_P4_1" class="copper-net">
+      <path d="M5.5 2.4 L5.4 2.3 L5 2.3" fill="none" stroke="#6a7b34" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>CAP_P4_1  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="CAP_P7_0" class="copper-net">
+      <path d="M3.2 5.5 L3.2 3.4 L3 3.2 L2.5 3.2 L2.3 3.4 L2.3 3.5" fill="none" stroke="#5d737a" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>CAP_P7_0  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="CAP_P7_1" class="copper-net">
+      <path d="M2.1 5.5 L1.8 5.2 L1.8 5" fill="none" stroke="#406a70" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>CAP_P7_1  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="VDDA" class="copper-net">
+      <path d="M-5.8 0.3 L-5.8 0.9" fill="none" stroke="#ac610c" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>VDDA  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="VDDA" class="copper-net">
+      <path d="M-5 -3.4 L-5.5 -2.9 L-5.5 0" fill="none" stroke="#ac610c" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>VDDA  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="VCCD" class="copper-net">
+      <path d="M-5.5 2.7 L-5 2.7" fill="none" stroke="#866a0d" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>VCCD  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="swd_clk" class="copper-net">
+      <path d="M-7.3 -0.8 L-6.9 -1.2 L-6 -1.2" fill="none" stroke="#2a6998" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>swd_clk  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="swd_clk" class="copper-net">
+      <path d="M-3.1 -1.2 L3.5 -1.2" fill="none" stroke="#2a6998" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>swd_clk  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="swd_data" class="copper-net">
+      <path d="M-7.3 -3.4 L-7.3 -3.8 L-6.8 -4.3 L-4.1 -4.3 L-2.1 -2.3 L3.5 -2.3" fill="none" stroke="#247e7d" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>swd_data  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="XRES" class="copper-net">
+      <path d="M-7.3 2.8 L-7.3 3 L-6.8 3.5 L-2.8 3.5" fill="none" stroke="#a85536" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>XRES  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="S" class="copper-net">
+      <path d="M-7.3 4.2 L-7.3 3.7" fill="none" stroke="#745394" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>S  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="S" class="copper-net">
+      <path d="M-2.3 -3.2 L-2.3 -3.5" fill="none" stroke="#745394" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>S  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="sh1" class="copper-net">
+      <path d="M-10 1 L-9.7 1" fill="none" stroke="#9d3946" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>sh1  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="sh1" class="copper-net">
+      <path d="M3.2 0.7 L3.5 0.7" fill="none" stroke="#9d3946" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>sh1  L1  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="TX" class="copper-net">
+      <path d="M8.1 0.3 L7.8 0 L7.8 -0.5 L5.1 -3.2 L0.5 -3.2 L0.3 -3.4 L0.3 -3.5" fill="none" stroke="#306397" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>TX  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="RX" class="copper-net">
+      <path d="M8.1 0.9 L5.4 -1.8" fill="none" stroke="#4f478e" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>RX  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="RX" class="copper-net">
+      <path d="M0.32 -2.78 L-0.2 -3.3 L-0.2 -3.5" fill="none" stroke="#4f478e" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+        <title>RX  L1  0.150 mm</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M8.6 -0.2 L9 -0.2" fill="none" stroke="#b34132" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>+5V  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M6.3 -0.2 L5.8 0.3 L5.8 0.5" fill="none" stroke="#b34132" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>+5V  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M-2 1.1 L-1.8 1.3 L3.5 1.3" fill="none" stroke="#b34132" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>+5V  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M-6 -3.4 L-6 -3" fill="none" stroke="#b34132" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>+5V  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M-2.8 -0.1 L-2.5 0.2 L-2.5 0.6 L-2.2 0.9" fill="none" stroke="#b34132" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>+5V  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M6.6 0.5 L7 0.5" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M1.8 -5.3 L1.8 -5" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M6.3 1.4 L6.3 0.8" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M6.3 2.4 L6.3 1.8" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M8.1 -0.9 L7.8 -1.2" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M9.3 -1.7 L8.6 -1" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M9.3 1.6 L6.7 1.6" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M3.5 6.3 L3.7 6.3 L6.3 3.7 L6.3 2.8" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M2.5 6.3 L3.1 6.3" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-6.3 0 L-6.3 -0.2 L-6.1 -0.42" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-6.6 0.9 L-6.6 0.3" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-6.6 1.8 L-6.6 1.3" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-6.6 2.7 L-6.6 2.2" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-10.1 -0.8 L-8.6 0.7 L-6.6 0.7" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M7 1.4 L6.7 1.4" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M7 2.4 L6.7 2.4" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M2.2 -5.7 L1.8 -5.3 L1.8 -5" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L1  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_1" class="copper-net">
+      <path d="M-2.60007 -5.02488 L-2.60007 -3.47497 L-2.90004 -3.47497 L-2.90004 -5.02488 L-2.60007 -5.02488 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.1 · UNASSIGNED_U1_1</title>
+      </path>
+    </g>
+    <g data-net="S" class="copper-net">
+      <path d="M-2.09994 -5.02488 L-2.09994 -3.47497 L-2.39992 -3.47497 L-2.39992 -5.02488 L-2.09994 -5.02488 Z" fill-rule="evenodd" fill="#745394">
+        <title>U1.2 · S</title>
+      </path>
+    </g>
+    <g data-net="LU1" class="copper-net">
+      <path d="M-1.60007 -5.02488 L-1.60007 -3.47497 L-1.90005 -3.47497 L-1.90005 -5.02488 L-1.60007 -5.02488 Z" fill-rule="evenodd" fill="#0c7770">
+        <title>U1.3 · LU1</title>
+      </path>
+    </g>
+    <g data-net="LU2" class="copper-net">
+      <path d="M-1.09995 -5.02488 L-1.09995 -3.47497 L-1.39992 -3.47497 L-1.39992 -5.02488 L-1.09995 -5.02488 Z" fill-rule="evenodd" fill="#40978a">
+        <title>U1.4 · LU2</title>
+      </path>
+    </g>
+    <g data-net="sh0" class="copper-net">
+      <path d="M-0.60008 -5.02488 L-0.60008 -3.47497 L-0.90005 -3.47497 L-0.90005 -5.02488 L-0.60008 -5.02488 Z" fill-rule="evenodd" fill="#755397">
+        <title>U1.5 · sh0</title>
+      </path>
+    </g>
+    <g data-net="RX" class="copper-net">
+      <path d="M-0.09995 -5.02488 L-0.09995 -3.47497 L-0.39992 -3.47497 L-0.39992 -5.02488 L-0.09995 -5.02488 Z" fill-rule="evenodd" fill="#4f478e">
+        <title>U1.6 · RX</title>
+      </path>
+    </g>
+    <g data-net="TX" class="copper-net">
+      <path d="M0.39992 -5.02488 L0.39992 -3.47497 L0.09995 -3.47497 L0.09995 -5.02488 L0.39992 -5.02488 Z" fill-rule="evenodd" fill="#306397">
+        <title>U1.7 · TX</title>
+      </path>
+    </g>
+    <g data-net="RU2" class="copper-net">
+      <path d="M0.90005 -5.02488 L0.90005 -3.47497 L0.60008 -3.47497 L0.60008 -5.02488 L0.90005 -5.02488 Z" fill-rule="evenodd" fill="#4a7eb4">
+        <title>U1.8 · RU2</title>
+      </path>
+    </g>
+    <g data-net="RU1" class="copper-net">
+      <path d="M1.39992 -5.02488 L1.39992 -3.47497 L1.09995 -3.47497 L1.09995 -5.02488 L1.39992 -5.02488 Z" fill-rule="evenodd" fill="#205696">
+        <title>U1.9 · RU1</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M1.90005 -5.02488 L1.90005 -3.47497 L1.60007 -3.47497 L1.60007 -5.02488 L1.90005 -5.02488 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>U1.10 · GND</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_11" class="copper-net">
+      <path d="M2.39992 -5.02488 L2.39992 -3.47497 L2.09994 -3.47497 L2.09994 -5.02488 L2.39992 -5.02488 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.11 · UNASSIGNED_U1_11</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_12" class="copper-net">
+      <path d="M2.90004 -5.02488 L2.90004 -3.47497 L2.60007 -3.47497 L2.60007 -5.02488 L2.90004 -5.02488 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.12 · UNASSIGNED_U1_12</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_13" class="copper-net">
+      <path d="M5.02488 -2.90004 L5.02488 -2.60007 L3.47497 -2.60007 L3.47497 -2.90004 L5.02488 -2.90004 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.13 · UNASSIGNED_U1_13</title>
+      </path>
+    </g>
+    <g data-net="swd_data" class="copper-net">
+      <path d="M5.02488 -2.39992 L5.02488 -2.09994 L3.47497 -2.09994 L3.47497 -2.39992 L5.02488 -2.39992 Z" fill-rule="evenodd" fill="#247e7d">
+        <title>U1.14 · swd_data</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_15" class="copper-net">
+      <path d="M5.02488 -1.90005 L5.02488 -1.60007 L3.47497 -1.60007 L3.47497 -1.90005 L5.02488 -1.90005 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.15 · UNASSIGNED_U1_15</title>
+      </path>
+    </g>
+    <g data-net="swd_clk" class="copper-net">
+      <path d="M5.02488 -1.39992 L5.02488 -1.09995 L3.47497 -1.09995 L3.47497 -1.39992 L5.02488 -1.39992 Z" fill-rule="evenodd" fill="#2a6998">
+        <title>U1.16 · swd_clk</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_17" class="copper-net">
+      <path d="M5.02488 -0.90005 L5.02488 -0.60008 L3.47497 -0.60008 L3.47497 -0.90005 L5.02488 -0.90005 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.17 · UNASSIGNED_U1_17</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_18" class="copper-net">
+      <path d="M5.02488 -0.39992 L5.02488 -0.09995 L3.47497 -0.09995 L3.47497 -0.39992 L5.02488 -0.39992 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.18 · UNASSIGNED_U1_18</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_19" class="copper-net">
+      <path d="M5.02488 0.09995 L5.02488 0.39992 L3.47497 0.39992 L3.47497 0.09995 L5.02488 0.09995 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.19 · UNASSIGNED_U1_19</title>
+      </path>
+    </g>
+    <g data-net="sh1" class="copper-net">
+      <path d="M5.02488 0.60008 L5.02488 0.90005 L3.47497 0.90005 L3.47497 0.60008 L5.02488 0.60008 Z" fill-rule="evenodd" fill="#9d3946">
+        <title>U1.20 · sh1</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M5.02488 1.09995 L5.02488 1.39992 L3.47497 1.39992 L3.47497 1.09995 L5.02488 1.09995 Z" fill-rule="evenodd" fill="#b34132">
+        <title>U1.21 · +5V</title>
+      </path>
+    </g>
+    <g data-net="CAP_P4_0" class="copper-net">
+      <path d="M5.02488 1.60007 L5.02488 1.90005 L3.47497 1.90005 L3.47497 1.60007 L5.02488 1.60007 Z" fill-rule="evenodd" fill="#467643">
+        <title>U1.22 · CAP_P4_0</title>
+      </path>
+    </g>
+    <g data-net="CAP_P4_1" class="copper-net">
+      <path d="M5.02488 2.09994 L5.02488 2.39992 L3.47497 2.39992 L3.47497 2.09994 L5.02488 2.09994 Z" fill-rule="evenodd" fill="#6a7b34">
+        <title>U1.23 · CAP_P4_1</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_24" class="copper-net">
+      <path d="M5.02488 2.60007 L5.02488 2.90004 L3.47497 2.90004 L3.47497 2.60007 L5.02488 2.60007 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.24 · UNASSIGNED_U1_24</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_25" class="copper-net">
+      <path d="M2.90004 3.47497 L2.90004 5.02488 L2.60007 5.02488 L2.60007 3.47497 L2.90004 3.47497 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.25 · UNASSIGNED_U1_25</title>
+      </path>
+    </g>
+    <g data-net="CAP_P7_0" class="copper-net">
+      <path d="M2.39992 3.47497 L2.39992 5.02488 L2.09994 5.02488 L2.09994 3.47497 L2.39992 3.47497 Z" fill-rule="evenodd" fill="#5d737a">
+        <title>U1.26 · CAP_P7_0</title>
+      </path>
+    </g>
+    <g data-net="CAP_P7_1" class="copper-net">
+      <path d="M1.90005 3.47497 L1.90005 5.02488 L1.60007 5.02488 L1.60007 3.47497 L1.90005 3.47497 Z" fill-rule="evenodd" fill="#406a70">
+        <title>U1.27 · CAP_P7_1</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_28" class="copper-net">
+      <path d="M1.39992 3.47497 L1.39992 5.02488 L1.09995 5.02488 L1.09995 3.47497 L1.39992 3.47497 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.28 · UNASSIGNED_U1_28</title>
+      </path>
+    </g>
+    <g data-net="RD2" class="copper-net">
+      <path d="M0.90005 3.47497 L0.90005 5.02488 L0.60008 5.02488 L0.60008 3.47497 L0.90005 3.47497 Z" fill-rule="evenodd" fill="#af6b99">
+        <title>U1.29 · RD2</title>
+      </path>
+    </g>
+    <g data-net="RD1" class="copper-net">
+      <path d="M0.39992 3.47497 L0.39992 5.02488 L0.09995 5.02488 L0.09995 3.47497 L0.39992 3.47497 Z" fill-rule="evenodd" fill="#8b4e83">
+        <title>U1.30 · RD1</title>
+      </path>
+    </g>
+    <g data-net="LD1" class="copper-net">
+      <path d="M-0.09995 3.47497 L-0.09995 5.02488 L-0.39992 5.02488 L-0.39992 3.47497 L-0.09995 3.47497 Z" fill-rule="evenodd" fill="#96511e">
+        <title>U1.31 · LD1</title>
+      </path>
+    </g>
+    <g data-net="LD2" class="copper-net">
+      <path d="M-0.60008 3.47497 L-0.60008 5.02488 L-0.90005 5.02488 L-0.90005 3.47497 L-0.60008 3.47497 Z" fill-rule="evenodd" fill="#c3762e">
+        <title>U1.32 · LD2</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_33" class="copper-net">
+      <path d="M-1.09995 3.47497 L-1.09995 5.02488 L-1.39992 5.02488 L-1.39992 3.47497 L-1.09995 3.47497 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.33 · UNASSIGNED_U1_33</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_34" class="copper-net">
+      <path d="M-1.60007 3.47497 L-1.60007 5.02488 L-1.90005 5.02488 L-1.90005 3.47497 L-1.60007 3.47497 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.34 · UNASSIGNED_U1_34</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_35" class="copper-net">
+      <path d="M-2.09994 3.47497 L-2.09994 5.02488 L-2.39992 5.02488 L-2.39992 3.47497 L-2.09994 3.47497 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.35 · UNASSIGNED_U1_35</title>
+      </path>
+    </g>
+    <g data-net="XRES" class="copper-net">
+      <path d="M-2.60007 3.47497 L-2.60007 5.02488 L-2.90004 5.02488 L-2.90004 3.47497 L-2.60007 3.47497 Z" fill-rule="evenodd" fill="#a85536">
+        <title>U1.36 · XRES</title>
+      </path>
+    </g>
+    <g data-net="VCCD" class="copper-net">
+      <path d="M-3.47497 2.60007 L-3.47497 2.90004 L-5.02488 2.90004 L-5.02488 2.60007 L-3.47497 2.60007 Z" fill-rule="evenodd" fill="#866a0d">
+        <title>U1.37 · VCCD</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-3.47497 2.09994 L-3.47497 2.39992 L-5.02488 2.39992 L-5.02488 2.09994 L-3.47497 2.09994 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>U1.38 · GND</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M-3.47497 1.60007 L-3.47497 1.90005 L-5.02488 1.90005 L-5.02488 1.60007 L-3.47497 1.60007 Z" fill-rule="evenodd" fill="#b34132">
+        <title>U1.39 · +5V</title>
+      </path>
+    </g>
+    <g data-net="VDDA" class="copper-net">
+      <path d="M-3.47497 1.09995 L-3.47497 1.39992 L-5.02488 1.39992 L-5.02488 1.09995 L-3.47497 1.09995 Z" fill-rule="evenodd" fill="#ac610c">
+        <title>U1.40 · VDDA</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-3.47497 0.60008 L-3.47497 0.90005 L-5.02488 0.90005 L-5.02488 0.60008 L-3.47497 0.60008 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>U1.41 · GND</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_42" class="copper-net">
+      <path d="M-3.47497 0.09995 L-3.47497 0.39992 L-5.02488 0.39992 L-5.02488 0.09995 L-3.47497 0.09995 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.42 · UNASSIGNED_U1_42</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_43" class="copper-net">
+      <path d="M-3.47497 -0.39992 L-3.47497 -0.09995 L-5.02488 -0.09995 L-5.02488 -0.39992 L-3.47497 -0.39992 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.43 · UNASSIGNED_U1_43</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_44" class="copper-net">
+      <path d="M-3.47497 -0.90005 L-3.47497 -0.60008 L-5.02488 -0.60008 L-5.02488 -0.90005 L-3.47497 -0.90005 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.44 · UNASSIGNED_U1_44</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_45" class="copper-net">
+      <path d="M-3.47497 -1.39992 L-3.47497 -1.09995 L-5.02488 -1.09995 L-5.02488 -1.39992 L-3.47497 -1.39992 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.45 · UNASSIGNED_U1_45</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_46" class="copper-net">
+      <path d="M-3.47497 -1.90005 L-3.47497 -1.60007 L-5.02488 -1.60007 L-5.02488 -1.90005 L-3.47497 -1.90005 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.46 · UNASSIGNED_U1_46</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_47" class="copper-net">
+      <path d="M-3.47497 -2.39992 L-3.47497 -2.09994 L-5.02488 -2.09994 L-5.02488 -2.39992 L-3.47497 -2.39992 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.47 · UNASSIGNED_U1_47</title>
+      </path>
+    </g>
+    <g data-net="UNASSIGNED_U1_48" class="copper-net">
+      <path d="M-3.47497 -2.90004 L-3.47497 -2.60007 L-5.02488 -2.60007 L-5.02488 -2.90004 L-3.47497 -2.90004 Z" fill-rule="evenodd" fill="#93a3a4">
+        <title>U1.48 · UNASSIGNED_U1_48</title>
+      </path>
+    </g>
+    <g data-net="LU1" class="copper-net">
+      <path d="M-0.92 -7.46 L-0.92 -6.26 L-1.28 -6.26 L-1.28 -7.46 L-0.92 -7.46 Z" fill-rule="evenodd" fill="#0c7770">
+        <title>J5.1 · LU1</title>
+      </path>
+    </g>
+    <g data-net="LU2" class="copper-net">
+      <path d="M-0.37 -7.46 L-0.37 -6.26 L-0.73 -6.26 L-0.73 -7.46 L-0.37 -7.46 Z" fill-rule="evenodd" fill="#40978a">
+        <title>J5.2 · LU2</title>
+      </path>
+    </g>
+    <g data-net="sh0" class="copper-net">
+      <path d="M0.18 -7.46 L0.18 -6.26 L-0.18 -6.26 L-0.18 -7.46 L0.18 -7.46 Z" fill-rule="evenodd" fill="#755397">
+        <title>J5.3 · sh0</title>
+      </path>
+    </g>
+    <g data-net="RU2" class="copper-net">
+      <path d="M0.73 -7.46 L0.73 -6.26 L0.37 -6.26 L0.37 -7.46 L0.73 -7.46 Z" fill-rule="evenodd" fill="#4a7eb4">
+        <title>J5.4 · RU2</title>
+      </path>
+    </g>
+    <g data-net="RU1" class="copper-net">
+      <path d="M1.28 -7.46 L1.28 -6.26 L0.92 -6.26 L0.92 -7.46 L1.28 -7.46 Z" fill-rule="evenodd" fill="#205696">
+        <title>J5.5 · RU1</title>
+      </path>
+    </g>
+    <g data-net="LD2" class="copper-net">
+      <path d="M-0.645 6.26 L-0.645 7.46 L-1.005 7.46 L-1.005 6.26 L-0.645 6.26 Z" fill-rule="evenodd" fill="#c3762e">
+        <title>J4.1 · LD2</title>
+      </path>
+    </g>
+    <g data-net="LD1" class="copper-net">
+      <path d="M-0.095 6.26 L-0.095 7.46 L-0.455 7.46 L-0.455 6.26 L-0.095 6.26 Z" fill-rule="evenodd" fill="#96511e">
+        <title>J4.2 · LD1</title>
+      </path>
+    </g>
+    <g data-net="RD1" class="copper-net">
+      <path d="M0.455 6.26 L0.455 7.46 L0.095 7.46 L0.095 6.26 L0.455 6.26 Z" fill-rule="evenodd" fill="#8b4e83">
+        <title>J4.3 · RD1</title>
+      </path>
+    </g>
+    <g data-net="RD2" class="copper-net">
+      <path d="M1.005 6.26 L1.005 7.46 L0.645 7.46 L0.645 6.26 L1.005 6.26 Z" fill-rule="evenodd" fill="#af6b99">
+        <title>J4.4 · RD2</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M8.65 -1.1 L8.65 -0.7 L8.05 -0.7 L8.05 -1.1 L8.65 -1.1 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>CN1.1 · GND</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M8.65 -0.5 L8.65 -0.1 L8.05 -0.1 L8.05 -0.5 L8.65 -0.5 Z" fill-rule="evenodd" fill="#b34132">
+        <title>CN1.2 · +5V</title>
+      </path>
+    </g>
+    <g data-net="TX" class="copper-net">
+      <path d="M8.65 0.1 L8.65 0.5 L8.05 0.5 L8.05 0.1 L8.65 0.1 Z" fill-rule="evenodd" fill="#306397">
+        <title>CN1.3 · TX</title>
+      </path>
+    </g>
+    <g data-net="RX" class="copper-net">
+      <path d="M8.65 0.7 L8.65 1.1 L8.05 1.1 L8.05 0.7 L8.65 0.7 Z" fill-rule="evenodd" fill="#4f478e">
+        <title>CN1.4 · RX</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M10.25 1.5 L10.25 2.2 L9.2 2.2 L9.2 1.5 L10.25 1.5 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>CN1.5 · GND</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M10.25 -2.2 L10.25 -1.5 L9.2 -1.5 L9.2 -2.2 L10.25 -2.2 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>CN1.6 · GND</title>
+      </path>
+    </g>
+    <g data-net="sh1" class="copper-net">
+      <path d="M-9.95976 1.09916 L-9.96034 1.08322 L-9.96132 1.06729 L-9.96269 1.0514 L-9.96445 1.03554 L-9.9666 1.01974 L-9.96913 1.00398 L-9.97205 0.9883 L-9.97535 0.97269 L-9.97904 0.95717 L-9.98311 0.94175 L-9.98755 0.92642 L-9.99237 0.91122 L-9.99756 0.89613 L-10.00311 0.88118 L-10.00904 0.86637 L-10.01532 0.8517 L-10.02197 0.8372 L-10.02896 0.82286 L-10.03631 0.8087 L-10.044 0.79473 L-10.05204 0.78094 L-10.06041 0.76736 L-10.0691 0.75399 L-10.07813 0.74083 L-10.08748 0.72791 L-10.09713 0.71521 L-10.1071 0.70275 L-10.11737 0.69055 L-10.12794 0.6786 L-10.1388 0.66691 L-10.14994 0.65549 L-10.16136 0.64435 L-10.17305 0.63349 L-10.185 0.62292 L-10.1972 0.61265 L-10.20966 0.60268 L-10.22236 0.59303 L-10.23528 0.58368 L-10.24844 0.57465 L-10.26181 0.56596 L-10.27539 0.55759 L-10.28918 0.54955 L-10.30315 0.54186 L-10.31731 0.53451 L-10.33165 0.52752 L-10.34615 0.52087 L-10.36082 0.51459 L-10.37563 0.50866 L-10.39058 0.50311 L-10.40567 0.49792 L-10.42087 0.4931 L-10.4362 0.48866 L-10.45162 0.48459 L-10.46714 0.4809 L-10.48275 0.4776 L-10.49843 0.47468 L-10.51419 0.47215 L-10.52999 0.47 L-10.54585 0.46824 L-10.56174 0.46687 L-10.57767 0.46589 L-10.59361 0.46531 L-10.60956 0.46511 L-10.62551 0.46531 L-10.64145 0.46589 L-10.65738 0.46687 L-10.6575 0.46688 L-10.65422 0.54197 L-10.64523 0.69663 L-10.63853 0.69611 L-10.63183 0.6957 L-10.62512 0.6954 L-10.61841 0.6952 L-10.61169 0.69512 L-10.60498 0.69513 L-10.59826 0.69526 L-10.59155 0.6955 L-10.58484 0.69584 L-10.57814 0.69629 L-10.57145 0.69684 L-10.56477 0.69751 L-10.55809 0.69827 L-10.55143 0.69915 L-10.54479 0.70013 L-10.53816 0.70122 L-10.53155 0.70242 L-10.52497 0.70372 L-10.5184 0.70512 L-10.51185 0.70663 L-10.50534 0.70825 L-10.49884 0.70997 L-10.49238 0.71179 L-10.48594 0.71371 L-10.47954 0.71574 L-10.47317 0.71787 L-10.46684 0.7201 L-10.46054 0.72244 L-10.45428 0.72487 L-10.44806 0.7274 L-10.44188 0.73003 L-10.43575 0.73276 L-10.42965 0.73559 L-10.42361 0.73852 L-10.41761 0.74154 L-10.41166 0.74466 L-10.40576 0.74787 L-10.39992 0.75117 L-10.39412 0.75457 L-10.38839 0.75806 L-10.38271 0.76165 L-10.37708 0.76532 L-10.37152 0.76908 L-10.36602 0.77293 L-10.36058 0.77687 L-10.3552 0.78089 L-10.34989 0.785 L-10.34464 0.7892 L-10.33947 0.79348 L-10.33436 0.79784 L-10.32932 0.80228 L-10.32435 0.8068 L-10.31946 0.8114 L-10.31464 0.81607 L-10.3099 0.82083 L-10.30523 0.82566 L-10.30064 0.83056 L-10.29613 0.83554 L-10.2917 0.84059 L-10.28735 0.8457 L-10.28308 0.85089 L-10.2789 0.85614 L-10.2748 0.86146 L-10.27079 0.86685 L-10.26686 0.8723 L-10.26302 0.87781 L-10.25927 0.88338 L-10.25561 0.88901 L-10.25204 0.8947 L-10.24856 0.90044 L-10.24518 0.90624 L-10.24188 0.9121 L-10.23868 0.918 L-10.23558 0.92396 L-10.23257 0.92996 L-10.22966 0.93601 L-10.22684 0.94211 L-10.22413 0.94825 L-10.22151 0.95444 L-10.21899 0.96066 L-10.21657 0.96693 L-10.21425 0.97323 L-10.21203 0.97957 L-10.20991 0.98595 L-10.2079 0.99235 L-10.20599 0.99879 L-10.20418 1.00526 L-10.20248 1.01175 L-10.20087 1.01828 L-10.19938 1.02482 L-10.19799 1.0314 L-10.1967 1.03799 L-10.19552 1.0446 L-10.19445 1.05123 L-10.19348 1.05787 L-10.19262 1.06453 L-10.19186 1.07121 L-10.19121 1.07789 L-10.19067 1.08459 L-10.19024 1.09129 L-10.18991 1.098 L-10.18969 1.10471 L-10.18958 1.11142 L-10.18957 1.11814 L-10.18967 1.12486 L-10.18988 1.13157 L-10.1902 1.13828 L-10.19062 1.14498 L-10.19115 1.15167 L-10.19179 1.15836 L-10.19254 1.16504 L-10.19339 1.1717 L-10.19435 1.17834 L-10.19541 1.18498 L-10.19658 1.19159 L-10.19786 1.19818 L-10.19924 1.20476 L-10.20072 1.2113 L-10.20231 1.21783 L-10.20401 1.22433 L-10.20581 1.2308 L-10.20771 1.23724 L-10.20971 1.24365 L-10.21182 1.25003 L-10.21403 1.25637 L-10.21634 1.26268 L-10.21875 1.26895 L-10.22126 1.27518 L-10.22387 1.28136 L-10.22657 1.28751 L-10.22938 1.29361 L-10.23228 1.29967 L-10.23528 1.30568 L-10.23838 1.31164 L-10.24157 1.31755 L-10.24485 1.32341 L-10.24823 1.32921 L-10.2517 1.33496 L-10.25526 1.34066 L-10.25891 1.34629 L-10.26265 1.35187 L-10.26648 1.35739 L-10.2704 1.36284 L-10.27441 1.36823 L-10.2785 1.37356 L-10.28267 1.37882 L-10.28693 1.38401 L-10.29127 1.38914 L-10.29569 1.39419 L-10.3002 1.39918 L-10.30478 1.40409 L-10.30944 1.40892 L-10.31417 1.41368 L-10.31899 1.41837 L-10.32387 1.42298 L-10.32883 1.42751 L-10.33386 1.43195 L-10.33896 1.43632 L-10.34413 1.44061 L-10.34937 1.44481 L-10.35468 1.44893 L-10.36005 1.45296 L-10.36548 1.45691 L-10.37098 1.46077 L-10.37654 1.46454 L-10.38215 1.46822 L-10.38783 1.47181 L-10.39356 1.47531 L-10.39935 1.47872 L-10.40519 1.48203 L-10.41108 1.48525 L-10.41703 1.48838 L-10.42302 1.49141 L-10.42906 1.49435 L-10.43515 1.49718 L-10.44128 1.49992 L-10.44746 1.50257 L-10.45367 1.50511 L-10.45993 1.50755 L-10.46622 1.50989 L-10.47255 1.51214 L-10.47892 1.51428 L-10.48532 1.51631 L-10.49175 1.51825 L-10.49821 1.52008 L-10.5047 1.52181 L-10.51122 1.52343 L-10.51776 1.52495 L-10.52432 1.52637 L-10.53091 1.52768 L-10.53752 1.52889 L-10.54414 1.52998 L-10.55079 1.53098 L-10.55744 1.53186 L-10.53224 1.69648 L-10.52166 1.75909 L-10.51419 1.75807 L-10.49843 1.75554 L-10.48275 1.75262 L-10.46714 1.74932 L-10.45162 1.74563 L-10.4362 1.74156 L-10.42087 1.73712 L-10.40567 1.7323 L-10.39058 1.72711 L-10.37563 1.72156 L-10.36082 1.71563 L-10.34615 1.70935 L-10.33165 1.7027 L-10.31731 1.69571 L-10.30315 1.68836 L-10.28918 1.68067 L-10.27539 1.67263 L-10.26181 1.66426 L-10.24844 1.65557 L-10.23528 1.64654 L-10.22236 1.63719 L-10.20966 1.62754 L-10.1972 1.61757 L-10.185 1.6073 L-10.17305 1.59673 L-10.16136 1.58587 L-10.14994 1.57473 L-10.1388 1.56331 L-10.12794 1.55162 L-10.11737 1.53967 L-10.1071 1.52747 L-10.09713 1.51501 L-10.08748 1.50231 L-10.07813 1.48939 L-10.0691 1.47623 L-10.06041 1.46286 L-10.05204 1.44928 L-10.044 1.43549 L-10.03631 1.42152 L-10.02896 1.40736 L-10.02197 1.39302 L-10.01532 1.37852 L-10.00904 1.36385 L-10.00311 1.34904 L-9.99756 1.33409 L-9.99237 1.319 L-9.98755 1.3038 L-9.98311 1.28847 L-9.97904 1.27305 L-9.97535 1.25753 L-9.97205 1.24192 L-9.96913 1.22624 L-9.9666 1.21048 L-9.96445 1.19468 L-9.96269 1.17882 L-9.96132 1.16293 L-9.96034 1.147 L-9.95976 1.13106 L-9.95956 1.11511 L-9.95976 1.09916 Z" fill-rule="evenodd" fill="#9d3946">
+        <title>TOP_SH1.1 · sh1</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-9.95976 -1.13106 L-9.96034 -1.147 L-9.96132 -1.16293 L-9.96269 -1.17882 L-9.96445 -1.19468 L-9.9666 -1.21048 L-9.96913 -1.22624 L-9.97205 -1.24192 L-9.97535 -1.25753 L-9.97904 -1.27305 L-9.98311 -1.28847 L-9.98755 -1.3038 L-9.99237 -1.319 L-9.99756 -1.33409 L-10.00311 -1.34904 L-10.00904 -1.36385 L-10.01532 -1.37852 L-10.02197 -1.39302 L-10.02896 -1.40736 L-10.03631 -1.42152 L-10.044 -1.43549 L-10.05204 -1.44928 L-10.06041 -1.46286 L-10.0691 -1.47623 L-10.07813 -1.48939 L-10.08748 -1.50231 L-10.09713 -1.51501 L-10.1071 -1.52747 L-10.11737 -1.53967 L-10.12794 -1.55162 L-10.1388 -1.56331 L-10.14994 -1.57473 L-10.16136 -1.58587 L-10.17305 -1.59673 L-10.185 -1.6073 L-10.1972 -1.61757 L-10.20966 -1.62754 L-10.22236 -1.63719 L-10.23528 -1.64654 L-10.24844 -1.65557 L-10.26181 -1.66426 L-10.27539 -1.67263 L-10.28918 -1.68067 L-10.30315 -1.68836 L-10.31731 -1.69571 L-10.33165 -1.7027 L-10.34615 -1.70935 L-10.36082 -1.71563 L-10.37563 -1.72156 L-10.39058 -1.72711 L-10.40567 -1.7323 L-10.42087 -1.73712 L-10.4362 -1.74156 L-10.45162 -1.74563 L-10.46714 -1.74932 L-10.48275 -1.75262 L-10.49843 -1.75554 L-10.51419 -1.75807 L-10.52166 -1.75909 L-10.53224 -1.69648 L-10.55744 -1.53186 L-10.55079 -1.53098 L-10.54414 -1.52998 L-10.53752 -1.52889 L-10.53091 -1.52768 L-10.52432 -1.52637 L-10.51776 -1.52495 L-10.51122 -1.52343 L-10.5047 -1.52181 L-10.49821 -1.52008 L-10.49175 -1.51825 L-10.48532 -1.51631 L-10.47892 -1.51428 L-10.47255 -1.51214 L-10.46622 -1.50989 L-10.45993 -1.50755 L-10.45367 -1.50511 L-10.44746 -1.50257 L-10.44128 -1.49992 L-10.43515 -1.49718 L-10.42906 -1.49435 L-10.42302 -1.49141 L-10.41703 -1.48838 L-10.41108 -1.48525 L-10.40519 -1.48203 L-10.39935 -1.47872 L-10.39356 -1.47531 L-10.38783 -1.47181 L-10.38215 -1.46822 L-10.37654 -1.46454 L-10.37098 -1.46077 L-10.36548 -1.45691 L-10.36005 -1.45296 L-10.35468 -1.44893 L-10.34937 -1.44481 L-10.34413 -1.44061 L-10.33896 -1.43632 L-10.33386 -1.43195 L-10.32883 -1.42751 L-10.32387 -1.42298 L-10.31899 -1.41837 L-10.31417 -1.41368 L-10.30944 -1.40892 L-10.30478 -1.40409 L-10.3002 -1.39918 L-10.29569 -1.39419 L-10.29127 -1.38914 L-10.28693 -1.38401 L-10.28267 -1.37882 L-10.2785 -1.37356 L-10.27441 -1.36823 L-10.2704 -1.36284 L-10.26648 -1.35739 L-10.26265 -1.35187 L-10.25891 -1.34629 L-10.25526 -1.34066 L-10.2517 -1.33496 L-10.24823 -1.32921 L-10.24485 -1.32341 L-10.24157 -1.31755 L-10.23838 -1.31164 L-10.23528 -1.30568 L-10.23228 -1.29967 L-10.22938 -1.29361 L-10.22657 -1.28751 L-10.22387 -1.28136 L-10.22126 -1.27518 L-10.21875 -1.26895 L-10.21634 -1.26268 L-10.21403 -1.25637 L-10.21182 -1.25003 L-10.20971 -1.24365 L-10.20771 -1.23724 L-10.20581 -1.2308 L-10.20401 -1.22433 L-10.20231 -1.21783 L-10.20072 -1.2113 L-10.19924 -1.20476 L-10.19786 -1.19818 L-10.19658 -1.19159 L-10.19541 -1.18498 L-10.19435 -1.17834 L-10.19339 -1.1717 L-10.19254 -1.16504 L-10.19179 -1.15836 L-10.19115 -1.15167 L-10.19062 -1.14498 L-10.1902 -1.13828 L-10.18988 -1.13157 L-10.18967 -1.12486 L-10.18957 -1.11814 L-10.18958 -1.11142 L-10.18969 -1.10471 L-10.18991 -1.098 L-10.19024 -1.09129 L-10.19067 -1.08459 L-10.19121 -1.07789 L-10.19186 -1.07121 L-10.19262 -1.06453 L-10.19348 -1.05787 L-10.19445 -1.05123 L-10.19552 -1.0446 L-10.1967 -1.03799 L-10.19799 -1.0314 L-10.19938 -1.02482 L-10.20087 -1.01828 L-10.20248 -1.01175 L-10.20418 -1.00526 L-10.20599 -0.99879 L-10.2079 -0.99235 L-10.20991 -0.98595 L-10.21203 -0.97957 L-10.21425 -0.97323 L-10.21657 -0.96693 L-10.21899 -0.96066 L-10.22151 -0.95444 L-10.22413 -0.94825 L-10.22684 -0.94211 L-10.22966 -0.93601 L-10.23257 -0.92996 L-10.23558 -0.92396 L-10.23868 -0.918 L-10.24188 -0.9121 L-10.24518 -0.90624 L-10.24856 -0.90044 L-10.25204 -0.8947 L-10.25561 -0.88901 L-10.25927 -0.88338 L-10.26302 -0.87781 L-10.26686 -0.8723 L-10.27079 -0.86685 L-10.2748 -0.86146 L-10.2789 -0.85614 L-10.28308 -0.85089 L-10.28735 -0.8457 L-10.2917 -0.84059 L-10.29613 -0.83554 L-10.30064 -0.83056 L-10.30523 -0.82566 L-10.3099 -0.82083 L-10.31464 -0.81607 L-10.31946 -0.8114 L-10.32435 -0.8068 L-10.32932 -0.80228 L-10.33436 -0.79784 L-10.33947 -0.79348 L-10.34464 -0.7892 L-10.34989 -0.785 L-10.3552 -0.78089 L-10.36058 -0.77687 L-10.36602 -0.77293 L-10.37152 -0.76908 L-10.37708 -0.76532 L-10.38271 -0.76165 L-10.38839 -0.75806 L-10.39412 -0.75457 L-10.39992 -0.75117 L-10.40576 -0.74787 L-10.41166 -0.74466 L-10.41761 -0.74154 L-10.42361 -0.73852 L-10.42965 -0.73559 L-10.43575 -0.73276 L-10.44188 -0.73003 L-10.44806 -0.7274 L-10.45428 -0.72487 L-10.46054 -0.72244 L-10.46684 -0.7201 L-10.47317 -0.71787 L-10.47954 -0.71574 L-10.48594 -0.71371 L-10.49238 -0.71179 L-10.49884 -0.70997 L-10.50534 -0.70825 L-10.51185 -0.70663 L-10.5184 -0.70512 L-10.52497 -0.70372 L-10.53155 -0.70242 L-10.53816 -0.70122 L-10.54479 -0.70013 L-10.55143 -0.69915 L-10.55809 -0.69827 L-10.56477 -0.69751 L-10.57145 -0.69684 L-10.57814 -0.69629 L-10.58484 -0.69584 L-10.59155 -0.6955 L-10.59826 -0.69526 L-10.60498 -0.69513 L-10.61169 -0.69512 L-10.61841 -0.6952 L-10.62512 -0.6954 L-10.63183 -0.6957 L-10.63853 -0.69611 L-10.64523 -0.69663 L-10.65422 -0.54197 L-10.6575 -0.46688 L-10.65738 -0.46687 L-10.64145 -0.46589 L-10.62551 -0.46531 L-10.60956 -0.46511 L-10.59361 -0.46531 L-10.57767 -0.46589 L-10.56174 -0.46687 L-10.54585 -0.46824 L-10.52999 -0.47 L-10.51419 -0.47215 L-10.49843 -0.47468 L-10.48275 -0.4776 L-10.46714 -0.4809 L-10.45162 -0.48459 L-10.4362 -0.48866 L-10.42087 -0.4931 L-10.40567 -0.49792 L-10.39058 -0.50311 L-10.37563 -0.50866 L-10.36082 -0.51459 L-10.34615 -0.52087 L-10.33165 -0.52752 L-10.31731 -0.53451 L-10.30315 -0.54186 L-10.28918 -0.54955 L-10.27539 -0.55759 L-10.26181 -0.56596 L-10.24844 -0.57465 L-10.23528 -0.58368 L-10.22236 -0.59303 L-10.20966 -0.60268 L-10.1972 -0.61265 L-10.185 -0.62292 L-10.17305 -0.63349 L-10.16136 -0.64435 L-10.14994 -0.65549 L-10.1388 -0.66691 L-10.12794 -0.6786 L-10.11737 -0.69055 L-10.1071 -0.70275 L-10.09713 -0.71521 L-10.08748 -0.72791 L-10.07813 -0.74083 L-10.0691 -0.75399 L-10.06041 -0.76736 L-10.05204 -0.78094 L-10.044 -0.79473 L-10.03631 -0.8087 L-10.02896 -0.82286 L-10.02197 -0.8372 L-10.01532 -0.8517 L-10.00904 -0.86637 L-10.00311 -0.88118 L-9.99756 -0.89613 L-9.99237 -0.91122 L-9.98755 -0.92642 L-9.98311 -0.94175 L-9.97904 -0.95717 L-9.97535 -0.97269 L-9.97205 -0.9883 L-9.96913 -1.00398 L-9.9666 -1.01974 L-9.96445 -1.03554 L-9.96269 -1.0514 L-9.96132 -1.06729 L-9.96034 -1.08322 L-9.95976 -1.09916 L-9.95956 -1.11511 L-9.95976 -1.13106 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>TOP_GND.1 · GND</title>
+      </path>
+    </g>
+    <g data-net="swd_data" class="copper-net">
+      <path d="M-7.265 -3.445 L-7.265 -2.175 L-8.535 -2.175 L-8.535 -3.445 L-7.265 -3.445 Z" fill-rule="evenodd" fill="#247e7d">
+        <title>TP_D.1 · swd_data</title>
+      </path>
+      <text x="-7.9" y="-2.66" font-size="0.45" fill="white" font-weight="750" text-anchor="middle" pointer-events="none">D</text>
+    </g>
+    <g data-net="swd_clk" class="copper-net">
+      <path d="M-7.265 -0.905 L-7.265 0.365 L-8.535 0.365 L-8.535 -0.905 L-7.265 -0.905 Z" fill-rule="evenodd" fill="#2a6998">
+        <title>TP_C.1 · swd_clk</title>
+      </path>
+      <text x="-7.9" y="-0.12" font-size="0.45" fill="white" font-weight="750" text-anchor="middle" pointer-events="none">C</text>
+    </g>
+    <g data-net="XRES" class="copper-net">
+      <path d="M-7.265 1.635 L-7.265 2.905 L-8.535 2.905 L-8.535 1.635 L-7.265 1.635 Z" fill-rule="evenodd" fill="#a85536">
+        <title>TP_R.1 · XRES</title>
+      </path>
+      <text x="-7.9" y="2.42" font-size="0.45" fill="white" font-weight="750" text-anchor="middle" pointer-events="none">R</text>
+    </g>
+    <g data-net="S" class="copper-net">
+      <path d="M-7.265 4.175 L-7.265 5.445 L-8.535 5.445 L-8.535 4.175 L-7.265 4.175 Z" fill-rule="evenodd" fill="#745394">
+        <title>TP_S.1 · S</title>
+      </path>
+      <text x="-7.9" y="4.96" font-size="0.45" fill="white" font-weight="750" text-anchor="middle" pointer-events="none">S</text>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M-5.39003 1.72003 L-5.39003 2.23997 L-5.90997 2.23997 L-5.90997 1.72003 L-5.39003 1.72003 Z" fill-rule="evenodd" fill="#b34132">
+        <title>C1.1 · +5V</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-6.19013 1.72003 L-6.19013 2.23997 L-6.71007 2.23997 L-6.71007 1.72003 L-6.19013 1.72003 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>C1.2 · GND</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M5.91768 0.43378 L5.91768 0.90622 L5.40232 0.90622 L5.40232 0.43378 L5.91768 0.43378 Z" fill-rule="evenodd" fill="#b34132">
+        <title>C2.1 · +5V</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M6.6746 0.43378 L6.6746 0.90622 L6.15924 0.90622 L6.15924 0.43378 L6.6746 0.43378 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>C2.2 · GND</title>
+      </path>
+    </g>
+    <g data-net="VDDA" class="copper-net">
+      <path d="M-5.39003 0.81003 L-5.39003 1.32997 L-5.90997 1.32997 L-5.90997 0.81003 L-5.39003 0.81003 Z" fill-rule="evenodd" fill="#ac610c">
+        <title>C3.1 · VDDA</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-6.19013 0.81003 L-6.19013 1.32997 L-6.71007 1.32997 L-6.71007 0.81003 L-6.19013 0.81003 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>C3.2 · GND</title>
+      </path>
+    </g>
+    <g data-net="VDDA" class="copper-net">
+      <path d="M-5.39232 -0.08622 L-5.39232 0.38622 L-5.90768 0.38622 L-5.90768 -0.08622 L-5.39232 -0.08622 Z" fill-rule="evenodd" fill="#ac610c">
+        <title>C4.1 · VDDA</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-6.14924 -0.08622 L-6.14924 0.38622 L-6.6646 0.38622 L-6.6646 -0.08622 L-6.14924 -0.08622 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>C4.2 · GND</title>
+      </path>
+    </g>
+    <g data-net="VCCD" class="copper-net">
+      <path d="M-5.39003 2.66003 L-5.39003 3.17997 L-5.90997 3.17997 L-5.90997 2.66003 L-5.39003 2.66003 Z" fill-rule="evenodd" fill="#866a0d">
+        <title>C5.1 · VCCD</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-6.19013 2.66003 L-6.19013 3.17997 L-6.71007 3.17997 L-6.71007 2.66003 L-6.19013 2.66003 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>C5.2 · GND</title>
+      </path>
+    </g>
+    <g data-net="CAP_P4_0" class="copper-net">
+      <path d="M5.91997 1.38003 L5.91997 1.89997 L5.40003 1.89997 L5.40003 1.38003 L5.91997 1.38003 Z" fill-rule="evenodd" fill="#467643">
+        <title>C6.1 · CAP_P4_0</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M6.72007 1.38003 L6.72007 1.89997 L6.20013 1.89997 L6.20013 1.38003 L6.72007 1.38003 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>C6.2 · GND</title>
+      </path>
+    </g>
+    <g data-net="CAP_P4_1" class="copper-net">
+      <path d="M5.91997 2.37003 L5.91997 2.88997 L5.40003 2.88997 L5.40003 2.37003 L5.91997 2.37003 Z" fill-rule="evenodd" fill="#6a7b34">
+        <title>C7.1 · CAP_P4_1</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M6.72007 2.37003 L6.72007 2.88997 L6.20013 2.88997 L6.20013 2.37003 L6.72007 2.37003 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>C7.2 · GND</title>
+      </path>
+    </g>
+    <g data-net="CAP_P7_0" class="copper-net">
+      <path d="M3.57997 5.44003 L3.57997 5.95997 L3.06003 5.95997 L3.06003 5.44003 L3.57997 5.44003 Z" fill-rule="evenodd" fill="#5d737a">
+        <title>C8.1 · CAP_P7_0</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M3.57997 6.24013 L3.57997 6.76007 L3.06003 6.76007 L3.06003 6.24013 L3.57997 6.24013 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>C8.2 · GND</title>
+      </path>
+    </g>
+    <g data-net="CAP_P7_1" class="copper-net">
+      <path d="M2.58997 5.39003 L2.58997 5.90997 L2.07003 5.90997 L2.07003 5.39003 L2.58997 5.39003 Z" fill-rule="evenodd" fill="#406a70">
+        <title>C9.1 · CAP_P7_1</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M2.58997 6.19013 L2.58997 6.71007 L2.07003 6.71007 L2.07003 6.19013 L2.58997 6.19013 Z" fill-rule="evenodd" fill="#4c6864">
+        <title>C9.2 · GND</title>
+      </path>
+    </g>
+    <g data-net="VDDA" class="copper-net">
+      <path d="M-4.14502 -4.00001 L-4.14502 -3.29999 L-5.09498 -3.29999 L-5.09498 -4.00001 L-4.14502 -4.00001 Z" fill-rule="evenodd" fill="#ac610c">
+        <title>FB1.1 · VDDA</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M-5.795 -4.00001 L-5.795 -3.29999 L-6.74496 -3.29999 L-6.74496 -4.00001 L-5.795 -4.00001 Z" fill-rule="evenodd" fill="#b34132">
+        <title>FB1.2 · +5V</title>
+      </path>
+    </g>
+    <g data-net="sh0" class="copper-net">
+      <circle cx="-0.7" cy="-5.4" r="0.225" fill="#755397">
+        <title>sh0 · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-0.7" cy="-5.4" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="-3.1" cy="0.5" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-3.1" cy="0.5" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="-3.2" cy="2.3" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-3.2" cy="2.3" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="-2.1" cy="1" r="0.225" fill="#b34132">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-2.1" cy="1" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="swd_clk" class="copper-net">
+      <circle cx="-6" cy="-1.2" r="0.225" fill="#2a6998">
+        <title>swd_clk · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-6" cy="-1.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="swd_clk" class="copper-net">
+      <circle cx="-3.1" cy="-1.2" r="0.225" fill="#2a6998">
+        <title>swd_clk · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-3.1" cy="-1.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="S" class="copper-net">
+      <circle cx="-7.3" cy="3.7" r="0.225" fill="#745394">
+        <title>S · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-7.3" cy="3.7" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="S" class="copper-net">
+      <circle cx="-2.3" cy="-3.2" r="0.225" fill="#745394">
+        <title>S · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-2.3" cy="-3.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="sh1" class="copper-net">
+      <circle cx="-9.7" cy="1" r="0.225" fill="#9d3946">
+        <title>sh1 · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-9.7" cy="1" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="sh1" class="copper-net">
+      <circle cx="3.2" cy="0.7" r="0.225" fill="#9d3946">
+        <title>sh1 · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="3.2" cy="0.7" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="RX" class="copper-net">
+      <circle cx="5.4" cy="-1.8" r="0.225" fill="#4f478e">
+        <title>RX · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="5.4" cy="-1.8" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="RX" class="copper-net">
+      <circle cx="0.32" cy="-2.78" r="0.225" fill="#4f478e">
+        <title>RX · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="0.32" cy="-2.78" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="9" cy="-0.2" r="0.225" fill="#b34132">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="9" cy="-0.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="6.3" cy="-0.2" r="0.225" fill="#b34132">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="6.3" cy="-0.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="-6" cy="-3" r="0.225" fill="#b34132">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-6" cy="-3" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="-2.8" cy="-0.1" r="0.225" fill="#b34132">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-2.8" cy="-0.1" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7" cy="0.5" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7" cy="0.5" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="1.8" cy="-5.3" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="1.8" cy="-5.3" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7.8" cy="-1.2" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7.8" cy="-1.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="-6.1" cy="-0.42" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-6.1" cy="-0.42" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7" cy="1.4" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7" cy="1.4" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7" cy="2.4" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7" cy="2.4" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="2.2" cy="-5.7" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="2.2" cy="-5.7" r="0.1" fill="#f5f9f5" />
+    </g>
+    <circle cx="9.48796" cy="9.48796" r="1.8" fill="#b99e65" />
+    <circle cx="9.48796" cy="9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <circle cx="-9.48796" cy="9.48796" r="1.8" fill="#b99e65" />
+    <circle cx="-9.48796" cy="9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <circle cx="-9.48796" cy="-9.48796" r="1.8" fill="#b99e65" />
+    <circle cx="-9.48796" cy="-9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <circle cx="9.48796" cy="-9.48796" r="1.8" fill="#b99e65" />
+    <circle cx="9.48796" cy="-9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <rect x="-3.5" y="-3.5" width="7" height="7" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>U1 · 器件本体投影</title>
+    </rect>
+    <rect x="8.05" y="-2.1" width="2" height="4.2" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>CN1 · 器件本体投影</title>
+    </rect>
+    <rect x="-6.55005" y="1.73" width="1" height="0.5" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>C1 · 器件本体投影</title>
+    </rect>
+    <rect x="5.53846" y="0.42" width="1" height="0.5" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>C2 · 器件本体投影</title>
+    </rect>
+    <rect x="-6.55005" y="0.82" width="1" height="0.5" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>C3 · 器件本体投影</title>
+    </rect>
+    <rect x="-6.52846" y="-0.1" width="1" height="0.5" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>C4 · 器件本体投影</title>
+    </rect>
+    <rect x="-6.55005" y="2.67" width="1" height="0.5" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>C5 · 器件本体投影</title>
+    </rect>
+    <rect x="5.56005" y="1.39" width="1" height="0.5" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>C6 · 器件本体投影</title>
+    </rect>
+    <rect x="5.56005" y="2.38" width="1" height="0.5" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>C7 · 器件本体投影</title>
+    </rect>
+    <rect x="3.07" y="5.60005" width="0.5" height="1" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>C8 · 器件本体投影</title>
+    </rect>
+    <rect x="2.08" y="5.55005" width="0.5" height="1" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>C9 · 器件本体投影</title>
+    </rect>
+    <rect x="-6.24499" y="-4.05" width="1.6" height="0.8" fill="none" stroke="#263e44" stroke-width="0.052" stroke-dasharray=".20 .09">
+      <title>FB1 · 器件本体投影</title>
+    </rect>
+    <circle cx="-2.7" cy="-2.7" r="0.19" fill="#152d2e" stroke="white" stroke-width="0.04" />
+    <text x="0" y="0.12" font-size="0.7" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">U1</text>
+    <text x="0" y="0.81" font-size="0.4" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">PSoC 4100S Max</text>
+    <text x="9.06" y="0.12" font-size="0.49" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">4P</text>
+    <text x="-1.54" y="-6.82" font-size="0.4" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">1</text>
+    <text x="-1.27" y="7.01" font-size="0.4" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">1</text>
+    <text x="7.86" y="-0.95" font-size="0.4" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">1</text>
+    <text x="-2.75006" y="-5.20241" font-size="0.38" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">1</text>
+    <text x="2.75006" y="-5.20241" font-size="0.38" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">12</text>
+    <text x="2.75006" y="5.42241" font-size="0.38" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">25</text>
+    <text x="-2.75006" y="5.42241" font-size="0.38" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">36</text>
+    <text x="-9.6" y="-1.1" font-size="0.34" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">GND</text>
+    <text x="-9.6" y="1.3" font-size="0.34" fill="#263e44" font-weight="600" text-anchor="middle" stroke="#f6f9f6" stroke-width="0.095" paint-order="stroke">SH1</text>
+    <path d="M 10.668 0 A 10.668 10.668 0 0 1 8.8238770 5.9954499 L 10.9021736 8.0737464 A 2 2 0 0 1 8.0737464 10.9021736 L 5.9954499 8.8238770 A 10.668 10.668 0 0 1 2.1000000 10.4592650 L 2.1000000 8.2200000 A 0.5 0.5 0 0 0 1.6000000 7.7200000 L -1.6000000 7.7200000 A 0.5 0.5 0 0 0 -2.1000000 8.2200000 L -2.1000000 10.4592650 A 10.668 10.668 0 0 1 -5.9954499 8.8238770 L -8.0737464 10.9021736 A 2 2 0 0 1 -10.9021736 8.0737464 L -8.8238770 5.9954499 A 10.668 10.668 0 0 1 -10.5574437 1.5318637 A 0.42 0.42 0 0 0 -10.6452306 0.6966272 A 10.668 10.668 0 0 1 -10.6452306 -0.6966272 A 0.42 0.42 0 0 0 -10.5574437 -1.5318637 A 10.668 10.668 0 0 1 -8.8238770 -5.9954499 L -10.9021736 -8.0737464 A 2 2 0 0 1 -8.0737464 -10.9021736 L -5.9954499 -8.8238770 A 10.668 10.668 0 0 1 -2.1000000 -10.4592650 L -2.1000000 -8.2200000 A 0.5 0.5 0 0 0 -1.6000000 -7.7200000 L 1.6000000 -7.7200000 A 0.5 0.5 0 0 0 2.1000000 -8.2200000 L 2.1000000 -10.4592650 A 10.668 10.668 0 0 1 5.9954499 -8.8238770 L 8.0737464 -10.9021736 A 2 2 0 0 1 10.9021736 -8.0737464 L 8.8238770 -5.9954499 A 10.668 10.668 0 0 1 10.668 0 Z" fill="none" stroke="#34534d" stroke-width="0.062" />
+  </g>
+  <polyline points="73,404.4 118,404.4 278.320192,404.4" fill="none" stroke="#7c8e8a" stroke-width="0.8" stroke-opacity="0.88" />
+  <text x="48" y="409.4" font-size="14" fill="#182b32" font-weight="650" text-anchor="middle">FB1</text>
+  <polyline points="73,495.6 118,495.6 264.31696,495.6" fill="none" stroke="#7c8e8a" stroke-width="0.8" stroke-opacity="0.88" />
+  <text x="48" y="500.6" font-size="14" fill="#182b32" font-weight="650" text-anchor="middle">C4</text>
+  <polyline points="73,518.6 118,518.6 263.79879999999997,517.68" fill="none" stroke="#7c8e8a" stroke-width="0.8" stroke-opacity="0.88" />
+  <text x="48" y="523.6" font-size="14" fill="#182b32" font-weight="650" text-anchor="middle">C3</text>
+  <polyline points="73,541.6 118,541.6 263.79879999999997,539.52" fill="none" stroke="#7c8e8a" stroke-width="0.8" stroke-opacity="0.88" />
+  <text x="48" y="546.6" font-size="14" fill="#182b32" font-weight="650" text-anchor="middle">C1</text>
+  <polyline points="73,564.6 118,564.6 263.79879999999997,562.08" fill="none" stroke="#7c8e8a" stroke-width="0.8" stroke-opacity="0.88" />
+  <text x="48" y="569.6" font-size="14" fill="#182b32" font-weight="650" text-anchor="middle">C5</text>
+  <polyline points="756,508.08 711,508.08 553.92304,508.08" fill="none" stroke="#7c8e8a" stroke-width="0.8" stroke-opacity="0.88" />
+  <text x="781" y="513.08" font-size="14" fill="#182b32" font-weight="650" text-anchor="middle">C2</text>
+  <polyline points="756,531.36 711,531.36 554.4412,531.36" fill="none" stroke="#7c8e8a" stroke-width="0.8" stroke-opacity="0.88" />
+  <text x="781" y="536.36" font-size="14" fill="#182b32" font-weight="650" text-anchor="middle">C6</text>
+  <polyline points="756,555.12 711,555.12 554.4412,555.12" fill="none" stroke="#7c8e8a" stroke-width="0.8" stroke-opacity="0.88" />
+  <text x="781" y="560.12" font-size="14" fill="#182b32" font-weight="650" text-anchor="middle">C7</text>
+  <polyline points="756,637.2012 711,637.2012 464.92,637.2012" fill="none" stroke="#7c8e8a" stroke-width="0.8" stroke-opacity="0.88" />
+  <text x="781" y="642.2012" font-size="14" fill="#182b32" font-weight="650" text-anchor="middle">C9</text>
+  <polyline points="756,660.2012 711,660.2012 488.68,638.4012" fill="none" stroke="#7c8e8a" stroke-width="0.8" stroke-opacity="0.88" />
+  <text x="781" y="665.2012" font-size="14" fill="#182b32" font-weight="650" text-anchor="middle">C8</text>
+  <text x="409" y="200" font-size="15" fill="#4e6368" font-weight="600" text-anchor="middle">北  ·  J5</text>
+  <text x="409" y="800" font-size="15" fill="#4e6368" font-weight="600" text-anchor="middle">南  ·  J4</text>
+  <text x="860" y="211" font-size="23" fill="#182b32" font-weight="700" text-anchor="start">器件在基座侧</text>
+  <text x="860" y="248" font-size="18" fill="#182b32" font-weight="680" text-anchor="start">U1 方向与布局</text>
+  <text x="860" y="274" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">装配主图中，U1 的 1 脚在左上，向右数到 12 脚。</text>
+  <text x="860" y="297" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">北边用 P2 端口接五指，南边用 P0 端口接四指。</text>
+  <text x="860" y="320" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">本体 7 × 7 mm，焊盘外缘约 10.05 × 10.05 mm。</text>
+  <text x="860" y="343" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">C6、C7 对应 U1.22、23，C8、C9 对应 U1.26、27。</text>
+  <text x="860" y="381" font-size="18" fill="#182b32" font-weight="680" text-anchor="start">板间与外部接口</text>
+  <text x="860" y="407" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">北 J5 从左到右    LU1 · LU2 · SH0 · RU2 · RU1</text>
+  <text x="860" y="430" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">南 J4 从左到右    LD2 · LD1 · RD1 · RD2</text>
+  <text x="860" y="453" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">右 CN1 从上到下    GND · +5V · TX · RX</text>
+  <text x="860" y="476" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">左上 GND，左下 SH1。两线在本侧板边施焊。</text>
+  <text x="860" y="550" font-size="18" fill="#182b32" font-weight="650" text-anchor="start">器件面直视 · 四个烧录与测试焊点</text>
+  <g transform="translate(984 673) scale(-8.35 8.35)">
+    <path d="M 10.668 0 A 10.668 10.668 0 0 1 8.8238770 5.9954499 L 10.9021736 8.0737464 A 2 2 0 0 1 8.0737464 10.9021736 L 5.9954499 8.8238770 A 10.668 10.668 0 0 1 2.1000000 10.4592650 L 2.1000000 8.2200000 A 0.5 0.5 0 0 0 1.6000000 7.7200000 L -1.6000000 7.7200000 A 0.5 0.5 0 0 0 -2.1000000 8.2200000 L -2.1000000 10.4592650 A 10.668 10.668 0 0 1 -5.9954499 8.8238770 L -8.0737464 10.9021736 A 2 2 0 0 1 -10.9021736 8.0737464 L -8.8238770 5.9954499 A 10.668 10.668 0 0 1 -10.5574437 1.5318637 A 0.42 0.42 0 0 0 -10.6452306 0.6966272 A 10.668 10.668 0 0 1 -10.6452306 -0.6966272 A 0.42 0.42 0 0 0 -10.5574437 -1.5318637 A 10.668 10.668 0 0 1 -8.8238770 -5.9954499 L -10.9021736 -8.0737464 A 2 2 0 0 1 -8.0737464 -10.9021736 L -5.9954499 -8.8238770 A 10.668 10.668 0 0 1 -2.1000000 -10.4592650 L -2.1000000 -8.2200000 A 0.5 0.5 0 0 0 -1.6000000 -7.7200000 L 1.6000000 -7.7200000 A 0.5 0.5 0 0 0 2.1000000 -8.2200000 L 2.1000000 -10.4592650 A 10.668 10.668 0 0 1 5.9954499 -8.8238770 L 8.0737464 -10.9021736 A 2 2 0 0 1 10.9021736 -8.0737464 L 8.8238770 -5.9954499 A 10.668 10.668 0 0 1 10.668 0 Z" fill="#eef3ef" stroke="#50645e" stroke-width="0.12" />
+    <circle cx="9.48796" cy="9.48796" r="1.65" fill="white" stroke="#789087" stroke-width="0.07" />
+    <circle cx="-9.48796" cy="9.48796" r="1.65" fill="white" stroke="#789087" stroke-width="0.07" />
+    <circle cx="-9.48796" cy="-9.48796" r="1.65" fill="white" stroke="#789087" stroke-width="0.07" />
+    <circle cx="9.48796" cy="-9.48796" r="1.65" fill="white" stroke="#789087" stroke-width="0.07" />
+    <path d="M-2.60007 -5.02488 L-2.60007 -3.47497 L-2.90004 -3.47497 L-2.90004 -5.02488 L-2.60007 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-2.09994 -5.02488 L-2.09994 -3.47497 L-2.39992 -3.47497 L-2.39992 -5.02488 L-2.09994 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-1.60007 -5.02488 L-1.60007 -3.47497 L-1.90005 -3.47497 L-1.90005 -5.02488 L-1.60007 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-1.09995 -5.02488 L-1.09995 -3.47497 L-1.39992 -3.47497 L-1.39992 -5.02488 L-1.09995 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-0.60008 -5.02488 L-0.60008 -3.47497 L-0.90005 -3.47497 L-0.90005 -5.02488 L-0.60008 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-0.09995 -5.02488 L-0.09995 -3.47497 L-0.39992 -3.47497 L-0.39992 -5.02488 L-0.09995 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M0.39992 -5.02488 L0.39992 -3.47497 L0.09995 -3.47497 L0.09995 -5.02488 L0.39992 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M0.90005 -5.02488 L0.90005 -3.47497 L0.60008 -3.47497 L0.60008 -5.02488 L0.90005 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M1.39992 -5.02488 L1.39992 -3.47497 L1.09995 -3.47497 L1.09995 -5.02488 L1.39992 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M1.90005 -5.02488 L1.90005 -3.47497 L1.60007 -3.47497 L1.60007 -5.02488 L1.90005 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M2.39992 -5.02488 L2.39992 -3.47497 L2.09994 -3.47497 L2.09994 -5.02488 L2.39992 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M2.90004 -5.02488 L2.90004 -3.47497 L2.60007 -3.47497 L2.60007 -5.02488 L2.90004 -5.02488 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 -2.90004 L5.02488 -2.60007 L3.47497 -2.60007 L3.47497 -2.90004 L5.02488 -2.90004 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 -2.39992 L5.02488 -2.09994 L3.47497 -2.09994 L3.47497 -2.39992 L5.02488 -2.39992 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 -1.90005 L5.02488 -1.60007 L3.47497 -1.60007 L3.47497 -1.90005 L5.02488 -1.90005 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 -1.39992 L5.02488 -1.09995 L3.47497 -1.09995 L3.47497 -1.39992 L5.02488 -1.39992 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 -0.90005 L5.02488 -0.60008 L3.47497 -0.60008 L3.47497 -0.90005 L5.02488 -0.90005 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 -0.39992 L5.02488 -0.09995 L3.47497 -0.09995 L3.47497 -0.39992 L5.02488 -0.39992 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 0.09995 L5.02488 0.39992 L3.47497 0.39992 L3.47497 0.09995 L5.02488 0.09995 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 0.60008 L5.02488 0.90005 L3.47497 0.90005 L3.47497 0.60008 L5.02488 0.60008 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 1.09995 L5.02488 1.39992 L3.47497 1.39992 L3.47497 1.09995 L5.02488 1.09995 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 1.60007 L5.02488 1.90005 L3.47497 1.90005 L3.47497 1.60007 L5.02488 1.60007 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 2.09994 L5.02488 2.39992 L3.47497 2.39992 L3.47497 2.09994 L5.02488 2.09994 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M5.02488 2.60007 L5.02488 2.90004 L3.47497 2.90004 L3.47497 2.60007 L5.02488 2.60007 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M2.90004 3.47497 L2.90004 5.02488 L2.60007 5.02488 L2.60007 3.47497 L2.90004 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M2.39992 3.47497 L2.39992 5.02488 L2.09994 5.02488 L2.09994 3.47497 L2.39992 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M1.90005 3.47497 L1.90005 5.02488 L1.60007 5.02488 L1.60007 3.47497 L1.90005 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M1.39992 3.47497 L1.39992 5.02488 L1.09995 5.02488 L1.09995 3.47497 L1.39992 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M0.90005 3.47497 L0.90005 5.02488 L0.60008 5.02488 L0.60008 3.47497 L0.90005 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M0.39992 3.47497 L0.39992 5.02488 L0.09995 5.02488 L0.09995 3.47497 L0.39992 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-0.09995 3.47497 L-0.09995 5.02488 L-0.39992 5.02488 L-0.39992 3.47497 L-0.09995 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-0.60008 3.47497 L-0.60008 5.02488 L-0.90005 5.02488 L-0.90005 3.47497 L-0.60008 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-1.09995 3.47497 L-1.09995 5.02488 L-1.39992 5.02488 L-1.39992 3.47497 L-1.09995 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-1.60007 3.47497 L-1.60007 5.02488 L-1.90005 5.02488 L-1.90005 3.47497 L-1.60007 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-2.09994 3.47497 L-2.09994 5.02488 L-2.39992 5.02488 L-2.39992 3.47497 L-2.09994 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-2.60007 3.47497 L-2.60007 5.02488 L-2.90004 5.02488 L-2.90004 3.47497 L-2.60007 3.47497 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 2.60007 L-3.47497 2.90004 L-5.02488 2.90004 L-5.02488 2.60007 L-3.47497 2.60007 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 2.09994 L-3.47497 2.39992 L-5.02488 2.39992 L-5.02488 2.09994 L-3.47497 2.09994 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 1.60007 L-3.47497 1.90005 L-5.02488 1.90005 L-5.02488 1.60007 L-3.47497 1.60007 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 1.09995 L-3.47497 1.39992 L-5.02488 1.39992 L-5.02488 1.09995 L-3.47497 1.09995 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 0.60008 L-3.47497 0.90005 L-5.02488 0.90005 L-5.02488 0.60008 L-3.47497 0.60008 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 0.09995 L-3.47497 0.39992 L-5.02488 0.39992 L-5.02488 0.09995 L-3.47497 0.09995 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 -0.39992 L-3.47497 -0.09995 L-5.02488 -0.09995 L-5.02488 -0.39992 L-3.47497 -0.39992 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 -0.90005 L-3.47497 -0.60008 L-5.02488 -0.60008 L-5.02488 -0.90005 L-3.47497 -0.90005 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 -1.39992 L-3.47497 -1.09995 L-5.02488 -1.09995 L-5.02488 -1.39992 L-3.47497 -1.39992 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 -1.90005 L-3.47497 -1.60007 L-5.02488 -1.60007 L-5.02488 -1.90005 L-3.47497 -1.90005 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 -2.39992 L-3.47497 -2.09994 L-5.02488 -2.09994 L-5.02488 -2.39992 L-3.47497 -2.39992 Z" fill-rule="evenodd" fill="#81958e" />
+    <path d="M-3.47497 -2.90004 L-3.47497 -2.60007 L-5.02488 -2.60007 L-5.02488 -2.90004 L-3.47497 -2.90004 Z" fill-rule="evenodd" fill="#81958e" />
+    <rect x="-3.5" y="-3.5" width="7" height="7" fill="#385451" />
+    <rect x="8.05" y="-2.1" width="2" height="4.2" fill="#718a82" />
+    <rect x="-6.55005" y="1.73" width="1" height="0.5" fill="#718a82" />
+    <rect x="5.53846" y="0.42" width="1" height="0.5" fill="#718a82" />
+    <rect x="-6.55005" y="0.82" width="1" height="0.5" fill="#718a82" />
+    <rect x="-6.52846" y="-0.1" width="1" height="0.5" fill="#718a82" />
+    <rect x="-6.55005" y="2.67" width="1" height="0.5" fill="#718a82" />
+    <rect x="5.56005" y="1.39" width="1" height="0.5" fill="#718a82" />
+    <rect x="5.56005" y="2.38" width="1" height="0.5" fill="#718a82" />
+    <rect x="3.07" y="5.60005" width="0.5" height="1" fill="#718a82" />
+    <rect x="2.08" y="5.55005" width="0.5" height="1" fill="#718a82" />
+    <rect x="-6.24499" y="-4.05" width="1.6" height="0.8" fill="#718a82" />
+    <circle cx="-2.7" cy="-2.7" r="0.4" fill="white" />
+    <path d="M-0.92 -7.46 L-0.92 -6.26 L-1.28 -6.26 L-1.28 -7.46 L-0.92 -7.46 Z" fill-rule="evenodd" fill="#a76a2b" />
+    <path d="M-0.37 -7.46 L-0.37 -6.26 L-0.73 -6.26 L-0.73 -7.46 L-0.37 -7.46 Z" fill-rule="evenodd" fill="#a76a2b" />
+    <path d="M0.18 -7.46 L0.18 -6.26 L-0.18 -6.26 L-0.18 -7.46 L0.18 -7.46 Z" fill-rule="evenodd" fill="#a76a2b" />
+    <path d="M0.73 -7.46 L0.73 -6.26 L0.37 -6.26 L0.37 -7.46 L0.73 -7.46 Z" fill-rule="evenodd" fill="#a76a2b" />
+    <path d="M1.28 -7.46 L1.28 -6.26 L0.92 -6.26 L0.92 -7.46 L1.28 -7.46 Z" fill-rule="evenodd" fill="#a76a2b" />
+    <path d="M-0.645 6.26 L-0.645 7.46 L-1.005 7.46 L-1.005 6.26 L-0.645 6.26 Z" fill-rule="evenodd" fill="#a76a2b" />
+    <path d="M-0.095 6.26 L-0.095 7.46 L-0.455 7.46 L-0.455 6.26 L-0.095 6.26 Z" fill-rule="evenodd" fill="#a76a2b" />
+    <path d="M0.455 6.26 L0.455 7.46 L0.095 7.46 L0.095 6.26 L0.455 6.26 Z" fill-rule="evenodd" fill="#a76a2b" />
+    <path d="M1.005 6.26 L1.005 7.46 L0.645 7.46 L0.645 6.26 L1.005 6.26 Z" fill-rule="evenodd" fill="#a76a2b" />
+    <path d="M-7.265 -3.445 L-7.265 -2.175 L-8.535 -2.175 L-8.535 -3.445 L-7.265 -3.445 Z" fill-rule="evenodd" fill="#247e7d" />
+    <path d="M-7.265 -0.905 L-7.265 0.365 L-8.535 0.365 L-8.535 -0.905 L-7.265 -0.905 Z" fill-rule="evenodd" fill="#2a6998" />
+    <path d="M-7.265 1.635 L-7.265 2.905 L-8.535 2.905 L-8.535 1.635 L-7.265 1.635 Z" fill-rule="evenodd" fill="#a85536" />
+    <path d="M-7.265 4.175 L-7.265 5.445 L-8.535 5.445 L-8.535 4.175 L-7.265 4.175 Z" fill-rule="evenodd" fill="#745394" />
+  </g>
+  <text x="1049.965" y="652.3365" font-size="8" fill="white" font-weight="700" text-anchor="middle">D</text>
+  <text x="1049.965" y="673.5455" font-size="8" fill="white" font-weight="700" text-anchor="middle">C</text>
+  <text x="1049.965" y="694.7545" font-size="8" fill="white" font-weight="700" text-anchor="middle">R</text>
+  <text x="1049.965" y="715.9635" font-size="8" fill="white" font-weight="700" text-anchor="middle">S</text>
+  <text x="1101" y="603" font-size="18" fill="#182b32" font-weight="680" text-anchor="start">D · C · R · S</text>
+  <text x="1101" y="629" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">D   SWDIO  /  U1.14</text>
+  <text x="1101" y="652" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">C   SWCLK  /  U1.16</text>
+  <text x="1101" y="675" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">R   XRES  /  U1.36</text>
+  <text x="1101" y="698" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">S   P2.0  /  U1.2</text>
+  <text x="1101" y="746" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">1.27 mm 方铜，中心距 2.54 mm</text>
+  <text x="860" y="797" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">正面直视时 4P 在左、U1 的 1 脚在右上，四焊点在右侧。</text>
+  <line x1="45" y1="818" x2="1375" y2="818" stroke="#182b32" stroke-width="1" />
+  <g data-net="LU1" class="netkey" tabindex="0" role="button" aria-label="LU1">
+    <rect x="49" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="49" y1="847" x2="62" y2="847" stroke="#0c7770" stroke-width="3.5" />
+    <text x="68" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">LU1</text>
+  </g>
+  <g data-net="LU2" class="netkey" tabindex="0" role="button" aria-label="LU2">
+    <rect x="145" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="145" y1="847" x2="158" y2="847" stroke="#40978a" stroke-width="3.5" />
+    <text x="164" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">LU2</text>
+  </g>
+  <g data-net="RU1" class="netkey" tabindex="0" role="button" aria-label="RU1">
+    <rect x="241" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="241" y1="847" x2="254" y2="847" stroke="#205696" stroke-width="3.5" />
+    <text x="260" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">RU1</text>
+  </g>
+  <g data-net="RU2" class="netkey" tabindex="0" role="button" aria-label="RU2">
+    <rect x="337" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="337" y1="847" x2="350" y2="847" stroke="#4a7eb4" stroke-width="3.5" />
+    <text x="356" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">RU2</text>
+  </g>
+  <g data-net="LD1" class="netkey" tabindex="0" role="button" aria-label="LD1">
+    <rect x="433" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="433" y1="847" x2="446" y2="847" stroke="#96511e" stroke-width="3.5" />
+    <text x="452" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">LD1</text>
+  </g>
+  <g data-net="LD2" class="netkey" tabindex="0" role="button" aria-label="LD2">
+    <rect x="529" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="529" y1="847" x2="542" y2="847" stroke="#c3762e" stroke-width="3.5" />
+    <text x="548" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">LD2</text>
+  </g>
+  <g data-net="RD1" class="netkey" tabindex="0" role="button" aria-label="RD1">
+    <rect x="625" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="625" y1="847" x2="638" y2="847" stroke="#8b4e83" stroke-width="3.5" />
+    <text x="644" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">RD1</text>
+  </g>
+  <g data-net="RD2" class="netkey" tabindex="0" role="button" aria-label="RD2">
+    <rect x="721" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="721" y1="847" x2="734" y2="847" stroke="#af6b99" stroke-width="3.5" />
+    <text x="740" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">RD2</text>
+  </g>
+  <g data-net="sh0" class="netkey" tabindex="0" role="button" aria-label="sh0">
+    <rect x="817" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="817" y1="847" x2="830" y2="847" stroke="#755397" stroke-width="3.5" />
+    <text x="836" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">SH0</text>
+  </g>
+  <g data-net="sh1" class="netkey" tabindex="0" role="button" aria-label="sh1">
+    <rect x="913" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="913" y1="847" x2="926" y2="847" stroke="#9d3946" stroke-width="3.5" />
+    <text x="932" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">SH1</text>
+  </g>
+  <g data-net="GND" class="netkey" tabindex="0" role="button" aria-label="GND">
+    <rect x="1009" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="1009" y1="847" x2="1022" y2="847" stroke="#4c6864" stroke-width="3.5" />
+    <text x="1028" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">GND</text>
+  </g>
+  <g data-net="+5V" class="netkey" tabindex="0" role="button" aria-label="+5V">
+    <rect x="1105" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="1105" y1="847" x2="1118" y2="847" stroke="#b34132" stroke-width="3.5" />
+    <text x="1124" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">+5V</text>
+  </g>
+  <g data-net="VDDA" class="netkey" tabindex="0" role="button" aria-label="VDDA">
+    <rect x="1201" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="1201" y1="847" x2="1214" y2="847" stroke="#ac610c" stroke-width="3.5" />
+    <text x="1220" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">VDDA</text>
+  </g>
+  <g data-net="VCCD" class="netkey" tabindex="0" role="button" aria-label="VCCD">
+    <rect x="1297" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="1297" y1="847" x2="1310" y2="847" stroke="#866a0d" stroke-width="3.5" />
+    <text x="1316" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">VCCD</text>
+  </g>
+  <g data-net="TX" class="netkey" tabindex="0" role="button" aria-label="TX">
+    <rect x="49" y="863" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="49" y1="874" x2="62" y2="874" stroke="#306397" stroke-width="3.5" />
+    <text x="68" y="878" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">TX</text>
+  </g>
+  <g data-net="RX" class="netkey" tabindex="0" role="button" aria-label="RX">
+    <rect x="145" y="863" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="145" y1="874" x2="158" y2="874" stroke="#4f478e" stroke-width="3.5" />
+    <text x="164" y="878" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">RX</text>
+  </g>
+  <g data-net="swd_data" class="netkey" tabindex="0" role="button" aria-label="swd_data">
+    <rect x="241" y="863" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="241" y1="874" x2="254" y2="874" stroke="#247e7d" stroke-width="3.5" />
+    <text x="260" y="878" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">SWDIO</text>
+  </g>
+  <g data-net="swd_clk" class="netkey" tabindex="0" role="button" aria-label="swd_clk">
+    <rect x="337" y="863" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="337" y1="874" x2="350" y2="874" stroke="#2a6998" stroke-width="3.5" />
+    <text x="356" y="878" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">SWCLK</text>
+  </g>
+  <g data-net="XRES" class="netkey" tabindex="0" role="button" aria-label="XRES">
+    <rect x="433" y="863" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="433" y1="874" x2="446" y2="874" stroke="#a85536" stroke-width="3.5" />
+    <text x="452" y="878" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">XRES</text>
+  </g>
+  <g data-net="S" class="netkey" tabindex="0" role="button" aria-label="S">
+    <rect x="529" y="863" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="529" y1="874" x2="542" y2="874" stroke="#745394" stroke-width="3.5" />
+    <text x="548" y="878" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">S</text>
+  </g>
+  <g data-net="CAP_P4_0" class="netkey" tabindex="0" role="button" aria-label="CAP_P4_0">
+    <rect x="625" y="863" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="625" y1="874" x2="638" y2="874" stroke="#467643" stroke-width="3.5" />
+    <text x="644" y="878" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">P4_0</text>
+  </g>
+  <g data-net="CAP_P4_1" class="netkey" tabindex="0" role="button" aria-label="CAP_P4_1">
+    <rect x="721" y="863" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="721" y1="874" x2="734" y2="874" stroke="#6a7b34" stroke-width="3.5" />
+    <text x="740" y="878" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">P4_1</text>
+  </g>
+  <g data-net="CAP_P7_0" class="netkey" tabindex="0" role="button" aria-label="CAP_P7_0">
+    <rect x="817" y="863" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="817" y1="874" x2="830" y2="874" stroke="#5d737a" stroke-width="3.5" />
+    <text x="836" y="878" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">P7_0</text>
+  </g>
+  <g data-net="CAP_P7_1" class="netkey" tabindex="0" role="button" aria-label="CAP_P7_1">
+    <rect x="913" y="863" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="913" y1="874" x2="926" y2="874" stroke="#406a70" stroke-width="3.5" />
+    <text x="932" y="878" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">P7_1</text>
+  </g>
+  <text x="47" y="917" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">原板 U1 / 48-TQFP  ·  主圆 Ø21.336 mm  ·  45° 四耳  ·  孔心半径 13.418 mm</text>
+  <text x="1370" y="917" font-size="15" fill="#4e6368" font-weight="500" text-anchor="end">23 个直通过孔  ·  焊盘 Ø0.45 / 孔 Ø0.20 mm</text>
+  <script>(function(){
+      const s=document.documentElement, fpc=new Set(['LU1','LU2','RU2','RU1','LD2','LD1','RD1','RD2','sh0']);
+      let active='';
+      function select(n){
+        active=n===active?'':n;
+        for(const e of s.querySelectorAll('.copper-net')){
+          const keep=active==='FPC9'?fpc.has(e.dataset.net):e.dataset.net===active;
+          e.classList.toggle('muted',Boolean(active)&amp;&amp;!keep);
+        }
+        for(const e of s.querySelectorAll('.netkey')){
+          const selected=Boolean(active)&amp;&amp;e.dataset.net===active;
+          e.classList.toggle('selected',selected);e.setAttribute('aria-pressed',String(selected));
+        }
+      }
+      for(const e of s.querySelectorAll('.netkey')){
+        e.addEventListener('click',()=&gt;select(e.dataset.net));
+        e.addEventListener('keydown',a=&gt;{if(a.key==='Enter'||a.key===' '){a.preventDefault();select(e.dataset.net);}});
+      }
+      s.addEventListener('keydown',a=&gt;{if(a.key==='Escape'&amp;&amp;active)select(active);});
+    })();</script>
+</svg>

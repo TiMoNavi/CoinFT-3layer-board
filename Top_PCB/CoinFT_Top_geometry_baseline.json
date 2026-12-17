@@ -1,0 +1,135 @@
+{
+  "board": "Top",
+  "scope": "native Gerber export after explicit save/reload",
+  "registration_mm": [
+    -100,
+    100
+  ],
+  "layer_metrics": {
+    "B.Cu": {
+      "source_area_mm2": 200.6252542959567,
+      "native_area_mm2": 200.62330389883255,
+      "iou": 0.9999405152253681,
+      "extra_mm2": 0.004992023931510351,
+      "missing_mm2": 0.006942421051221491,
+      "beyond_5um_mm2": 0.003272556716124905,
+      "native_bounds_source_mm": [
+        -11.738870000000006,
+        -11.479280000000003,
+        12.887450000000001,
+        12.152630000000002
+      ]
+    },
+    "B.SilkS": {
+      "source_area_mm2": 0.22155181495999993,
+      "native_area_mm2": 0.2215541379999929,
+      "iou": 0.9999060297609841,
+      "extra_mm2": 1.1571702197391974e-05,
+      "missing_mm2": 9.248662204383066e-06,
+      "beyond_5um_mm2": 0.0,
+      "native_bounds_source_mm": [
+        -4.758439999999993,
+        -10.035790000000006,
+        -2.436620000000005,
+        -9.029449999999997
+      ]
+    },
+    "B.Paste": {
+      "source_area_mm2": 17.26067601089722,
+      "native_area_mm2": 17.260687638999773,
+      "iou": 0.9999987040304295,
+      "extra_mm2": 1.6998717723531122e-05,
+      "missing_mm2": 5.370615180730297e-06,
+      "beyond_5um_mm2": 0.0,
+      "native_bounds_source_mm": [
+        -10.033000000000001,
+        -11.479280000000003,
+        10.033000000000001,
+        10.033000000000001
+      ]
+    },
+    "B.Mask": {
+      "source_area_mm2": 19.098204437487908,
+      "native_area_mm2": 19.09820130269998,
+      "iou": 0.9999961278603888,
+      "extra_mm2": 3.540813154861878e-05,
+      "missing_mm2": 3.8542919463931084e-05,
+      "beyond_5um_mm2": 0.0,
+      "native_bounds_source_mm": [
+        -11.840459999999993,
+        -11.513570000000001,
+        12.989050000000006,
+        12.254230000000007
+      ]
+    },
+    "Edge.Cuts": {
+      "comparison": "centerline; export stroke width intentionally ignored",
+      "hausdorff_mm": 5.656854252795232e-06,
+      "source_length_mm": 215.1772566805212,
+      "native_length_mm": 215.17729417673394,
+      "source_bounds_mm": [
+        -18.08099,
+        -11.839701999999999,
+        18.08099,
+        13.14831
+      ],
+      "native_bounds_source_mm": [
+        -18.08099,
+        -11.839699999999993,
+        18.08099,
+        13.148309999999995
+      ]
+    },
+    "F.Cu": {
+      "source_area_mm2": 369.18346639917934,
+      "native_area_mm2": 369.1824234412797,
+      "iou": 0.9999700024943936,
+      "extra_mm2": 0.005015887833814079,
+      "missing_mm2": 0.00605884573340717,
+      "beyond_5um_mm2": 0.0029318913250707228,
+      "native_bounds_source_mm": [
+        -12.516869999999997,
+        -11.619990000000001,
+        13.665450000000007,
+        12.930629999999994
+      ]
+    },
+    "F.SilkS": {
+      "source_area_mm2": 0.0,
+      "native_area_mm2": 0.0,
+      "iou": 1,
+      "extra_mm2": 0.0,
+      "missing_mm2": 0.0,
+      "beyond_5um_mm2": 0.0,
+      "native_bounds_source_mm": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "F.Mask": {
+      "source_area_mm2": 15.249136109944475,
+      "native_area_mm2": 15.249135625200005,
+      "iou": 0.9999963379079386,
+      "extra_mm2": 2.7679548594611162e-05,
+      "missing_mm2": 2.8164293061906953e-05,
+      "beyond_5um_mm2": 0.0,
+      "native_bounds_source_mm": [
+        -11.840459999999993,
+        -10.94359,
+        12.989050000000006,
+        12.254230000000007
+      ]
+    }
+  },
+  "source_holes": 5,
+  "unique_native_holes": 5,
+  "drill_file_counts": {
+    "Drill_PTH_Through.DRL": 5,
+    "Drill_PTH_Through_Via.DRL": 5
+  },
+  "max_hole_position_error_mm": 0.0009152595260394883,
+  "max_hole_diameter_error_mm": 0.0,
+  "variant": "Top"
+}

@@ -1,0 +1,309 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="940" viewBox="0 0 1420 940" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>CoinFT 芯片板 L2 内层走线</title>
+  <desc>离线铜层评审图。所有主图从上感应盘向基座投影，北侧五指在上，右侧为 4P。铜线中心、线宽、孔及焊盘与设计数据同尺度。</desc>
+  <style>.netkey{cursor:pointer}.netkey:focus{outline:1px solid #496658}.copper-net{transition:opacity .1s} .muted{opacity:.09}.selected text{font-weight:800;text-decoration:underline}</style>
+  <rect width="1420" height="940" fill="#fff" />
+  <text x="46" y="52" font-size="19" fill="#29675a" font-weight="650" text-anchor="start">CoinFT  /  芯片板</text>
+  <text x="47" y="101" font-size="37" fill="#182b32" font-weight="700" text-anchor="start">L2   内层走线</text>
+  <text x="48" y="138" font-size="17" fill="#4e6368" font-weight="400" text-anchor="start">传感通道、扇出与内层互连。主图统一从上感应盘向基座投影，右为 +X，下为 +Y。</text>
+  <text x="1370" y="66" font-size="17" fill="#4e6368" font-weight="500" text-anchor="end">四层 PCB  ·  离线评审稿</text>
+  <line x1="45" y1="161" x2="1375" y2="161" stroke="#182b32" stroke-width="1.4" />
+  <line x1="821" y1="183" x2="821" y2="819" stroke="#d2dedc" stroke-width="1" />
+  <g id="layer-copper" transform="translate(409 492) scale(24.0)">
+    <path d="M 10.668 0 A 10.668 10.668 0 0 1 8.8238770 5.9954499 L 10.9021736 8.0737464 A 2 2 0 0 1 8.0737464 10.9021736 L 5.9954499 8.8238770 A 10.668 10.668 0 0 1 2.1000000 10.4592650 L 2.1000000 8.2200000 A 0.5 0.5 0 0 0 1.6000000 7.7200000 L -1.6000000 7.7200000 A 0.5 0.5 0 0 0 -2.1000000 8.2200000 L -2.1000000 10.4592650 A 10.668 10.668 0 0 1 -5.9954499 8.8238770 L -8.0737464 10.9021736 A 2 2 0 0 1 -10.9021736 8.0737464 L -8.8238770 5.9954499 A 10.668 10.668 0 0 1 -10.5574437 1.5318637 A 0.42 0.42 0 0 0 -10.6452306 0.6966272 A 10.668 10.668 0 0 1 -10.6452306 -0.6966272 A 0.42 0.42 0 0 0 -10.5574437 -1.5318637 A 10.668 10.668 0 0 1 -8.8238770 -5.9954499 L -10.9021736 -8.0737464 A 2 2 0 0 1 -8.0737464 -10.9021736 L -5.9954499 -8.8238770 A 10.668 10.668 0 0 1 -2.1000000 -10.4592650 L -2.1000000 -8.2200000 A 0.5 0.5 0 0 0 -1.6000000 -7.7200000 L 1.6000000 -7.7200000 A 0.5 0.5 0 0 0 2.1000000 -8.2200000 L 2.1000000 -10.4592650 A 10.668 10.668 0 0 1 5.9954499 -8.8238770 L 8.0737464 -10.9021736 A 2 2 0 0 1 10.9021736 -8.0737464 L 8.8238770 -5.9954499 A 10.668 10.668 0 0 1 10.668 0 Z" fill="#f4f7f1" stroke="#45625a" stroke-width="0.075" />
+    <g data-net="sh1" class="copper-net">
+      <path d="M-9.7 1 L-2.9 1 L-2.4 0.5 L-1.9 0.5 L-1.7 0.7 L3.2 0.7" fill="none" stroke="#9d3946" stroke-width="0.17" stroke-linecap="round" stroke-linejoin="round">
+        <title>sh1  L2  0.170 mm</title>
+      </path>
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <path d="M-6 -3 L-5.7 -3 L-2.8 -0.1" fill="none" stroke="#b34132" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>+5V  L2  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="GND" class="copper-net">
+      <path d="M-6.1 -0.42 L-5.3 0.4 L-3.2 0.4" fill="none" stroke="#4c6864" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round">
+        <title>GND  L2  0.240 mm</title>
+      </path>
+    </g>
+    <g data-net="sh0" class="copper-net">
+      <circle cx="-0.7" cy="-5.4" r="0.225" fill="#755397">
+        <title>sh0 · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-0.7" cy="-5.4" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="-3.1" cy="0.5" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-3.1" cy="0.5" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="-3.2" cy="2.3" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-3.2" cy="2.3" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="-2.1" cy="1" r="0.225" fill="#b34132">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-2.1" cy="1" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="swd_clk" class="copper-net">
+      <circle cx="-6" cy="-1.2" r="0.225" fill="#2a6998">
+        <title>swd_clk · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-6" cy="-1.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="swd_clk" class="copper-net">
+      <circle cx="-3.1" cy="-1.2" r="0.225" fill="#2a6998">
+        <title>swd_clk · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-3.1" cy="-1.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="S" class="copper-net">
+      <circle cx="-7.3" cy="3.7" r="0.225" fill="#745394">
+        <title>S · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-7.3" cy="3.7" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="S" class="copper-net">
+      <circle cx="-2.3" cy="-3.2" r="0.225" fill="#745394">
+        <title>S · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-2.3" cy="-3.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="sh1" class="copper-net">
+      <circle cx="-9.7" cy="1" r="0.225" fill="#9d3946">
+        <title>sh1 · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-9.7" cy="1" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="sh1" class="copper-net">
+      <circle cx="3.2" cy="0.7" r="0.225" fill="#9d3946">
+        <title>sh1 · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="3.2" cy="0.7" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="RX" class="copper-net">
+      <circle cx="5.4" cy="-1.8" r="0.225" fill="#4f478e">
+        <title>RX · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="5.4" cy="-1.8" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="RX" class="copper-net">
+      <circle cx="0.32" cy="-2.78" r="0.225" fill="#4f478e">
+        <title>RX · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="0.32" cy="-2.78" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="9" cy="-0.2" r="0.225" fill="#b34132">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="9" cy="-0.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="6.3" cy="-0.2" r="0.225" fill="#b34132">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="6.3" cy="-0.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="-6" cy="-3" r="0.225" fill="#b34132">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-6" cy="-3" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="+5V" class="copper-net">
+      <circle cx="-2.8" cy="-0.1" r="0.225" fill="#b34132">
+        <title>+5V · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-2.8" cy="-0.1" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7" cy="0.5" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7" cy="0.5" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="1.8" cy="-5.3" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="1.8" cy="-5.3" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7.8" cy="-1.2" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7.8" cy="-1.2" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="-6.1" cy="-0.42" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="-6.1" cy="-0.42" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7" cy="1.4" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7" cy="1.4" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="7" cy="2.4" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="7" cy="2.4" r="0.1" fill="#f5f9f5" />
+    </g>
+    <g data-net="GND" class="copper-net">
+      <circle cx="2.2" cy="-5.7" r="0.225" fill="#4c6864">
+        <title>GND · 过孔 Ø0.45 / Ø0.2 mm</title>
+      </circle>
+      <circle cx="2.2" cy="-5.7" r="0.1" fill="#f5f9f5" />
+    </g>
+    <circle cx="9.48796" cy="9.48796" r="1.8" fill="#e8ede9" />
+    <circle cx="9.48796" cy="9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <circle cx="-9.48796" cy="9.48796" r="1.8" fill="#e8ede9" />
+    <circle cx="-9.48796" cy="9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <circle cx="-9.48796" cy="-9.48796" r="1.8" fill="#e8ede9" />
+    <circle cx="-9.48796" cy="-9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <circle cx="9.48796" cy="-9.48796" r="1.8" fill="#e8ede9" />
+    <circle cx="9.48796" cy="-9.48796" r="1.65" fill="#fff" stroke="#708781" stroke-width="0.035" />
+    <path d="M 10.668 0 A 10.668 10.668 0 0 1 8.8238770 5.9954499 L 10.9021736 8.0737464 A 2 2 0 0 1 8.0737464 10.9021736 L 5.9954499 8.8238770 A 10.668 10.668 0 0 1 2.1000000 10.4592650 L 2.1000000 8.2200000 A 0.5 0.5 0 0 0 1.6000000 7.7200000 L -1.6000000 7.7200000 A 0.5 0.5 0 0 0 -2.1000000 8.2200000 L -2.1000000 10.4592650 A 10.668 10.668 0 0 1 -5.9954499 8.8238770 L -8.0737464 10.9021736 A 2 2 0 0 1 -10.9021736 8.0737464 L -8.8238770 5.9954499 A 10.668 10.668 0 0 1 -10.5574437 1.5318637 A 0.42 0.42 0 0 0 -10.6452306 0.6966272 A 10.668 10.668 0 0 1 -10.6452306 -0.6966272 A 0.42 0.42 0 0 0 -10.5574437 -1.5318637 A 10.668 10.668 0 0 1 -8.8238770 -5.9954499 L -10.9021736 -8.0737464 A 2 2 0 0 1 -8.0737464 -10.9021736 L -5.9954499 -8.8238770 A 10.668 10.668 0 0 1 -2.1000000 -10.4592650 L -2.1000000 -8.2200000 A 0.5 0.5 0 0 0 -1.6000000 -7.7200000 L 1.6000000 -7.7200000 A 0.5 0.5 0 0 0 2.1000000 -8.2200000 L 2.1000000 -10.4592650 A 10.668 10.668 0 0 1 5.9954499 -8.8238770 L 8.0737464 -10.9021736 A 2 2 0 0 1 10.9021736 -8.0737464 L 8.8238770 -5.9954499 A 10.668 10.668 0 0 1 10.668 0 Z" fill="none" stroke="#34534d" stroke-width="0.062" />
+  </g>
+  <text x="409" y="200" font-size="15" fill="#4e6368" font-weight="600" text-anchor="middle">北  ·  J5</text>
+  <text x="409" y="800" font-size="15" fill="#4e6368" font-weight="600" text-anchor="middle">南  ·  J4</text>
+  <text x="860" y="211" font-size="23" fill="#182b32" font-weight="700" text-anchor="start">FPC 九线 · 从芯片到焊指</text>
+  <text x="860" y="249" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">主图显示 L2；表中九条端到端引线均直接走 L1。</text>
+  <text x="860" y="285" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">网络</text>
+  <text x="973" y="285" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">原 U1</text>
+  <text x="1055" y="285" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">新 U1</text>
+  <text x="1141" y="285" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">下盘</text>
+  <text x="1243" y="285" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">L1 长 (mm)</text>
+  <g data-net="LU1" class="netkey" tabindex="0" role="button" aria-label="LU1">
+    <rect x="860" y="307" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="860" y1="318" x2="873" y2="318" stroke="#0c7770" stroke-width="3.5" />
+    <text x="879" y="322" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">LU1</text>
+  </g>
+  <text x="973" y="322" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">29</text>
+  <text x="1055" y="322" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">3</text>
+  <text x="1141" y="322" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">J5.1</text>
+  <text x="1243" y="322" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">1.51</text>
+  <g data-net="LU2" class="netkey" tabindex="0" role="button" aria-label="LU2">
+    <rect x="860" y="343" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="860" y1="354" x2="873" y2="354" stroke="#40978a" stroke-width="3.5" />
+    <text x="879" y="358" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">LU2</text>
+  </g>
+  <text x="973" y="358" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">28</text>
+  <text x="1055" y="358" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">4</text>
+  <text x="1141" y="358" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">J5.2</text>
+  <text x="1243" y="358" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">1.59</text>
+  <g data-net="sh0" class="netkey" tabindex="0" role="button" aria-label="sh0">
+    <rect x="860" y="379" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="860" y1="390" x2="873" y2="390" stroke="#755397" stroke-width="3.5" />
+    <text x="879" y="394" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">sh0</text>
+  </g>
+  <text x="973" y="394" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">19</text>
+  <text x="1055" y="394" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">5</text>
+  <text x="1141" y="394" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">J5.3</text>
+  <text x="1243" y="394" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">1.55</text>
+  <g data-net="RU2" class="netkey" tabindex="0" role="button" aria-label="RU2">
+    <rect x="860" y="415" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="860" y1="426" x2="873" y2="426" stroke="#4a7eb4" stroke-width="3.5" />
+    <text x="879" y="430" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">RU2</text>
+  </g>
+  <text x="973" y="430" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">17</text>
+  <text x="1055" y="430" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">8</text>
+  <text x="1141" y="430" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">J5.4</text>
+  <text x="1243" y="430" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">1.38</text>
+  <g data-net="RU1" class="netkey" tabindex="0" role="button" aria-label="RU1">
+    <rect x="860" y="451" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="860" y1="462" x2="873" y2="462" stroke="#205696" stroke-width="3.5" />
+    <text x="879" y="466" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">RU1</text>
+  </g>
+  <text x="973" y="466" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">18</text>
+  <text x="1055" y="466" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">9</text>
+  <text x="1141" y="466" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">J5.5</text>
+  <text x="1243" y="466" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">1.30</text>
+  <g data-net="LD2" class="netkey" tabindex="0" role="button" aria-label="LD2">
+    <rect x="860" y="487" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="860" y1="498" x2="873" y2="498" stroke="#c3762e" stroke-width="3.5" />
+    <text x="879" y="502" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">LD2</text>
+  </g>
+  <text x="973" y="502" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">30</text>
+  <text x="1055" y="502" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">32</text>
+  <text x="1141" y="502" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">J4.1</text>
+  <text x="1243" y="502" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">1.30</text>
+  <g data-net="LD1" class="netkey" tabindex="0" role="button" aria-label="LD1">
+    <rect x="860" y="523" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="860" y1="534" x2="873" y2="534" stroke="#96511e" stroke-width="3.5" />
+    <text x="879" y="538" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">LD1</text>
+  </g>
+  <text x="973" y="538" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">31</text>
+  <text x="1055" y="538" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">31</text>
+  <text x="1141" y="538" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">J4.2</text>
+  <text x="1243" y="538" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">1.30</text>
+  <g data-net="RD1" class="netkey" tabindex="0" role="button" aria-label="RD1">
+    <rect x="860" y="559" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="860" y1="570" x2="873" y2="570" stroke="#8b4e83" stroke-width="3.5" />
+    <text x="879" y="574" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">RD1</text>
+  </g>
+  <text x="973" y="574" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">13</text>
+  <text x="1055" y="574" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">30</text>
+  <text x="1141" y="574" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">J4.3</text>
+  <text x="1243" y="574" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">1.30</text>
+  <g data-net="RD2" class="netkey" tabindex="0" role="button" aria-label="RD2">
+    <rect x="860" y="595" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="860" y1="606" x2="873" y2="606" stroke="#af6b99" stroke-width="3.5" />
+    <text x="879" y="610" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">RD2</text>
+  </g>
+  <text x="973" y="610" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">12</text>
+  <text x="1055" y="610" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">29</text>
+  <text x="1141" y="610" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">J4.4</text>
+  <text x="1243" y="610" font-size="16" fill="#182b32" font-weight="400" text-anchor="start">1.30</text>
+  <text x="860" y="683" font-size="18" fill="#182b32" font-weight="680" text-anchor="start">测量范围</text>
+  <text x="860" y="709" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">从 U1 到芯片板的 FPC 焊指，按已布铜线中心线计。</text>
+  <text x="860" y="732" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">另计软板、下盘走线及 SH0 给内层屏蔽铜的分支。</text>
+  <line x1="45" y1="818" x2="1375" y2="818" stroke="#182b32" stroke-width="1" />
+  <g data-net="sh1" class="netkey" tabindex="0" role="button" aria-label="sh1">
+    <rect x="49" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="49" y1="847" x2="62" y2="847" stroke="#9d3946" stroke-width="3.5" />
+    <text x="68" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">SH1</text>
+  </g>
+  <g data-net="GND" class="netkey" tabindex="0" role="button" aria-label="GND">
+    <rect x="145" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="145" y1="847" x2="158" y2="847" stroke="#4c6864" stroke-width="3.5" />
+    <text x="164" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">GND</text>
+  </g>
+  <g data-net="+5V" class="netkey" tabindex="0" role="button" aria-label="+5V">
+    <rect x="241" y="836" width="87" height="23" fill="#ffffff" fill-opacity="0.01" />
+    <line x1="241" y1="847" x2="254" y2="847" stroke="#b34132" stroke-width="3.5" />
+    <text x="260" y="851" font-size="14" fill="#182b32" font-weight="550" text-anchor="start">+5V</text>
+  </g>
+  <text x="47" y="917" font-size="15" fill="#4e6368" font-weight="400" text-anchor="start">原板 U1 / 48-TQFP  ·  主圆 Ø21.336 mm  ·  45° 四耳  ·  孔心半径 13.418 mm</text>
+  <text x="1370" y="917" font-size="15" fill="#4e6368" font-weight="500" text-anchor="end">23 个直通过孔  ·  焊盘 Ø0.45 / 孔 Ø0.20 mm</text>
+  <script>(function(){
+      const s=document.documentElement, fpc=new Set(['LU1','LU2','RU2','RU1','LD2','LD1','RD1','RD2','sh0']);
+      let active='';
+      function select(n){
+        active=n===active?'':n;
+        for(const e of s.querySelectorAll('.copper-net')){
+          const keep=active==='FPC9'?fpc.has(e.dataset.net):e.dataset.net===active;
+          e.classList.toggle('muted',Boolean(active)&amp;&amp;!keep);
+        }
+        for(const e of s.querySelectorAll('.netkey')){
+          const selected=Boolean(active)&amp;&amp;e.dataset.net===active;
+          e.classList.toggle('selected',selected);e.setAttribute('aria-pressed',String(selected));
+        }
+      }
+      for(const e of s.querySelectorAll('.netkey')){
+        e.addEventListener('click',()=&gt;select(e.dataset.net));
+        e.addEventListener('keydown',a=&gt;{if(a.key==='Enter'||a.key===' '){a.preventDefault();select(e.dataset.net);}});
+      }
+      s.addEventListener('keydown',a=&gt;{if(a.key==='Escape'&amp;&amp;active)select(active);});
+    })();</script>
+</svg>

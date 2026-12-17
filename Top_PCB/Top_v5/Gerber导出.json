@@ -1,0 +1,63 @@
+{
+  "id": "req_441",
+  "type": "response",
+  "version": "v1",
+  "windowId": "7faed39a-8e50-41e3-a26f-be415cd35f51",
+  "createdAt": "2026-11-30T08:45:27.2743024Z",
+  "ok": true,
+  "result": {
+    "artifactId": "art_4de7f262-7a09-45f9-8fdb-f141e9c9c546",
+    "artifactPath": "D:\\PCB\\coinft\\.easyeda\\artifacts\\20261130-164527-pcb_gerber-4de7f262",
+    "colorSilkscreen": false,
+    "digitalFormat": {
+      "decimalNumber": 5,
+      "integerNumber": 4
+    },
+    "exportContext": {
+      "documentType": "pcb",
+      "documentUuid": "52caa9452ee66dee",
+      "pageVisibility": "hidden",
+      "projectName": "CoinFT_Top_v5",
+      "projectUuid": "b5cdd4904861ebdb53c8acc59d9566589722c7f2e50ece66286e41b34fbc629e",
+      "tabId": "52caa9452ee66dee@b5cdd4904861ebdb53c8acc59d9566589722c7f2e50ece66286e41b34fbc629e"
+    },
+    "fileName": "CoinFT_Top_v5",
+    "fileSha256": "5e435a3493399b58ed3030695e9217d59f8a91e333c6a37f0505ede7ef88dc0d",
+    "fileType": "zip",
+    "size": 58362,
+    "unit": "mm"
+  },
+  "context": {
+    "projectUuid": "b5cdd4904861ebdb53c8acc59d9566589722c7f2e50ece66286e41b34fbc629e",
+    "projectName": "CoinFT_Top_v5",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@b5cdd4904861ebdb53c8acc59d9566589722c7f2e50ece66286e41b34fbc629e",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "b5cdd4904861ebdb53c8acc59d9566589722c7f2e50ece66286e41b34fbc629e",
+    "projectName": "CoinFT_Top_v5",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@b5cdd4904861ebdb53c8acc59d9566589722c7f2e50ece66286e41b34fbc629e",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "artifacts": [
+    {
+      "id": "art_4de7f262-7a09-45f9-8fdb-f141e9c9c546",
+      "kind": "pcb_gerber",
+      "path": "D:\\PCB\\coinft\\.easyeda\\artifacts\\20261130-164527-pcb_gerber-4de7f262",
+      "fileName": "CoinFT_Top_v5",
+      "mimeType": "application/zip",
+      "size": 58362,
+      "sha256": "5e435a3493399b58ed3030695e9217d59f8a91e333c6a37f0505ede7ef88dc0d"
+    }
+  ],
+  "seq": 419,
+  "seqAbandoned": 1,
+  "abandonedIds": [
+    "req_193"
+  ]
+}

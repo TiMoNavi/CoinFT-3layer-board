@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="685" viewBox="0 0 1220 685" font-family="Microsoft YaHei, sans-serif"><title>PSoC 原封装与 B 芯片板双槽叠合</title><desc>沿用原 U1、C1 至 C9 与 FB1 的相对位置，U1 中心移到板心，原坐标 X 朝右、Y 朝上，显示铜面叠合风险。</desc><rect width="1220" height="685" fill="white"/>
+<text x="45" y="64" font-size="34" fill="#174c46" font-weight="700" text-anchor="start">原 PSoC 居中放置后的焊盘余量</text>
+<text x="46" y="105" font-size="17" fill="#253c42" font-weight="400" text-anchor="start">B 版芯片板装配俯视，4P 在右；原板坐标只作平移，U1 四边与南北槽对齐。尺寸单位为 mm。</text>
+<path d="M45 133H1175 M556 164V609 M45 622H1175" stroke="#b8cac6" fill="none"/>
+<g transform="translate(300 386) scale(15.3)">
+<path d="M 12.2 0 A 12.2 12.2 0 0 1 10.00940352 6.97508718 C 10.88926099 7.33109291 11.79377027 7.55112958 12.72792206 8.48528137 A 3 3 0 0 1 8.48528137 12.72792206 C 7.55112958 11.79377027 7.33109291 10.88926099 6.97508718 10.00940352 A 12.2 12.2 0 0 1 2.1 12.01790331 L 2.1 8.22 A 0.5 0.5 0 0 0 1.6 7.72 L -1.6 7.72 A 0.5 0.5 0 0 0 -2.1 8.22 L -2.1 12.01790331 A 12.2 12.2 0 0 1 -6.97508718 10.00940352 C -7.33109291 10.88926099 -7.55112958 11.79377027 -8.48528137 12.72792206 A 3 3 0 0 1 -12.72792206 8.48528137 C -11.79377027 7.55112958 -10.88926099 7.33109291 -10.00940352 6.97508718 A 12.2 12.2 0 0 1 -12.08208177 1.69212887 A 0.42 0.42 0 0 0 -12.16987267 0.85685425 A 12.2 12.2 0 0 1 -12.16987267 -0.85685425 A 0.42 0.42 0 0 0 -12.08208177 -1.69212887 A 12.2 12.2 0 0 1 -10.00940352 -6.97508718 C -10.88926099 -7.33109291 -11.79377027 -7.55112958 -12.72792206 -8.48528137 A 3 3 0 0 1 -8.48528137 -12.72792206 C -7.55112958 -11.79377027 -7.33109291 -10.88926099 -6.97508718 -10.00940352 A 12.2 12.2 0 0 1 -2.1 -12.01790331 L -2.1 -8.22 A 0.5 0.5 0 0 0 -1.6 -7.72 L 1.6 -7.72 A 0.5 0.5 0 0 0 2.1 -8.22 L 2.1 -12.01790331 A 12.2 12.2 0 0 1 6.97508718 -10.00940352 C 7.33109291 -10.88926099 7.55112958 -11.79377027 8.48528137 -12.72792206 A 3 3 0 0 1 12.72792206 -8.48528137 C 11.79377027 -7.55112958 10.88926099 -7.33109291 10.00940352 -6.97508718 A 12.2 12.2 0 0 1 12.2 0 Z" fill="#e6f2ec" stroke="#387266" stroke-width=".1"/>
+<circle cx="-10.6066" cy="-10.6066" r="1.65" fill="white" stroke="#89a69e" stroke-width=".09"/>
+<circle cx="-10.6066" cy="10.6066" r="1.65" fill="white" stroke="#89a69e" stroke-width=".09"/>
+<circle cx="10.6066" cy="-10.6066" r="1.65" fill="white" stroke="#89a69e" stroke-width=".09"/>
+<circle cx="10.6066" cy="10.6066" r="1.65" fill="white" stroke="#89a69e" stroke-width=".09"/>
+<rect x="-1.28" y="-7.46" width=".36" height="1.20" fill="#9b6c13"/>
+<rect x="-0.73" y="-7.46" width=".36" height="1.20" fill="#9b6c13"/>
+<rect x="-0.18" y="-7.46" width=".36" height="1.20" fill="#9b6c13"/>
+<rect x="0.37000000000000005" y="-7.46" width=".36" height="1.20" fill="#9b6c13"/>
+<rect x="0.9200000000000002" y="-7.46" width=".36" height="1.20" fill="#9b6c13"/>
+<rect x="-1.28" y="6.26" width=".36" height="1.20" fill="#9b6c13"/>
+<rect x="-0.73" y="6.26" width=".36" height="1.20" fill="#9b6c13"/>
+<rect x="-0.18" y="6.26" width=".36" height="1.20" fill="#9b6c13"/>
+<rect x="0.37000000000000005" y="6.26" width=".36" height="1.20" fill="#9b6c13"/>
+<rect x="0.9200000000000002" y="6.26" width=".36" height="1.20" fill="#9b6c13"/>
+<rect x="-3.5" y="-3.5" width="7" height="7" fill="#224a46"/>
+<rect x="-1.68199" y="6.31749" width="0.94996" height="0.70002" fill="#aa3b39" fill-opacity=".76"><title>FB1.1</title></rect>
+<rect x="-3.33197" y="6.31749" width="0.94996" height="0.70002" fill="#aa3b39" fill-opacity=".76"><title>FB1.2</title></rect>
+<rect x="-5.70192" y="6.34403" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C1.1</title></rect>
+<rect x="-6.50202" y="6.34403" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C1.2</title></rect>
+<rect x="-5.72122" y="5.47878" width="0.51537" height="0.47244" fill="#afaea0" fill-opacity=".76"><title>C2.1</title></rect>
+<rect x="-6.47814" y="5.47878" width="0.51537" height="0.47244" fill="#afaea0" fill-opacity=".76"><title>C2.2</title></rect>
+<rect x="3.47497" y="2.60007" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.1</title></rect>
+<rect x="3.47497" y="2.09995" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.2</title></rect>
+<rect x="3.47497" y="1.60007" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.3</title></rect>
+<rect x="3.47497" y="1.09995" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.4</title></rect>
+<rect x="3.47497" y="0.60007" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.5</title></rect>
+<rect x="3.47497" y="0.09995" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.6</title></rect>
+<rect x="3.47497" y="-0.39992" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.7</title></rect>
+<rect x="3.47497" y="-0.90005" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.8</title></rect>
+<rect x="3.47497" y="-1.39992" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.9</title></rect>
+<rect x="3.47497" y="-1.90005" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.10</title></rect>
+<rect x="3.47497" y="-2.39992" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.11</title></rect>
+<rect x="3.47497" y="-2.90005" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.12</title></rect>
+<rect x="2.60007" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.13</title></rect>
+<rect x="2.09994" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.14</title></rect>
+<rect x="1.60007" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.15</title></rect>
+<rect x="1.09995" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.16</title></rect>
+<rect x="0.60007" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.17</title></rect>
+<rect x="0.09995" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.18</title></rect>
+<rect x="-0.39992" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.19</title></rect>
+<rect x="-0.90005" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.20</title></rect>
+<rect x="-1.39992" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.21</title></rect>
+<rect x="-1.90005" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.22</title></rect>
+<rect x="-2.39992" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.23</title></rect>
+<rect x="-2.90004" y="-5.02488" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.24</title></rect>
+<rect x="-5.02488" y="-2.90005" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.25</title></rect>
+<rect x="-5.02488" y="-2.39992" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.26</title></rect>
+<rect x="-5.02488" y="-1.90005" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.27</title></rect>
+<rect x="-5.02488" y="-1.39992" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.28</title></rect>
+<rect x="-5.02488" y="-0.90005" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.29</title></rect>
+<rect x="-5.02488" y="-0.39992" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.30</title></rect>
+<rect x="-5.02488" y="0.09995" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.31</title></rect>
+<rect x="-5.02488" y="0.60007" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.32</title></rect>
+<rect x="-5.02488" y="1.09995" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.33</title></rect>
+<rect x="-5.02488" y="1.60007" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.34</title></rect>
+<rect x="-5.02488" y="2.09995" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.35</title></rect>
+<rect x="-5.02488" y="2.60007" width="1.54991" height="0.29997" fill="#60777e" fill-opacity="1"><title>U1.36</title></rect>
+<rect x="-2.90004" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.37</title></rect>
+<rect x="-2.39992" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.38</title></rect>
+<rect x="-1.90005" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.39</title></rect>
+<rect x="-1.39992" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.40</title></rect>
+<rect x="-0.90005" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.41</title></rect>
+<rect x="-0.39992" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.42</title></rect>
+<rect x="0.09995" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.43</title></rect>
+<rect x="0.60007" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.44</title></rect>
+<rect x="1.09995" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.45</title></rect>
+<rect x="1.60007" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.46</title></rect>
+<rect x="2.09994" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.47</title></rect>
+<rect x="2.60007" y="3.47497" width="0.29997" height="1.54991" fill="#60777e" fill-opacity="1"><title>U1.48</title></rect>
+<rect x="-6.46392" y="-1.65697" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C9.1</title></rect>
+<rect x="-7.26402" y="-1.65697" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C9.2</title></rect>
+<rect x="-6.46392" y="-2.67297" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C8.1</title></rect>
+<rect x="-7.26402" y="-2.67297" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C8.2</title></rect>
+<rect x="-2.80632" y="-5.88759" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C7.1</title></rect>
+<rect x="-3.60642" y="-5.88759" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C7.2</title></rect>
+<rect x="-1.47104" y="-5.91147" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C6.1</title></rect>
+<rect x="-0.67094" y="-5.91147" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C6.2</title></rect>
+<rect x="-5.93052" y="3.97599" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C5.1</title></rect>
+<rect x="-6.73062" y="3.97599" width="0.51994" height="0.51994" fill="#afaea0" fill-opacity=".76"><title>C5.2</title></rect>
+<rect x="-0.00114" y="5.66928" width="0.51537" height="0.47244" fill="#afaea0" fill-opacity=".76"><title>C4.1</title></rect>
+<rect x="0.75578" y="5.66928" width="0.51537" height="0.47244" fill="#afaea0" fill-opacity=".76"><title>C4.2</title></rect>
+<rect x="-0.02502" y="6.53453" width="0.51994" height="0.51994" fill="#aa3b39" fill-opacity=".76"><title>C3.1</title></rect>
+<rect x="0.77508" y="6.53453" width="0.51994" height="0.51994" fill="#aa3b39" fill-opacity=".76"><title>C3.2</title></rect>
+</g>
+<text x="300" y="390" font-size="22" fill="white" font-weight="700" text-anchor="middle">U1</text>
+<text x="300" y="239" font-size="15" fill="#395657" font-weight="700" text-anchor="middle">北槽</text>
+<text x="300" y="545" font-size="15" fill="#395657" font-weight="700" text-anchor="middle">南槽</text>
+<path d="M274 487 L231 508 H170 M313 488 L354 505 H390" fill="none" stroke="#983a32" stroke-width="1.1"/>
+<text x="165" y="514" font-size="16" fill="#983a32" font-weight="700" text-anchor="end">FB1</text>
+<text x="396" y="512" font-size="16" fill="#983a32" font-weight="700" text-anchor="start">C3</text>
+<text x="592" y="190" font-size="23" fill="#174c46" font-weight="700" text-anchor="start">芯片与封装</text>
+<text x="592" y="228" font-size="17" fill="#253c42" font-weight="400" text-anchor="start">CY8C4149AZI-S593，TQFP-48，脚距 0.50。</text>
+<text x="592" y="260" font-size="16" fill="#253c42" font-weight="400" text-anchor="start">本体 7 × 7，引脚外廓约 9 × 9，原 PCB 焊盘外廓 10.050 × 10.050。</text>
+<text x="592" y="316" font-size="21" fill="#174c46" font-weight="700" text-anchor="start">居中、正放时的铜边净距</text>
+<text x="592" y="354" font-size="17" fill="#253c42" font-weight="400" text-anchor="start">两槽根之间 15.44；U1 焊盘到北、南槽根各 2.695。</text>
+<text x="592" y="390" font-size="17" fill="#253c42" font-weight="400" text-anchor="start">U1 焊盘到最近 FPC 刚板焊盘 1.235。</text>
+<text x="592" y="426" font-size="17" fill="#253c42" font-weight="400" text-anchor="start">器件朝基座，2.20 净高减 1.60 最大封装高，名义余 0.60。</text>
+<text x="592" y="482" font-size="21" fill="#983a32" font-weight="700" text-anchor="start">外围器件整组平移的结果</text>
+<text x="592" y="521" font-size="16" fill="#253c42" font-weight="400" text-anchor="start">C3 和 FB1 的原铜焊盘与南排 FPC 铜面重叠，C4 最近仅余 0.118。</text>
+<text x="592" y="555" font-size="16" fill="#253c42" font-weight="400" text-anchor="start">保留原连接，重排模拟电源组；避开 FPC 搭焊和压脚区域。</text>
+<text x="46" y="660" font-size="16" fill="#526561" font-weight="400" text-anchor="start">灰色为原板外围焊盘，红色标出冲突器件。FPC 使用 B 模型芯片端两列五指作空间核算；V3 配套端定版后需重算。</text>
+</svg>

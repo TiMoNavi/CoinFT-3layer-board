@@ -1,0 +1,85 @@
+{
+  "verification": "native save, reload, DRC and post-reload Gerber/Excellon geometry",
+  "native_drc_passed": true,
+  "four_copper_layers": 4,
+  "outline_max_deviation_from_V3_mm": 0.04999999999999716,
+  "outline_note": "The small 0.05 mm projecting point on the left of the north tab in the SVG is straightened to the dimensioned 2.90 mm width.",
+  "connected_and_mutually_isolated_networks": [
+    "LU1",
+    "LU2",
+    "SH0",
+    "RU2",
+    "RU1",
+    "LD2",
+    "LD1",
+    "RD1",
+    "RD2"
+  ],
+  "blind_drill_layer_span": "L1-L2",
+  "blind_drills": 8,
+  "via_through_drills": 9,
+  "plated_mount_drills": 4,
+  "mount_center_radius_mm": 13.418,
+  "mount_drill_mm": 2.0,
+  "mount_land_mm": 3.5,
+  "top_electrodes_exposed": true,
+  "bottom_pad_mm": [
+    0.36,
+    1.1
+  ],
+  "nearest_distinct_net_copper_mm": {
+    "1": 0.13001843203010285,
+    "2": 0.19999999999998863,
+    "3": 0.19999999999998863,
+    "4": 0.18999999999998352
+  },
+  "min_copper_to_outline_mm": {
+    "1": 0.23743832414090155,
+    "2": 0.2499453454279404,
+    "3": 0.2499453454279404,
+    "4": 0.2499453454279404
+  },
+  "L3_central_plane_holes": 0,
+  "L2_trace_length_mm": {
+    "LD2": 2.5930670926937114,
+    "LD1": 1.8887653365238821,
+    "RD1": 1.888765336523874,
+    "RD2": 2.593067092693695,
+    "LU1": 2.5930670926937083,
+    "LU2": 1.888765336523874,
+    "RU2": 1.8887653365238657,
+    "RU1": 2.593067092693692
+  },
+  "finished_thickness_spec_mm": 1.2,
+  "dielectric_stack": "Nominal 1.20 mm specified in fabrication notes. Individual dielectric thicknesses require fab confirmation and are not populated in native file.",
+  "front_view_rows": [
+    [
+      "LU1",
+      "LU2",
+      "SH0",
+      "RU2",
+      "RU1"
+    ],
+    [
+      "LD2",
+      "LD1",
+      "RD1",
+      "RD2"
+    ]
+  ],
+  "back_view_rows": [
+    [
+      "RU1",
+      "RU2",
+      "SH0",
+      "LU2",
+      "LU1"
+    ],
+    [
+      "RD2",
+      "RD1",
+      "LD1",
+      "LD2"
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "req_364",
+  "type": "response",
+  "version": "v1",
+  "windowId": "7faed39a-8e50-41e3-a26f-be415cd35f51",
+  "createdAt": "2026-11-28T21:20:10.1652036Z",
+  "ok": true,
+  "result": {
+    "saved": true
+  },
+  "context": {
+    "projectUuid": "d42bfe4f394a6faa9f1ccde812023b3c16c802e5eb30aff8b4aa5a07abdfa795",
+    "projectName": "CoinFT_Top_v4",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@d42bfe4f394a6faa9f1ccde812023b3c16c802e5eb30aff8b4aa5a07abdfa795",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "d42bfe4f394a6faa9f1ccde812023b3c16c802e5eb30aff8b4aa5a07abdfa795",
+    "projectName": "CoinFT_Top_v4",
+    "documentUuid": "52caa9452ee66dee",
+    "documentType": "pcb",
+    "tabId": "52caa9452ee66dee@d42bfe4f394a6faa9f1ccde812023b3c16c802e5eb30aff8b4aa5a07abdfa795",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 365,
+  "seqAbandoned": 1,
+  "abandonedIds": [
+    "req_193"
+  ]
+}
